@@ -294,10 +294,10 @@
         "reason_code": null,
         "period_id": "REG-12",
         "supermajority_attempts": {
-          "evaluated": 1,
+          "evaluated": 2,
           "correct": 1,
-          "incorrect": 0,
-          "accuracy_rate": 1
+          "incorrect": 1,
+          "accuracy_rate": 0.5
         },
         "events": [
           {
@@ -316,6 +316,23 @@
               "majority_rate": 0.875,
               "player_correct": true
             }
+          },
+          {
+            "insight_code": "INCORRECT_AGAINST_SUPERMAJORITY",
+            "evidence": {
+              "match_id": "REG170",
+              "sort_order": 170,
+              "selected_team_id": "BAL",
+              "winner_team_id": "HOU",
+              "registered_players": 17,
+              "valid_predictions": 17,
+              "minimum_sample": 9,
+              "majority_team_id": "HOU",
+              "majority_count": 15,
+              "minority_count": 2,
+              "majority_rate": 0.882353,
+              "player_correct": false
+            }
           }
         ]
       }
@@ -327,9 +344,9 @@
         "reason_code": null,
         "period_id": "REG-12",
         "supermajority_attempts": {
-          "evaluated": 1,
+          "evaluated": 2,
           "correct": 0,
-          "incorrect": 1,
+          "incorrect": 2,
           "accuracy_rate": 0
         },
         "events": [
@@ -347,6 +364,23 @@
               "majority_count": 16,
               "minority_count": 1,
               "majority_rate": 0.941176,
+              "player_correct": false
+            }
+          },
+          {
+            "insight_code": "INCORRECT_AGAINST_SUPERMAJORITY",
+            "evidence": {
+              "match_id": "REG170",
+              "sort_order": 170,
+              "selected_team_id": "BAL",
+              "winner_team_id": "HOU",
+              "registered_players": 17,
+              "valid_predictions": 17,
+              "minimum_sample": 9,
+              "majority_team_id": "HOU",
+              "majority_count": 15,
+              "minority_count": 2,
+              "majority_rate": 0.882353,
               "player_correct": false
             }
           }
