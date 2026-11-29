@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_player_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG168",
-  "evaluation_cursor": "REG168",
+  "freeze_cursor": "REG175",
+  "evaluation_cursor": "REG175",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "contrarian_play",
@@ -17,22 +17,22 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 3,
-            "aligned_picks": 2,
+            "classified_matches": 7,
+            "aligned_picks": 6,
             "contrarian_picks": 1,
             "neutral_picks": 0,
             "missing_predictions": 2,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.666667,
-            "contrarian_rate": 0.333333,
-            "aligned_evaluated_matches": 2,
-            "aligned_correct_matches": 0,
-            "aligned_efficiency": 0,
+            "aligned_rate": 0.857143,
+            "contrarian_rate": 0.142857,
+            "aligned_evaluated_matches": 6,
+            "aligned_correct_matches": 4,
+            "aligned_efficiency": 0.666667,
             "contrarian_evaluated_matches": 1,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": 0,
-            "contrarian_advantage": 0,
-            "tier": null,
+            "contrarian_advantage": -0.666667,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -75,6 +75,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -82,21 +114,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 156,
-            "aligned_picks": 118,
+            "classified_matches": 160,
+            "aligned_picks": 122,
             "contrarian_picks": 38,
             "neutral_picks": 0,
             "missing_predictions": 12,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.75641,
-            "contrarian_rate": 0.24359,
-            "aligned_evaluated_matches": 118,
-            "aligned_correct_matches": 81,
-            "aligned_efficiency": 0.686441,
+            "aligned_rate": 0.7625,
+            "contrarian_rate": 0.2375,
+            "aligned_evaluated_matches": 122,
+            "aligned_correct_matches": 85,
+            "aligned_efficiency": 0.696721,
             "contrarian_evaluated_matches": 38,
             "contrarian_correct_matches": 14,
             "contrarian_efficiency": 0.368421,
-            "contrarian_advantage": -0.31802,
+            "contrarian_advantage": -0.3283,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -1446,27 +1478,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 156,
-            "aligned_picks": 118,
+            "classified_matches": 160,
+            "aligned_picks": 122,
             "contrarian_picks": 38,
             "neutral_picks": 0,
             "missing_predictions": 12,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.75641,
-            "contrarian_rate": 0.24359,
-            "aligned_evaluated_matches": 118,
-            "aligned_correct_matches": 81,
-            "aligned_efficiency": 0.686441,
+            "aligned_rate": 0.7625,
+            "contrarian_rate": 0.2375,
+            "aligned_evaluated_matches": 122,
+            "aligned_correct_matches": 85,
+            "aligned_efficiency": 0.696721,
             "contrarian_evaluated_matches": 38,
             "contrarian_correct_matches": 14,
             "contrarian_efficiency": 0.368421,
-            "contrarian_advantage": -0.31802,
+            "contrarian_advantage": -0.3283,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -2816,6 +2880,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -2830,21 +2926,21 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 5,
-            "aligned_picks": 4,
+            "classified_matches": 9,
+            "aligned_picks": 8,
             "contrarian_picks": 1,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.8,
-            "contrarian_rate": 0.2,
-            "aligned_evaluated_matches": 4,
-            "aligned_correct_matches": 2,
-            "aligned_efficiency": 0.5,
+            "aligned_rate": 0.888889,
+            "contrarian_rate": 0.111111,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 6,
+            "aligned_efficiency": 0.75,
             "contrarian_evaluated_matches": 1,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": 0,
-            "contrarian_advantage": -0.5,
+            "contrarian_advantage": -0.75,
             "tier": "consensus_leaning",
             "primary_insight": null
           },
@@ -2888,6 +2984,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -2895,21 +3023,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 154,
+            "classified_matches": 172,
+            "aligned_picks": 158,
             "contrarian_picks": 14,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.916667,
-            "contrarian_rate": 0.083333,
-            "aligned_evaluated_matches": 154,
-            "aligned_correct_matches": 105,
-            "aligned_efficiency": 0.681818,
+            "aligned_rate": 0.918605,
+            "contrarian_rate": 0.081395,
+            "aligned_evaluated_matches": 158,
+            "aligned_correct_matches": 109,
+            "aligned_efficiency": 0.689873,
             "contrarian_evaluated_matches": 14,
             "contrarian_correct_matches": 6,
             "contrarian_efficiency": 0.428571,
-            "contrarian_advantage": -0.253247,
+            "contrarian_advantage": -0.261302,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -4259,27 +4387,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 154,
+            "classified_matches": 172,
+            "aligned_picks": 158,
             "contrarian_picks": 14,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.916667,
-            "contrarian_rate": 0.083333,
-            "aligned_evaluated_matches": 154,
-            "aligned_correct_matches": 105,
-            "aligned_efficiency": 0.681818,
+            "aligned_rate": 0.918605,
+            "contrarian_rate": 0.081395,
+            "aligned_evaluated_matches": 158,
+            "aligned_correct_matches": 109,
+            "aligned_efficiency": 0.689873,
             "contrarian_evaluated_matches": 14,
             "contrarian_correct_matches": 6,
             "contrarian_efficiency": 0.428571,
-            "contrarian_advantage": -0.253247,
+            "contrarian_advantage": -0.261302,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -5629,6 +5789,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -5643,17 +5835,17 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 5,
-            "aligned_picks": 5,
+            "classified_matches": 9,
+            "aligned_picks": 9,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 5,
-            "aligned_correct_matches": 3,
-            "aligned_efficiency": 0.6,
+            "aligned_evaluated_matches": 9,
+            "aligned_correct_matches": 7,
+            "aligned_efficiency": 0.777778,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
@@ -5701,6 +5893,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -5708,21 +5932,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 154,
+            "classified_matches": 172,
+            "aligned_picks": 158,
             "contrarian_picks": 14,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.916667,
-            "contrarian_rate": 0.083333,
-            "aligned_evaluated_matches": 154,
-            "aligned_correct_matches": 104,
-            "aligned_efficiency": 0.675325,
+            "aligned_rate": 0.918605,
+            "contrarian_rate": 0.081395,
+            "aligned_evaluated_matches": 158,
+            "aligned_correct_matches": 108,
+            "aligned_efficiency": 0.683544,
             "contrarian_evaluated_matches": 14,
             "contrarian_correct_matches": 5,
             "contrarian_efficiency": 0.357143,
-            "contrarian_advantage": -0.318182,
+            "contrarian_advantage": -0.326401,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -7072,27 +7296,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 154,
+            "classified_matches": 172,
+            "aligned_picks": 158,
             "contrarian_picks": 14,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.916667,
-            "contrarian_rate": 0.083333,
-            "aligned_evaluated_matches": 154,
-            "aligned_correct_matches": 104,
-            "aligned_efficiency": 0.675325,
+            "aligned_rate": 0.918605,
+            "contrarian_rate": 0.081395,
+            "aligned_evaluated_matches": 158,
+            "aligned_correct_matches": 108,
+            "aligned_efficiency": 0.683544,
             "contrarian_evaluated_matches": 14,
             "contrarian_correct_matches": 5,
             "contrarian_efficiency": 0.357143,
-            "contrarian_advantage": -0.318182,
+            "contrarian_advantage": -0.326401,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -8442,6 +8698,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -8456,22 +8744,22 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 4,
-            "aligned_picks": 2,
+            "classified_matches": 8,
+            "aligned_picks": 6,
             "contrarian_picks": 2,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.5,
-            "contrarian_rate": 0.5,
-            "aligned_evaluated_matches": 2,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 0.5,
+            "aligned_rate": 0.75,
+            "contrarian_rate": 0.25,
+            "aligned_evaluated_matches": 6,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.833333,
             "contrarian_evaluated_matches": 2,
             "contrarian_correct_matches": 1,
             "contrarian_efficiency": 0.5,
-            "contrarian_advantage": 0,
-            "tier": null,
+            "contrarian_advantage": -0.333333,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -8514,6 +8802,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -8521,21 +8841,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 144,
-            "aligned_picks": 107,
+            "classified_matches": 148,
+            "aligned_picks": 111,
             "contrarian_picks": 37,
             "neutral_picks": 0,
             "missing_predictions": 24,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.743056,
-            "contrarian_rate": 0.256944,
-            "aligned_evaluated_matches": 107,
-            "aligned_correct_matches": 77,
-            "aligned_efficiency": 0.719626,
+            "aligned_rate": 0.75,
+            "contrarian_rate": 0.25,
+            "aligned_evaluated_matches": 111,
+            "aligned_correct_matches": 81,
+            "aligned_efficiency": 0.72973,
             "contrarian_evaluated_matches": 37,
             "contrarian_correct_matches": 14,
             "contrarian_efficiency": 0.378378,
-            "contrarian_advantage": -0.341248,
+            "contrarian_advantage": -0.351352,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -9885,27 +10205,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 144,
-            "aligned_picks": 107,
+            "classified_matches": 148,
+            "aligned_picks": 111,
             "contrarian_picks": 37,
             "neutral_picks": 0,
             "missing_predictions": 24,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.743056,
-            "contrarian_rate": 0.256944,
-            "aligned_evaluated_matches": 107,
-            "aligned_correct_matches": 77,
-            "aligned_efficiency": 0.719626,
+            "aligned_rate": 0.75,
+            "contrarian_rate": 0.25,
+            "aligned_evaluated_matches": 111,
+            "aligned_correct_matches": 81,
+            "aligned_efficiency": 0.72973,
             "contrarian_evaluated_matches": 37,
             "contrarian_correct_matches": 14,
             "contrarian_efficiency": 0.378378,
-            "contrarian_advantage": -0.341248,
+            "contrarian_advantage": -0.351352,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -11255,6 +11607,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -11269,22 +11653,22 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 4,
-            "aligned_picks": 3,
+            "classified_matches": 8,
+            "aligned_picks": 7,
             "contrarian_picks": 1,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.75,
-            "contrarian_rate": 0.25,
-            "aligned_evaluated_matches": 3,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 0.333333,
+            "aligned_rate": 0.875,
+            "contrarian_rate": 0.125,
+            "aligned_evaluated_matches": 7,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.714286,
             "contrarian_evaluated_matches": 1,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": 0,
-            "contrarian_advantage": -0.333333,
-            "tier": null,
+            "contrarian_advantage": -0.714286,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -11327,6 +11711,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -11334,21 +11750,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 167,
-            "aligned_picks": 129,
+            "classified_matches": 171,
+            "aligned_picks": 133,
             "contrarian_picks": 38,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.772455,
-            "contrarian_rate": 0.227545,
-            "aligned_evaluated_matches": 129,
-            "aligned_correct_matches": 85,
-            "aligned_efficiency": 0.658915,
+            "aligned_rate": 0.777778,
+            "contrarian_rate": 0.222222,
+            "aligned_evaluated_matches": 133,
+            "aligned_correct_matches": 89,
+            "aligned_efficiency": 0.669173,
             "contrarian_evaluated_matches": 38,
             "contrarian_correct_matches": 12,
             "contrarian_efficiency": 0.315789,
-            "contrarian_advantage": -0.343126,
+            "contrarian_advantage": -0.353384,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -12698,27 +13114,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 167,
-            "aligned_picks": 129,
+            "classified_matches": 171,
+            "aligned_picks": 133,
             "contrarian_picks": 38,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.772455,
-            "contrarian_rate": 0.227545,
-            "aligned_evaluated_matches": 129,
-            "aligned_correct_matches": 85,
-            "aligned_efficiency": 0.658915,
+            "aligned_rate": 0.777778,
+            "contrarian_rate": 0.222222,
+            "aligned_evaluated_matches": 133,
+            "aligned_correct_matches": 89,
+            "aligned_efficiency": 0.669173,
             "contrarian_evaluated_matches": 38,
             "contrarian_correct_matches": 12,
             "contrarian_efficiency": 0.315789,
-            "contrarian_advantage": -0.343126,
+            "contrarian_advantage": -0.353384,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -14068,6 +14516,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -14082,21 +14562,21 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 5,
-            "aligned_picks": 4,
+            "classified_matches": 9,
+            "aligned_picks": 8,
             "contrarian_picks": 1,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.8,
-            "contrarian_rate": 0.2,
-            "aligned_evaluated_matches": 4,
-            "aligned_correct_matches": 2,
-            "aligned_efficiency": 0.5,
+            "aligned_rate": 0.888889,
+            "contrarian_rate": 0.111111,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 6,
+            "aligned_efficiency": 0.75,
             "contrarian_evaluated_matches": 1,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": 0,
-            "contrarian_advantage": -0.5,
+            "contrarian_advantage": -0.75,
             "tier": "consensus_leaning",
             "primary_insight": null
           },
@@ -14140,6 +14620,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -14147,21 +14659,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 150,
-            "aligned_picks": 120,
+            "classified_matches": 154,
+            "aligned_picks": 124,
             "contrarian_picks": 30,
             "neutral_picks": 0,
             "missing_predictions": 18,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.8,
-            "contrarian_rate": 0.2,
-            "aligned_evaluated_matches": 120,
-            "aligned_correct_matches": 83,
-            "aligned_efficiency": 0.691667,
+            "aligned_rate": 0.805195,
+            "contrarian_rate": 0.194805,
+            "aligned_evaluated_matches": 124,
+            "aligned_correct_matches": 87,
+            "aligned_efficiency": 0.701613,
             "contrarian_evaluated_matches": 30,
             "contrarian_correct_matches": 8,
             "contrarian_efficiency": 0.266667,
-            "contrarian_advantage": -0.425,
+            "contrarian_advantage": -0.434946,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -15511,27 +16023,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 150,
-            "aligned_picks": 120,
+            "classified_matches": 154,
+            "aligned_picks": 124,
             "contrarian_picks": 30,
             "neutral_picks": 0,
             "missing_predictions": 18,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.8,
-            "contrarian_rate": 0.2,
-            "aligned_evaluated_matches": 120,
-            "aligned_correct_matches": 83,
-            "aligned_efficiency": 0.691667,
+            "aligned_rate": 0.805195,
+            "contrarian_rate": 0.194805,
+            "aligned_evaluated_matches": 124,
+            "aligned_correct_matches": 87,
+            "aligned_efficiency": 0.701613,
             "contrarian_evaluated_matches": 30,
             "contrarian_correct_matches": 8,
             "contrarian_efficiency": 0.266667,
-            "contrarian_advantage": -0.425,
+            "contrarian_advantage": -0.434946,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -16881,6 +17425,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -16895,22 +17471,22 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 5,
-            "aligned_picks": 2,
+            "classified_matches": 9,
+            "aligned_picks": 6,
             "contrarian_picks": 3,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.4,
-            "contrarian_rate": 0.6,
-            "aligned_evaluated_matches": 2,
-            "aligned_correct_matches": 0,
-            "aligned_efficiency": 0,
+            "aligned_rate": 0.666667,
+            "contrarian_rate": 0.333333,
+            "aligned_evaluated_matches": 6,
+            "aligned_correct_matches": 4,
+            "aligned_efficiency": 0.666667,
             "contrarian_evaluated_matches": 3,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": 0,
-            "contrarian_advantage": 0,
-            "tier": "balanced",
+            "contrarian_advantage": -0.666667,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -16953,6 +17529,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -16960,21 +17568,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 128,
+            "classified_matches": 172,
+            "aligned_picks": 132,
             "contrarian_picks": 40,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.761905,
-            "contrarian_rate": 0.238095,
-            "aligned_evaluated_matches": 128,
-            "aligned_correct_matches": 88,
-            "aligned_efficiency": 0.6875,
+            "aligned_rate": 0.767442,
+            "contrarian_rate": 0.232558,
+            "aligned_evaluated_matches": 132,
+            "aligned_correct_matches": 92,
+            "aligned_efficiency": 0.69697,
             "contrarian_evaluated_matches": 40,
             "contrarian_correct_matches": 15,
             "contrarian_efficiency": 0.375,
-            "contrarian_advantage": -0.3125,
+            "contrarian_advantage": -0.32197,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -18324,27 +18932,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 128,
+            "classified_matches": 172,
+            "aligned_picks": 132,
             "contrarian_picks": 40,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.761905,
-            "contrarian_rate": 0.238095,
-            "aligned_evaluated_matches": 128,
-            "aligned_correct_matches": 88,
-            "aligned_efficiency": 0.6875,
+            "aligned_rate": 0.767442,
+            "contrarian_rate": 0.232558,
+            "aligned_evaluated_matches": 132,
+            "aligned_correct_matches": 92,
+            "aligned_efficiency": 0.69697,
             "contrarian_evaluated_matches": 40,
             "contrarian_correct_matches": 15,
             "contrarian_efficiency": 0.375,
-            "contrarian_advantage": -0.3125,
+            "contrarian_advantage": -0.32197,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -19694,6 +20334,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -19708,22 +20380,22 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 3,
-            "aligned_picks": 2,
+            "classified_matches": 7,
+            "aligned_picks": 6,
             "contrarian_picks": 1,
             "neutral_picks": 0,
             "missing_predictions": 2,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.666667,
-            "contrarian_rate": 0.333333,
-            "aligned_evaluated_matches": 2,
-            "aligned_correct_matches": 0,
-            "aligned_efficiency": 0,
+            "aligned_rate": 0.857143,
+            "contrarian_rate": 0.142857,
+            "aligned_evaluated_matches": 6,
+            "aligned_correct_matches": 4,
+            "aligned_efficiency": 0.666667,
             "contrarian_evaluated_matches": 1,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": 0,
-            "contrarian_advantage": 0,
-            "tier": null,
+            "contrarian_advantage": -0.666667,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -19766,6 +20438,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -19773,21 +20477,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 151,
-            "aligned_picks": 139,
+            "classified_matches": 155,
+            "aligned_picks": 143,
             "contrarian_picks": 12,
             "neutral_picks": 0,
             "missing_predictions": 17,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.92053,
-            "contrarian_rate": 0.07947,
-            "aligned_evaluated_matches": 139,
-            "aligned_correct_matches": 97,
-            "aligned_efficiency": 0.697842,
+            "aligned_rate": 0.922581,
+            "contrarian_rate": 0.077419,
+            "aligned_evaluated_matches": 143,
+            "aligned_correct_matches": 101,
+            "aligned_efficiency": 0.706294,
             "contrarian_evaluated_matches": 12,
             "contrarian_correct_matches": 5,
             "contrarian_efficiency": 0.416667,
-            "contrarian_advantage": -0.281175,
+            "contrarian_advantage": -0.289627,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -21137,27 +21841,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 151,
-            "aligned_picks": 139,
+            "classified_matches": 155,
+            "aligned_picks": 143,
             "contrarian_picks": 12,
             "neutral_picks": 0,
             "missing_predictions": 17,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.92053,
-            "contrarian_rate": 0.07947,
-            "aligned_evaluated_matches": 139,
-            "aligned_correct_matches": 97,
-            "aligned_efficiency": 0.697842,
+            "aligned_rate": 0.922581,
+            "contrarian_rate": 0.077419,
+            "aligned_evaluated_matches": 143,
+            "aligned_correct_matches": 101,
+            "aligned_efficiency": 0.706294,
             "contrarian_evaluated_matches": 12,
             "contrarian_correct_matches": 5,
             "contrarian_efficiency": 0.416667,
-            "contrarian_advantage": -0.281175,
+            "contrarian_advantage": -0.289627,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -22507,6 +23243,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -22521,22 +23289,22 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 5,
-            "aligned_picks": 3,
+            "classified_matches": 9,
+            "aligned_picks": 7,
             "contrarian_picks": 2,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.6,
-            "contrarian_rate": 0.4,
-            "aligned_evaluated_matches": 3,
-            "aligned_correct_matches": 3,
+            "aligned_rate": 0.777778,
+            "contrarian_rate": 0.222222,
+            "aligned_evaluated_matches": 7,
+            "aligned_correct_matches": 7,
             "aligned_efficiency": 1,
             "contrarian_evaluated_matches": 2,
             "contrarian_correct_matches": 2,
             "contrarian_efficiency": 1,
             "contrarian_advantage": 0,
-            "tier": "balanced",
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -22579,6 +23347,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -22586,21 +23386,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 167,
-            "aligned_picks": 144,
+            "classified_matches": 171,
+            "aligned_picks": 148,
             "contrarian_picks": 23,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.862275,
-            "contrarian_rate": 0.137725,
-            "aligned_evaluated_matches": 144,
-            "aligned_correct_matches": 98,
-            "aligned_efficiency": 0.680556,
+            "aligned_rate": 0.865497,
+            "contrarian_rate": 0.134503,
+            "aligned_evaluated_matches": 148,
+            "aligned_correct_matches": 102,
+            "aligned_efficiency": 0.689189,
             "contrarian_evaluated_matches": 23,
             "contrarian_correct_matches": 10,
             "contrarian_efficiency": 0.434783,
-            "contrarian_advantage": -0.245773,
+            "contrarian_advantage": -0.254406,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -23947,6 +24747,38 @@
               "match_id": "REG168",
               "pick_team_id": "PIT",
               "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
@@ -23956,21 +24788,21 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 167,
-            "aligned_picks": 144,
+            "classified_matches": 171,
+            "aligned_picks": 148,
             "contrarian_picks": 23,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.862275,
-            "contrarian_rate": 0.137725,
-            "aligned_evaluated_matches": 144,
-            "aligned_correct_matches": 98,
-            "aligned_efficiency": 0.680556,
+            "aligned_rate": 0.865497,
+            "contrarian_rate": 0.134503,
+            "aligned_evaluated_matches": 148,
+            "aligned_correct_matches": 102,
+            "aligned_efficiency": 0.689189,
             "contrarian_evaluated_matches": 23,
             "contrarian_correct_matches": 10,
             "contrarian_efficiency": 0.434783,
-            "contrarian_advantage": -0.245773,
+            "contrarian_advantage": -0.254406,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -25317,6 +26149,38 @@
               "match_id": "REG168",
               "pick_team_id": "PIT",
               "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
@@ -25334,21 +26198,21 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 5,
-            "aligned_picks": 4,
+            "classified_matches": 9,
+            "aligned_picks": 8,
             "contrarian_picks": 1,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.8,
-            "contrarian_rate": 0.2,
-            "aligned_evaluated_matches": 4,
-            "aligned_correct_matches": 2,
-            "aligned_efficiency": 0.5,
+            "aligned_rate": 0.888889,
+            "contrarian_rate": 0.111111,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 6,
+            "aligned_efficiency": 0.75,
             "contrarian_evaluated_matches": 1,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": 0,
-            "contrarian_advantage": -0.5,
+            "contrarian_advantage": -0.75,
             "tier": "consensus_leaning",
             "primary_insight": null
           },
@@ -25392,6 +26256,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -25399,21 +26295,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 138,
+            "classified_matches": 172,
+            "aligned_picks": 142,
             "contrarian_picks": 30,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.821429,
-            "contrarian_rate": 0.178571,
-            "aligned_evaluated_matches": 138,
-            "aligned_correct_matches": 98,
-            "aligned_efficiency": 0.710145,
+            "aligned_rate": 0.825581,
+            "contrarian_rate": 0.174419,
+            "aligned_evaluated_matches": 142,
+            "aligned_correct_matches": 102,
+            "aligned_efficiency": 0.71831,
             "contrarian_evaluated_matches": 30,
             "contrarian_correct_matches": 15,
             "contrarian_efficiency": 0.5,
-            "contrarian_advantage": -0.210145,
+            "contrarian_advantage": -0.21831,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -26763,27 +27659,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 138,
+            "classified_matches": 172,
+            "aligned_picks": 142,
             "contrarian_picks": 30,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.821429,
-            "contrarian_rate": 0.178571,
-            "aligned_evaluated_matches": 138,
-            "aligned_correct_matches": 98,
-            "aligned_efficiency": 0.710145,
+            "aligned_rate": 0.825581,
+            "contrarian_rate": 0.174419,
+            "aligned_evaluated_matches": 142,
+            "aligned_correct_matches": 102,
+            "aligned_efficiency": 0.71831,
             "contrarian_evaluated_matches": 30,
             "contrarian_correct_matches": 15,
             "contrarian_efficiency": 0.5,
-            "contrarian_advantage": -0.210145,
+            "contrarian_advantage": -0.21831,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -28133,6 +29061,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -28147,21 +29107,21 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 5,
-            "aligned_picks": 4,
+            "classified_matches": 9,
+            "aligned_picks": 8,
             "contrarian_picks": 1,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.8,
-            "contrarian_rate": 0.2,
-            "aligned_evaluated_matches": 4,
-            "aligned_correct_matches": 2,
-            "aligned_efficiency": 0.5,
+            "aligned_rate": 0.888889,
+            "contrarian_rate": 0.111111,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 6,
+            "aligned_efficiency": 0.75,
             "contrarian_evaluated_matches": 1,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": 0,
-            "contrarian_advantage": -0.5,
+            "contrarian_advantage": -0.75,
             "tier": "consensus_leaning",
             "primary_insight": null
           },
@@ -28205,6 +29165,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -28212,21 +29204,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 142,
+            "classified_matches": 172,
+            "aligned_picks": 146,
             "contrarian_picks": 26,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.845238,
-            "contrarian_rate": 0.154762,
-            "aligned_evaluated_matches": 142,
-            "aligned_correct_matches": 96,
-            "aligned_efficiency": 0.676056,
+            "aligned_rate": 0.848837,
+            "contrarian_rate": 0.151163,
+            "aligned_evaluated_matches": 146,
+            "aligned_correct_matches": 100,
+            "aligned_efficiency": 0.684932,
             "contrarian_evaluated_matches": 26,
             "contrarian_correct_matches": 10,
             "contrarian_efficiency": 0.384615,
-            "contrarian_advantage": -0.291441,
+            "contrarian_advantage": -0.300317,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -29576,27 +30568,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 142,
+            "classified_matches": 172,
+            "aligned_picks": 146,
             "contrarian_picks": 26,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.845238,
-            "contrarian_rate": 0.154762,
-            "aligned_evaluated_matches": 142,
-            "aligned_correct_matches": 96,
-            "aligned_efficiency": 0.676056,
+            "aligned_rate": 0.848837,
+            "contrarian_rate": 0.151163,
+            "aligned_evaluated_matches": 146,
+            "aligned_correct_matches": 100,
+            "aligned_efficiency": 0.684932,
             "contrarian_evaluated_matches": 26,
             "contrarian_correct_matches": 10,
             "contrarian_efficiency": 0.384615,
-            "contrarian_advantage": -0.291441,
+            "contrarian_advantage": -0.300317,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -30946,6 +31970,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -30960,17 +32016,17 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 5,
-            "aligned_picks": 5,
+            "classified_matches": 9,
+            "aligned_picks": 9,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 5,
-            "aligned_correct_matches": 3,
-            "aligned_efficiency": 0.6,
+            "aligned_evaluated_matches": 9,
+            "aligned_correct_matches": 7,
+            "aligned_efficiency": 0.777778,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
@@ -31018,6 +32074,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -31025,21 +32113,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 144,
+            "classified_matches": 172,
+            "aligned_picks": 148,
             "contrarian_picks": 24,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.857143,
-            "contrarian_rate": 0.142857,
-            "aligned_evaluated_matches": 144,
-            "aligned_correct_matches": 96,
-            "aligned_efficiency": 0.666667,
+            "aligned_rate": 0.860465,
+            "contrarian_rate": 0.139535,
+            "aligned_evaluated_matches": 148,
+            "aligned_correct_matches": 100,
+            "aligned_efficiency": 0.675676,
             "contrarian_evaluated_matches": 24,
             "contrarian_correct_matches": 8,
             "contrarian_efficiency": 0.333333,
-            "contrarian_advantage": -0.333334,
+            "contrarian_advantage": -0.342343,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -32389,27 +33477,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 144,
+            "classified_matches": 172,
+            "aligned_picks": 148,
             "contrarian_picks": 24,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.857143,
-            "contrarian_rate": 0.142857,
-            "aligned_evaluated_matches": 144,
-            "aligned_correct_matches": 96,
-            "aligned_efficiency": 0.666667,
+            "aligned_rate": 0.860465,
+            "contrarian_rate": 0.139535,
+            "aligned_evaluated_matches": 148,
+            "aligned_correct_matches": 100,
+            "aligned_efficiency": 0.675676,
             "contrarian_evaluated_matches": 24,
             "contrarian_correct_matches": 8,
             "contrarian_efficiency": 0.333333,
-            "contrarian_advantage": -0.333334,
+            "contrarian_advantage": -0.342343,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -33759,6 +34879,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -33773,17 +34925,17 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 5,
-            "aligned_picks": 5,
+            "classified_matches": 9,
+            "aligned_picks": 9,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 5,
-            "aligned_correct_matches": 3,
-            "aligned_efficiency": 0.6,
+            "aligned_evaluated_matches": 9,
+            "aligned_correct_matches": 7,
+            "aligned_efficiency": 0.777778,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
@@ -33831,6 +34983,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -33838,21 +35022,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 148,
+            "classified_matches": 172,
+            "aligned_picks": 152,
             "contrarian_picks": 20,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.880952,
-            "contrarian_rate": 0.119048,
-            "aligned_evaluated_matches": 148,
-            "aligned_correct_matches": 101,
-            "aligned_efficiency": 0.682432,
+            "aligned_rate": 0.883721,
+            "contrarian_rate": 0.116279,
+            "aligned_evaluated_matches": 152,
+            "aligned_correct_matches": 105,
+            "aligned_efficiency": 0.690789,
             "contrarian_evaluated_matches": 20,
             "contrarian_correct_matches": 9,
             "contrarian_efficiency": 0.45,
-            "contrarian_advantage": -0.232432,
+            "contrarian_advantage": -0.240789,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -35202,27 +36386,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 148,
+            "classified_matches": 172,
+            "aligned_picks": 152,
             "contrarian_picks": 20,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.880952,
-            "contrarian_rate": 0.119048,
-            "aligned_evaluated_matches": 148,
-            "aligned_correct_matches": 101,
-            "aligned_efficiency": 0.682432,
+            "aligned_rate": 0.883721,
+            "contrarian_rate": 0.116279,
+            "aligned_evaluated_matches": 152,
+            "aligned_correct_matches": 105,
+            "aligned_efficiency": 0.690789,
             "contrarian_evaluated_matches": 20,
             "contrarian_correct_matches": 9,
             "contrarian_efficiency": 0.45,
-            "contrarian_advantage": -0.232432,
+            "contrarian_advantage": -0.240789,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -36572,6 +37788,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -36586,17 +37834,17 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 5,
-            "aligned_picks": 5,
+            "classified_matches": 9,
+            "aligned_picks": 9,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 5,
-            "aligned_correct_matches": 3,
-            "aligned_efficiency": 0.6,
+            "aligned_evaluated_matches": 9,
+            "aligned_correct_matches": 7,
+            "aligned_efficiency": 0.777778,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
@@ -36644,6 +37892,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -36651,21 +37931,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 167,
-            "aligned_picks": 147,
+            "classified_matches": 171,
+            "aligned_picks": 151,
             "contrarian_picks": 20,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.88024,
-            "contrarian_rate": 0.11976,
-            "aligned_evaluated_matches": 147,
-            "aligned_correct_matches": 100,
-            "aligned_efficiency": 0.680272,
+            "aligned_rate": 0.883041,
+            "contrarian_rate": 0.116959,
+            "aligned_evaluated_matches": 151,
+            "aligned_correct_matches": 104,
+            "aligned_efficiency": 0.688742,
             "contrarian_evaluated_matches": 20,
             "contrarian_correct_matches": 8,
             "contrarian_efficiency": 0.4,
-            "contrarian_advantage": -0.280272,
+            "contrarian_advantage": -0.288742,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -38015,27 +39295,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 167,
-            "aligned_picks": 147,
+            "classified_matches": 171,
+            "aligned_picks": 151,
             "contrarian_picks": 20,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.88024,
-            "contrarian_rate": 0.11976,
-            "aligned_evaluated_matches": 147,
-            "aligned_correct_matches": 100,
-            "aligned_efficiency": 0.680272,
+            "aligned_rate": 0.883041,
+            "contrarian_rate": 0.116959,
+            "aligned_evaluated_matches": 151,
+            "aligned_correct_matches": 104,
+            "aligned_efficiency": 0.688742,
             "contrarian_evaluated_matches": 20,
             "contrarian_correct_matches": 8,
             "contrarian_efficiency": 0.4,
-            "contrarian_advantage": -0.280272,
+            "contrarian_advantage": -0.288742,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -39385,6 +40697,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -39399,21 +40743,21 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 5,
-            "aligned_picks": 4,
+            "classified_matches": 9,
+            "aligned_picks": 8,
             "contrarian_picks": 1,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.8,
-            "contrarian_rate": 0.2,
-            "aligned_evaluated_matches": 4,
-            "aligned_correct_matches": 3,
-            "aligned_efficiency": 0.75,
+            "aligned_rate": 0.888889,
+            "contrarian_rate": 0.111111,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 7,
+            "aligned_efficiency": 0.875,
             "contrarian_evaluated_matches": 1,
             "contrarian_correct_matches": 1,
             "contrarian_efficiency": 1,
-            "contrarian_advantage": 0.25,
+            "contrarian_advantage": 0.125,
             "tier": "consensus_leaning",
             "primary_insight": null
           },
@@ -39457,6 +40801,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -39464,21 +40840,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 141,
+            "classified_matches": 172,
+            "aligned_picks": 145,
             "contrarian_picks": 27,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.839286,
-            "contrarian_rate": 0.160714,
-            "aligned_evaluated_matches": 141,
-            "aligned_correct_matches": 100,
-            "aligned_efficiency": 0.70922,
+            "aligned_rate": 0.843023,
+            "contrarian_rate": 0.156977,
+            "aligned_evaluated_matches": 145,
+            "aligned_correct_matches": 104,
+            "aligned_efficiency": 0.717241,
             "contrarian_evaluated_matches": 27,
             "contrarian_correct_matches": 15,
             "contrarian_efficiency": 0.555556,
-            "contrarian_advantage": -0.153664,
+            "contrarian_advantage": -0.161685,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -40825,6 +42201,38 @@
               "match_id": "REG168",
               "pick_team_id": "PIT",
               "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
@@ -40834,21 +42242,21 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 141,
+            "classified_matches": 172,
+            "aligned_picks": 145,
             "contrarian_picks": 27,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.839286,
-            "contrarian_rate": 0.160714,
-            "aligned_evaluated_matches": 141,
-            "aligned_correct_matches": 100,
-            "aligned_efficiency": 0.70922,
+            "aligned_rate": 0.843023,
+            "contrarian_rate": 0.156977,
+            "aligned_evaluated_matches": 145,
+            "aligned_correct_matches": 104,
+            "aligned_efficiency": 0.717241,
             "contrarian_evaluated_matches": 27,
             "contrarian_correct_matches": 15,
             "contrarian_efficiency": 0.555556,
-            "contrarian_advantage": -0.153664,
+            "contrarian_advantage": -0.161685,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -42195,6 +43603,38 @@
               "match_id": "REG168",
               "pick_team_id": "PIT",
               "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
@@ -42212,22 +43652,22 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 2,
-            "aligned_picks": 2,
-            "contrarian_picks": 0,
+            "classified_matches": 6,
+            "aligned_picks": 5,
+            "contrarian_picks": 1,
             "neutral_picks": 0,
             "missing_predictions": 3,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 1,
-            "contrarian_rate": 0,
-            "aligned_evaluated_matches": 2,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 0.5,
-            "contrarian_evaluated_matches": 0,
+            "aligned_rate": 0.833333,
+            "contrarian_rate": 0.166667,
+            "aligned_evaluated_matches": 5,
+            "aligned_correct_matches": 4,
+            "aligned_efficiency": 0.8,
+            "contrarian_evaluated_matches": 1,
             "contrarian_correct_matches": 0,
-            "contrarian_efficiency": null,
-            "contrarian_advantage": null,
-            "tier": null,
+            "contrarian_efficiency": 0,
+            "contrarian_advantage": -0.8,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -42270,6 +43710,38 @@
               "classification_status": "missing_prediction",
               "evaluation_status": "not_applicable",
               "correct": null
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "ATL",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -42277,21 +43749,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 164,
-            "aligned_picks": 127,
-            "contrarian_picks": 37,
+            "classified_matches": 168,
+            "aligned_picks": 130,
+            "contrarian_picks": 38,
             "neutral_picks": 0,
             "missing_predictions": 4,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.77439,
-            "contrarian_rate": 0.22561,
-            "aligned_evaluated_matches": 127,
-            "aligned_correct_matches": 86,
-            "aligned_efficiency": 0.677165,
-            "contrarian_evaluated_matches": 37,
+            "aligned_rate": 0.77381,
+            "contrarian_rate": 0.22619,
+            "aligned_evaluated_matches": 130,
+            "aligned_correct_matches": 89,
+            "aligned_efficiency": 0.684615,
+            "contrarian_evaluated_matches": 38,
             "contrarian_correct_matches": 13,
-            "contrarian_efficiency": 0.351351,
-            "contrarian_advantage": -0.325814,
+            "contrarian_efficiency": 0.342105,
+            "contrarian_advantage": -0.34251,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -43641,27 +45113,59 @@
               "classification_status": "missing_prediction",
               "evaluation_status": "not_applicable",
               "correct": null
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "ATL",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 164,
-            "aligned_picks": 127,
-            "contrarian_picks": 37,
+            "classified_matches": 168,
+            "aligned_picks": 130,
+            "contrarian_picks": 38,
             "neutral_picks": 0,
             "missing_predictions": 4,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.77439,
-            "contrarian_rate": 0.22561,
-            "aligned_evaluated_matches": 127,
-            "aligned_correct_matches": 86,
-            "aligned_efficiency": 0.677165,
-            "contrarian_evaluated_matches": 37,
+            "aligned_rate": 0.77381,
+            "contrarian_rate": 0.22619,
+            "aligned_evaluated_matches": 130,
+            "aligned_correct_matches": 89,
+            "aligned_efficiency": 0.684615,
+            "contrarian_evaluated_matches": 38,
             "contrarian_correct_matches": 13,
-            "contrarian_efficiency": 0.351351,
-            "contrarian_advantage": -0.325814,
+            "contrarian_efficiency": 0.342105,
+            "contrarian_advantage": -0.34251,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -45011,6 +46515,38 @@
               "classification_status": "missing_prediction",
               "evaluation_status": "not_applicable",
               "correct": null
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "ATL",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -45025,17 +46561,17 @@
           "season_type": "Regular Season",
           "week": 12,
           "result": {
-            "classified_matches": 5,
-            "aligned_picks": 5,
+            "classified_matches": 9,
+            "aligned_picks": 9,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 5,
-            "aligned_correct_matches": 3,
-            "aligned_efficiency": 0.6,
+            "aligned_evaluated_matches": 9,
+            "aligned_correct_matches": 7,
+            "aligned_efficiency": 0.777778,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
@@ -45083,6 +46619,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -45090,21 +46658,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 140,
+            "classified_matches": 172,
+            "aligned_picks": 144,
             "contrarian_picks": 28,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.833333,
-            "contrarian_rate": 0.166667,
-            "aligned_evaluated_matches": 140,
-            "aligned_correct_matches": 97,
-            "aligned_efficiency": 0.692857,
+            "aligned_rate": 0.837209,
+            "contrarian_rate": 0.162791,
+            "aligned_evaluated_matches": 144,
+            "aligned_correct_matches": 101,
+            "aligned_efficiency": 0.701389,
             "contrarian_evaluated_matches": 28,
             "contrarian_correct_matches": 13,
             "contrarian_efficiency": 0.464286,
-            "contrarian_advantage": -0.228571,
+            "contrarian_advantage": -0.237103,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -46454,27 +48022,59 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 168,
-            "aligned_picks": 140,
+            "classified_matches": 172,
+            "aligned_picks": 144,
             "contrarian_picks": 28,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.833333,
-            "contrarian_rate": 0.166667,
-            "aligned_evaluated_matches": 140,
-            "aligned_correct_matches": 97,
-            "aligned_efficiency": 0.692857,
+            "aligned_rate": 0.837209,
+            "contrarian_rate": 0.162791,
+            "aligned_evaluated_matches": 144,
+            "aligned_correct_matches": 101,
+            "aligned_efficiency": 0.701389,
             "contrarian_evaluated_matches": 28,
             "contrarian_correct_matches": 13,
             "contrarian_efficiency": 0.464286,
-            "contrarian_advantage": -0.228571,
+            "contrarian_advantage": -0.237103,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -47824,6 +49424,38 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG169",
+              "pick_team_id": "CIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG172",
+              "pick_team_id": "NYG",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG174",
+              "pick_team_id": "MIN",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG175",
+              "pick_team_id": "JAX",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }

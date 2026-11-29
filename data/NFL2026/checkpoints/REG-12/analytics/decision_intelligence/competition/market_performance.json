@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_competition_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG168",
-  "evaluation_cursor": "REG168",
+  "freeze_cursor": "REG175",
+  "evaluation_cursor": "REG175",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "market_performance",
@@ -13,20 +13,20 @@
       "season_type": "Regular Season",
       "week": 12,
       "result": {
-        "evaluated_matches": 5,
-        "favorite_wins": 2,
-        "underdog_wins": 3,
+        "evaluated_matches": 9,
+        "favorite_wins": 5,
+        "underdog_wins": 4,
         "official_ties": 0,
         "pending_matches": 0,
-        "market_efficiency": 0.4,
-        "upset_rate": 0.6,
+        "market_efficiency": 0.555556,
+        "upset_rate": 0.444444,
         "consensus_comparison": {
-          "shared_evaluated_matches": 5,
-          "market_correct": 2,
-          "consensus_correct": 3,
-          "market_efficiency": 0.4,
-          "consensus_efficiency": 0.6,
-          "consensus_vs_market_delta": 0.2
+          "shared_evaluated_matches": 9,
+          "market_correct": 5,
+          "consensus_correct": 7,
+          "market_efficiency": 0.555556,
+          "consensus_efficiency": 0.777778,
+          "consensus_vs_market_delta": 0.222222
         },
         "primary_insight": {
           "insight_code": "COMMUNITY_BEATS_MARKET"
@@ -72,6 +72,38 @@
           "evaluation_status": "evaluated",
           "winner_team_id": "PIT",
           "favorite_won": false
+        },
+        {
+          "match_id": "REG169",
+          "favorite_team_id": "CIN",
+          "underdog_team_id": "NO",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CIN",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG172",
+          "favorite_team_id": "IND",
+          "underdog_team_id": "NYG",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "NYG",
+          "favorite_won": false
+        },
+        {
+          "match_id": "REG174",
+          "favorite_team_id": "MIN",
+          "underdog_team_id": "ATL",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "MIN",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG175",
+          "favorite_team_id": "JAX",
+          "underdog_team_id": "TEN",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "JAX",
+          "favorite_won": true
         }
       ]
     },
@@ -79,20 +111,20 @@
       "perspective_id": "stage:all",
       "season_type": "Regular Season",
       "result": {
-        "evaluated_matches": 167,
-        "favorite_wins": 101,
-        "underdog_wins": 65,
+        "evaluated_matches": 171,
+        "favorite_wins": 104,
+        "underdog_wins": 66,
         "official_ties": 1,
         "pending_matches": 0,
-        "market_efficiency": 0.60479,
-        "upset_rate": 0.389222,
+        "market_efficiency": 0.608187,
+        "upset_rate": 0.385965,
         "consensus_comparison": {
-          "shared_evaluated_matches": 167,
-          "market_correct": 101,
-          "consensus_correct": 111,
-          "market_efficiency": 0.60479,
-          "consensus_efficiency": 0.664671,
-          "consensus_vs_market_delta": 0.059881
+          "shared_evaluated_matches": 171,
+          "market_correct": 104,
+          "consensus_correct": 115,
+          "market_efficiency": 0.608187,
+          "consensus_efficiency": 0.672515,
+          "consensus_vs_market_delta": 0.064328
         },
         "primary_insight": {
           "insight_code": "COMMUNITY_BEATS_MARKET"
@@ -1434,26 +1466,58 @@
           "evaluation_status": "evaluated",
           "winner_team_id": "PIT",
           "favorite_won": false
+        },
+        {
+          "match_id": "REG169",
+          "favorite_team_id": "CIN",
+          "underdog_team_id": "NO",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CIN",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG172",
+          "favorite_team_id": "IND",
+          "underdog_team_id": "NYG",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "NYG",
+          "favorite_won": false
+        },
+        {
+          "match_id": "REG174",
+          "favorite_team_id": "MIN",
+          "underdog_team_id": "ATL",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "MIN",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG175",
+          "favorite_team_id": "JAX",
+          "underdog_team_id": "TEN",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "JAX",
+          "favorite_won": true
         }
       ]
     },
     {
       "perspective_id": "season:all",
       "result": {
-        "evaluated_matches": 167,
-        "favorite_wins": 101,
-        "underdog_wins": 65,
+        "evaluated_matches": 171,
+        "favorite_wins": 104,
+        "underdog_wins": 66,
         "official_ties": 1,
         "pending_matches": 0,
-        "market_efficiency": 0.60479,
-        "upset_rate": 0.389222,
+        "market_efficiency": 0.608187,
+        "upset_rate": 0.385965,
         "consensus_comparison": {
-          "shared_evaluated_matches": 167,
-          "market_correct": 101,
-          "consensus_correct": 111,
-          "market_efficiency": 0.60479,
-          "consensus_efficiency": 0.664671,
-          "consensus_vs_market_delta": 0.059881
+          "shared_evaluated_matches": 171,
+          "market_correct": 104,
+          "consensus_correct": 115,
+          "market_efficiency": 0.608187,
+          "consensus_efficiency": 0.672515,
+          "consensus_vs_market_delta": 0.064328
         },
         "primary_insight": {
           "insight_code": "COMMUNITY_BEATS_MARKET"
@@ -2795,6 +2859,38 @@
           "evaluation_status": "evaluated",
           "winner_team_id": "PIT",
           "favorite_won": false
+        },
+        {
+          "match_id": "REG169",
+          "favorite_team_id": "CIN",
+          "underdog_team_id": "NO",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CIN",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG172",
+          "favorite_team_id": "IND",
+          "underdog_team_id": "NYG",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "NYG",
+          "favorite_won": false
+        },
+        {
+          "match_id": "REG174",
+          "favorite_team_id": "MIN",
+          "underdog_team_id": "ATL",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "MIN",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG175",
+          "favorite_team_id": "JAX",
+          "underdog_team_id": "TEN",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "JAX",
+          "favorite_won": true
         }
       ]
     }
