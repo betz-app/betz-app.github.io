@@ -88,15 +88,33 @@
       "user_id": "DIEGOMAGANA",
       "decision_highlights": {
         "status": "provisional",
-        "reason_code": "NO_QUALIFYING_EVENTS",
+        "reason_code": null,
         "period_id": "REG-12",
         "supermajority_attempts": {
-          "evaluated": 0,
+          "evaluated": 1,
           "correct": 0,
-          "incorrect": 0,
-          "accuracy_rate": null
+          "incorrect": 1,
+          "accuracy_rate": 0
         },
-        "events": []
+        "events": [
+          {
+            "insight_code": "INCORRECT_AGAINST_SUPERMAJORITY",
+            "evidence": {
+              "match_id": "REG174",
+              "sort_order": 174,
+              "selected_team_id": "MIA",
+              "winner_team_id": "NYJ",
+              "registered_players": 17,
+              "valid_predictions": 17,
+              "minimum_sample": 9,
+              "majority_team_id": "NYJ",
+              "majority_count": 16,
+              "minority_count": 1,
+              "majority_rate": 0.941176,
+              "player_correct": false
+            }
+          }
+        ]
       }
     },
     {
