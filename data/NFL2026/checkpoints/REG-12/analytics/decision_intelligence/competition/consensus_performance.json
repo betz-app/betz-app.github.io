@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_competition_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG178",
-  "evaluation_cursor": "REG178",
+  "freeze_cursor": "REG179",
+  "evaluation_cursor": "REG179",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "consensus_performance",
@@ -13,11 +13,11 @@
       "season_type": "Regular Season",
       "week": 12,
       "result": {
-        "evaluated_matches": 15,
+        "evaluated_matches": 16,
         "correct_matches": 12,
-        "incorrect_matches": 3,
+        "incorrect_matches": 4,
         "pending_matches": 0,
-        "consensus_efficiency": 0.8
+        "consensus_efficiency": 0.75
       },
       "matches": [
         {
@@ -109,6 +109,12 @@
           "consensus_team_id": "NE",
           "evaluation_status": "evaluated",
           "correct": true
+        },
+        {
+          "match_id": "REG179",
+          "consensus_team_id": "TB",
+          "evaluation_status": "evaluated",
+          "correct": false
         }
       ]
     },
@@ -116,11 +122,11 @@
       "perspective_id": "stage:all",
       "season_type": "Regular Season",
       "result": {
-        "evaluated_matches": 178,
+        "evaluated_matches": 179,
         "correct_matches": 121,
-        "incorrect_matches": 57,
+        "incorrect_matches": 58,
         "pending_matches": 0,
-        "consensus_efficiency": 0.679775
+        "consensus_efficiency": 0.675978
       },
       "matches": [
         {
@@ -1190,17 +1196,23 @@
           "consensus_team_id": "NE",
           "evaluation_status": "evaluated",
           "correct": true
+        },
+        {
+          "match_id": "REG179",
+          "consensus_team_id": "TB",
+          "evaluation_status": "evaluated",
+          "correct": false
         }
       ]
     },
     {
       "perspective_id": "season:all",
       "result": {
-        "evaluated_matches": 178,
+        "evaluated_matches": 179,
         "correct_matches": 121,
-        "incorrect_matches": 57,
+        "incorrect_matches": 58,
         "pending_matches": 0,
-        "consensus_efficiency": 0.679775
+        "consensus_efficiency": 0.675978
       },
       "matches": [
         {
@@ -2270,6 +2282,12 @@
           "consensus_team_id": "NE",
           "evaluation_status": "evaluated",
           "correct": true
+        },
+        {
+          "match_id": "REG179",
+          "consensus_team_id": "TB",
+          "evaluation_status": "evaluated",
+          "correct": false
         }
       ]
     }
