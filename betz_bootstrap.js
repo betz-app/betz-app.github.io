@@ -11,8 +11,8 @@
  *   3. Load betz-runtime.json and validate it.
  *   4. Perform a TOKEN-LESS handshake (receiver_info) and require an EXACT match
  *      of environment / competition_id / period_id / deployment_id.
- *   5. Only AFTER an exact match may a token be persisted (namespaced by
- *      deployment_id + competition_id) or a previously stored token recovered.
+ *   5. Only AFTER an exact match may a stored token be recovered. The page
+ *      persists a new token only after the receiver identifies the player.
  *   6. On ANY failure: no token is persisted, no stored token is recovered or
  *      transmitted, and capture stays BLOCKED (fail-closed).
  * ========================================================================== */
@@ -92,9 +92,13 @@
         return { status: "BLOCKED", reason: reason, token: "", display_name: incoming.name || "" };
     }
 
+    function rememberVerifiedToken(storage, key, token) {
+        if (key && token) safeStorage(storage, "set", key, token);
+    }
+
     // deps: { locationHref, replaceState, storage, loadRuntime(), fetchReceiverInfo(url) }
     function runBootstrap(deps) {
-        var incoming = readAndStripKey(deps.locationHref, deps.replaceState);
+        var incoming = deps.incoming || readAndStripKey(deps.locationHref, deps.replaceState);
         purgeLegacyToken(deps.storage);
 
         // Fail closed if the token could not be removed from the URL.
@@ -116,13 +120,7 @@
                         if (!verdict.ok) throw { blockReason: verdict.reason };
 
                         var key = tokenStorageKey(runtime);
-                        var token = "";
-                        if (incoming.token) {
-                            safeStorage(deps.storage, "set", key, incoming.token);
-                            token = incoming.token;
-                        } else {
-                            token = safeStorage(deps.storage, "get", key);
-                        }
+                        var token = incoming.token || safeStorage(deps.storage, "get", key);
                         return {
                             status: token ? "READY" : "NEEDS_LINK",
                             reason: token ? null : "NO_STORED_TOKEN",
@@ -148,6 +146,7 @@
         validateRuntime: validateRuntime,
         evaluateHandshake: evaluateHandshake,
         tokenStorageKey: tokenStorageKey,
+        rememberVerifiedToken: rememberVerifiedToken,
         runBootstrap: runBootstrap
     };
 });
