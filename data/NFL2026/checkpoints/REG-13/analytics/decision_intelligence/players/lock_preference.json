@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_player_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG189",
-  "evaluation_cursor": "REG189",
+  "freeze_cursor": "REG191",
+  "evaluation_cursor": "REG191",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "lock_preference",
@@ -229,16 +229,28 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "valid_locks": 12,
-            "missing_locks": 1,
+            "valid_locks": 13,
+            "missing_locks": 0,
             "preference_status": "no_recurring_preference",
             "top_lock_team": null,
             "distribution": [
               {
                 "rank": 1,
+                "team_id": "BUF",
+                "lock_count": 2,
+                "lock_share": 0.153846,
+                "periods_with_locks": 2,
+                "evaluated_locks": 2,
+                "correct_locks": 1,
+                "incorrect_locks": 1,
+                "pending_locks": 0,
+                "efficiency": 0.5
+              },
+              {
+                "rank": 1,
                 "team_id": "JAX",
                 "lock_count": 2,
-                "lock_share": 0.166667,
+                "lock_share": 0.153846,
                 "periods_with_locks": 2,
                 "evaluated_locks": 2,
                 "correct_locks": 2,
@@ -250,7 +262,7 @@
                 "rank": 1,
                 "team_id": "KC",
                 "lock_count": 2,
-                "lock_share": 0.166667,
+                "lock_share": 0.153846,
                 "periods_with_locks": 2,
                 "evaluated_locks": 2,
                 "correct_locks": 2,
@@ -259,10 +271,10 @@
                 "efficiency": 1
               },
               {
-                "rank": 3,
+                "rank": 4,
                 "team_id": "BAL",
                 "lock_count": 1,
-                "lock_share": 0.083333,
+                "lock_share": 0.076923,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 1,
@@ -271,22 +283,10 @@
                 "efficiency": 1
               },
               {
-                "rank": 3,
-                "team_id": "BUF",
-                "lock_count": 1,
-                "lock_share": 0.083333,
-                "periods_with_locks": 1,
-                "evaluated_locks": 1,
-                "correct_locks": 1,
-                "incorrect_locks": 0,
-                "pending_locks": 0,
-                "efficiency": 1
-              },
-              {
-                "rank": 3,
+                "rank": 4,
                 "team_id": "CHI",
                 "lock_count": 1,
-                "lock_share": 0.083333,
+                "lock_share": 0.076923,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 1,
@@ -295,10 +295,10 @@
                 "efficiency": 1
               },
               {
-                "rank": 3,
+                "rank": 4,
                 "team_id": "CIN",
                 "lock_count": 1,
-                "lock_share": 0.083333,
+                "lock_share": 0.076923,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 1,
@@ -307,10 +307,10 @@
                 "efficiency": 1
               },
               {
-                "rank": 3,
+                "rank": 4,
                 "team_id": "DAL",
                 "lock_count": 1,
-                "lock_share": 0.083333,
+                "lock_share": 0.076923,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 0,
@@ -319,10 +319,10 @@
                 "efficiency": 0
               },
               {
-                "rank": 3,
+                "rank": 4,
                 "team_id": "LAC",
                 "lock_count": 1,
-                "lock_share": 0.083333,
+                "lock_share": 0.076923,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 0,
@@ -331,10 +331,10 @@
                 "efficiency": 0
               },
               {
-                "rank": 3,
+                "rank": 4,
                 "team_id": "MIN",
                 "lock_count": 1,
-                "lock_share": 0.083333,
+                "lock_share": 0.076923,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 1,
@@ -343,10 +343,10 @@
                 "efficiency": 1
               },
               {
-                "rank": 3,
+                "rank": 4,
                 "team_id": "SF",
                 "lock_count": 1,
-                "lock_share": 0.083333,
+                "lock_share": 0.076923,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 1,
@@ -443,6 +443,13 @@
               "lock_team_id": "JAX",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG191",
+              "period_id": "180_REG180",
+              "lock_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -791,41 +798,41 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "valid_locks": 10,
-            "missing_locks": 3,
+            "valid_locks": 11,
+            "missing_locks": 2,
             "preference_status": "preference_available",
             "top_lock_team": {
               "rank": 1,
               "team_id": "CAR",
-              "lock_count": 9,
-              "lock_share": 0.9,
-              "periods_with_locks": 9,
-              "evaluated_locks": 9,
+              "lock_count": 10,
+              "lock_share": 0.909091,
+              "periods_with_locks": 10,
+              "evaluated_locks": 10,
               "correct_locks": 5,
-              "incorrect_locks": 4,
+              "incorrect_locks": 5,
               "pending_locks": 0,
-              "efficiency": 0.555556,
-              "overall_lock_efficiency": 0.5,
-              "efficiency_delta": 0.055556
+              "efficiency": 0.5,
+              "overall_lock_efficiency": 0.454545,
+              "efficiency_delta": 0.045455
             },
             "distribution": [
               {
                 "rank": 1,
                 "team_id": "CAR",
-                "lock_count": 9,
-                "lock_share": 0.9,
-                "periods_with_locks": 9,
-                "evaluated_locks": 9,
+                "lock_count": 10,
+                "lock_share": 0.909091,
+                "periods_with_locks": 10,
+                "evaluated_locks": 10,
                 "correct_locks": 5,
-                "incorrect_locks": 4,
+                "incorrect_locks": 5,
                 "pending_locks": 0,
-                "efficiency": 0.555556
+                "efficiency": 0.5
               },
               {
                 "rank": 2,
                 "team_id": "CHI",
                 "lock_count": 1,
-                "lock_share": 0.1,
+                "lock_share": 0.090909,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 0,
@@ -835,7 +842,7 @@
               }
             ],
             "primary_insight": {
-              "insight_code": "TOP_LOCK_TEAM_ABOVE_BASELINE"
+              "insight_code": "TOP_LOCK_TEAM_IN_LINE_WITH_BASELINE"
             }
           },
           "matches": [
@@ -908,6 +915,13 @@
               "lock_team_id": "CAR",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG190",
+              "period_id": "180_REG180",
+              "lock_team_id": "CAR",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -1341,29 +1355,29 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "valid_locks": 10,
-            "missing_locks": 3,
+            "valid_locks": 11,
+            "missing_locks": 2,
             "preference_status": "preference_available",
             "top_lock_team": {
               "rank": 1,
               "team_id": "KC",
               "lock_count": 6,
-              "lock_share": 0.6,
+              "lock_share": 0.545455,
               "periods_with_locks": 6,
               "evaluated_locks": 6,
               "correct_locks": 4,
               "incorrect_locks": 2,
               "pending_locks": 0,
               "efficiency": 0.666667,
-              "overall_lock_efficiency": 0.4,
-              "efficiency_delta": 0.266667
+              "overall_lock_efficiency": 0.363636,
+              "efficiency_delta": 0.303031
             },
             "distribution": [
               {
                 "rank": 1,
                 "team_id": "KC",
                 "lock_count": 6,
-                "lock_share": 0.6,
+                "lock_share": 0.545455,
                 "periods_with_locks": 6,
                 "evaluated_locks": 6,
                 "correct_locks": 4,
@@ -1375,7 +1389,19 @@
                 "rank": 2,
                 "team_id": "BAL",
                 "lock_count": 1,
-                "lock_share": 0.1,
+                "lock_share": 0.090909,
+                "periods_with_locks": 1,
+                "evaluated_locks": 1,
+                "correct_locks": 0,
+                "incorrect_locks": 1,
+                "pending_locks": 0,
+                "efficiency": 0
+              },
+              {
+                "rank": 2,
+                "team_id": "BUF",
+                "lock_count": 1,
+                "lock_share": 0.090909,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 0,
@@ -1387,7 +1413,7 @@
                 "rank": 2,
                 "team_id": "DAL",
                 "lock_count": 1,
-                "lock_share": 0.1,
+                "lock_share": 0.090909,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 0,
@@ -1399,7 +1425,7 @@
                 "rank": 2,
                 "team_id": "HOU",
                 "lock_count": 1,
-                "lock_share": 0.1,
+                "lock_share": 0.090909,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 0,
@@ -1411,7 +1437,7 @@
                 "rank": 2,
                 "team_id": "PHI",
                 "lock_count": 1,
-                "lock_share": 0.1,
+                "lock_share": 0.090909,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 0,
@@ -1492,6 +1518,13 @@
               "match_id": "REG167",
               "period_id": "164_REG164",
               "lock_team_id": "KC",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG191",
+              "period_id": "180_REG180",
+              "lock_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -2791,28 +2824,28 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "valid_locks": 11,
-            "missing_locks": 2,
+            "valid_locks": 12,
+            "missing_locks": 1,
             "preference_status": "no_recurring_preference",
             "top_lock_team": null,
             "distribution": [
               {
                 "rank": 1,
                 "team_id": "BUF",
-                "lock_count": 2,
-                "lock_share": 0.181818,
-                "periods_with_locks": 2,
-                "evaluated_locks": 2,
+                "lock_count": 3,
+                "lock_share": 0.25,
+                "periods_with_locks": 3,
+                "evaluated_locks": 3,
                 "correct_locks": 2,
-                "incorrect_locks": 0,
+                "incorrect_locks": 1,
                 "pending_locks": 0,
-                "efficiency": 1
+                "efficiency": 0.666667
               },
               {
-                "rank": 1,
+                "rank": 2,
                 "team_id": "PHI",
                 "lock_count": 2,
-                "lock_share": 0.181818,
+                "lock_share": 0.166667,
                 "periods_with_locks": 2,
                 "evaluated_locks": 2,
                 "correct_locks": 1,
@@ -2821,10 +2854,10 @@
                 "efficiency": 0.5
               },
               {
-                "rank": 1,
+                "rank": 2,
                 "team_id": "PIT",
                 "lock_count": 2,
-                "lock_share": 0.181818,
+                "lock_share": 0.166667,
                 "periods_with_locks": 2,
                 "evaluated_locks": 2,
                 "correct_locks": 2,
@@ -2836,7 +2869,7 @@
                 "rank": 4,
                 "team_id": "CIN",
                 "lock_count": 1,
-                "lock_share": 0.090909,
+                "lock_share": 0.083333,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 1,
@@ -2848,7 +2881,7 @@
                 "rank": 4,
                 "team_id": "DEN",
                 "lock_count": 1,
-                "lock_share": 0.090909,
+                "lock_share": 0.083333,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 1,
@@ -2860,7 +2893,7 @@
                 "rank": 4,
                 "team_id": "KC",
                 "lock_count": 1,
-                "lock_share": 0.090909,
+                "lock_share": 0.083333,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 1,
@@ -2872,7 +2905,7 @@
                 "rank": 4,
                 "team_id": "NYJ",
                 "lock_count": 1,
-                "lock_share": 0.090909,
+                "lock_share": 0.083333,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 0,
@@ -2884,7 +2917,7 @@
                 "rank": 4,
                 "team_id": "SF",
                 "lock_count": 1,
-                "lock_share": 0.090909,
+                "lock_share": 0.083333,
                 "periods_with_locks": 1,
                 "evaluated_locks": 1,
                 "correct_locks": 1,
@@ -2974,6 +3007,13 @@
               "lock_team_id": "CIN",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG191",
+              "period_id": "180_REG180",
+              "lock_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }

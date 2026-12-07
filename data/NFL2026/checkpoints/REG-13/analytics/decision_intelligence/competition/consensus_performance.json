@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_competition_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG189",
-  "evaluation_cursor": "REG189",
+  "freeze_cursor": "REG191",
+  "evaluation_cursor": "REG191",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "consensus_performance",
@@ -13,11 +13,11 @@
       "season_type": "Regular Season",
       "week": 13,
       "result": {
-        "evaluated_matches": 10,
-        "correct_matches": 7,
-        "incorrect_matches": 3,
+        "evaluated_matches": 12,
+        "correct_matches": 8,
+        "incorrect_matches": 4,
         "pending_matches": 0,
-        "consensus_efficiency": 0.7
+        "consensus_efficiency": 0.666667
       },
       "matches": [
         {
@@ -79,6 +79,18 @@
           "consensus_team_id": "DEN",
           "evaluation_status": "evaluated",
           "correct": true
+        },
+        {
+          "match_id": "REG190",
+          "consensus_team_id": "MIN",
+          "evaluation_status": "evaluated",
+          "correct": true
+        },
+        {
+          "match_id": "REG191",
+          "consensus_team_id": "BUF",
+          "evaluation_status": "evaluated",
+          "correct": false
         }
       ]
     },
@@ -86,11 +98,11 @@
       "perspective_id": "stage:all",
       "season_type": "Regular Season",
       "result": {
-        "evaluated_matches": 189,
-        "correct_matches": 128,
-        "incorrect_matches": 61,
+        "evaluated_matches": 191,
+        "correct_matches": 129,
+        "incorrect_matches": 62,
         "pending_matches": 0,
-        "consensus_efficiency": 0.677249
+        "consensus_efficiency": 0.675393
       },
       "matches": [
         {
@@ -1226,17 +1238,29 @@
           "consensus_team_id": "DEN",
           "evaluation_status": "evaluated",
           "correct": true
+        },
+        {
+          "match_id": "REG190",
+          "consensus_team_id": "MIN",
+          "evaluation_status": "evaluated",
+          "correct": true
+        },
+        {
+          "match_id": "REG191",
+          "consensus_team_id": "BUF",
+          "evaluation_status": "evaluated",
+          "correct": false
         }
       ]
     },
     {
       "perspective_id": "season:all",
       "result": {
-        "evaluated_matches": 189,
-        "correct_matches": 128,
-        "incorrect_matches": 61,
+        "evaluated_matches": 191,
+        "correct_matches": 129,
+        "incorrect_matches": 62,
         "pending_matches": 0,
-        "consensus_efficiency": 0.677249
+        "consensus_efficiency": 0.675393
       },
       "matches": [
         {
@@ -2372,6 +2396,18 @@
           "consensus_team_id": "DEN",
           "evaluation_status": "evaluated",
           "correct": true
+        },
+        {
+          "match_id": "REG190",
+          "consensus_team_id": "MIN",
+          "evaluation_status": "evaluated",
+          "correct": true
+        },
+        {
+          "match_id": "REG191",
+          "consensus_team_id": "BUF",
+          "evaluation_status": "evaluated",
+          "correct": false
         }
       ]
     }
