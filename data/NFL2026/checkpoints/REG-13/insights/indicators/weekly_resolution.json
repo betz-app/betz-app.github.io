@@ -3,73 +3,244 @@
   "contract_version": "1.0",
   "competition_id": "NFL2026",
   "freeze_cursor": "REG193",
-  "evaluation_cursor": "REG192",
+  "evaluation_cursor": "REG193",
   "indicator_id": "weekly_resolution",
   "players": [
     {
       "user_id": "ADOLFO_LOZANO",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
-        "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "LOST_TIEBREAK",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
+        "eliminated_at_criterion_id": "lock_total_points_distance",
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 114,
+          "extra_points": 14,
+          "total_points": 128,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 10
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 4
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 10,
+          "extra_points": 2,
+          "total_points": 12,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "BTO_Z",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 127,
+          "extra_points": 12,
+          "total_points": 139,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 10
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 2
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 8,
+          "extra_points": 0,
+          "total_points": 8,
           "extra_breakdown": []
         }
       }
@@ -77,67 +248,238 @@
     {
       "user_id": "CHIEFS_FAN",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 125,
+          "extra_points": 19,
+          "total_points": 144,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 10
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 9
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 8,
+          "extra_points": 2,
+          "total_points": 10,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "DAVIDMAGANA",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 109,
+          "extra_points": 8,
+          "total_points": 117,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 6
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 2
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 7,
+          "extra_points": 0,
+          "total_points": 7,
           "extra_breakdown": []
         }
       }
@@ -145,33 +487,113 @@
     {
       "user_id": "DIEGOMAGANA",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 113,
+          "extra_points": 6,
+          "total_points": 119,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 5
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 1
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 8,
+          "extra_points": 0,
+          "total_points": 8,
           "extra_breakdown": []
         }
       }
@@ -179,101 +601,358 @@
     {
       "user_id": "EZC",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
-        "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "LOST_TIEBREAK",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
+        "eliminated_at_criterion_id": "lock_total_points_distance",
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 111,
+          "extra_points": 8,
+          "total_points": 119,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 6
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 2
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 11,
+          "extra_points": 1,
+          "total_points": 12,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "GABOBC",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "WON_TIEBREAK",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 122,
+          "extra_points": 16,
+          "total_points": 138,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 11
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 5
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 10,
+          "extra_points": 2,
+          "total_points": 12,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "GOLDEN_EAGLE",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 117,
+          "extra_points": 8,
+          "total_points": 125,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 4
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 4
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 7,
+          "extra_points": 0,
+          "total_points": 7,
           "extra_breakdown": []
         }
       }
@@ -281,237 +960,843 @@
     {
       "user_id": "GSG",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 127,
+          "extra_points": 12,
+          "total_points": 139,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 7
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 5
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 9,
+          "extra_points": 2,
+          "total_points": 11,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "HZE",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 129,
+          "extra_points": 20,
+          "total_points": 149,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 11
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 9
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 7,
+          "extra_points": 1,
+          "total_points": 8,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "JMTZCELIZ",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 123,
+          "extra_points": 14,
+          "total_points": 137,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 11
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 3
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 8,
+          "extra_points": 1,
+          "total_points": 9,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "LJMV",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 121,
+          "extra_points": 14,
+          "total_points": 135,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 11
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 3
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 8,
+          "extra_points": 1,
+          "total_points": 9,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "MARIOVILLARREAL",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 128,
+          "extra_points": 13,
+          "total_points": 141,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 9
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 4
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 9,
+          "extra_points": 1,
+          "total_points": 10,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "NSA",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 127,
+          "extra_points": 12,
+          "total_points": 139,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 9
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 3
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 9,
+          "extra_points": 2,
+          "total_points": 11,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "PACOT",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 133,
+          "extra_points": 16,
+          "total_points": 149,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 9
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 7
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 10,
+          "extra_points": 0,
+          "total_points": 10,
           "extra_breakdown": []
         }
       }
@@ -519,33 +1804,113 @@
     {
       "user_id": "PEPE_SANCHEZ",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 118,
+          "extra_points": 10,
+          "total_points": 128,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 6
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 4
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 10,
+          "extra_points": 0,
+          "total_points": 10,
           "extra_breakdown": []
         }
       }
@@ -553,34 +1918,125 @@
     {
       "user_id": "YEU",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-13/period_results.json#180_REG180",
+        "initial_tied_user_ids": [
+          "ADOLFO_LOZANO",
+          "EZC",
+          "GABOBC"
+        ],
+        "winner_ids": [
+          "GABOBC"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "ADOLFO_LOZANO",
+              "EZC",
+              "GABOBC"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "GABOBC"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "ADOLFO_LOZANO",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 10,
+            "predicted_total_points": 30,
+            "actual_total_points": 51,
+            "total_points_distance": 21,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "EZC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 20,
+            "predicted_away_score": 5,
+            "predicted_total_points": 25,
+            "actual_total_points": 51,
+            "total_points_distance": 26,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "GABOBC",
+            "eligible": true,
+            "match_id": "REG188",
+            "winner_correct": true,
+            "predicted_home_score": 23,
+            "predicted_away_score": 13,
+            "predicted_total_points": 36,
+            "actual_total_points": 51,
+            "total_points_distance": 15,
+            "eliminated_at_criterion_id": null
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 127,
+          "extra_points": 17,
+          "total_points": 144,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 11
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 6
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 9,
+          "extra_points": 2,
+          "total_points": 11,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 1
+            }
+          ]
         }
       }
     }
