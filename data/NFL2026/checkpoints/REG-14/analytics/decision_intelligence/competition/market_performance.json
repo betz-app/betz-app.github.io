@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_competition_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG194",
-  "evaluation_cursor": "REG194",
+  "freeze_cursor": "REG204",
+  "evaluation_cursor": "REG204",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "market_performance",
@@ -13,22 +13,24 @@
       "season_type": "Regular Season",
       "week": 14,
       "result": {
-        "evaluated_matches": 1,
-        "favorite_wins": 0,
-        "underdog_wins": 1,
+        "evaluated_matches": 7,
+        "favorite_wins": 5,
+        "underdog_wins": 2,
         "official_ties": 0,
         "pending_matches": 0,
-        "market_efficiency": 0,
-        "upset_rate": 1,
+        "market_efficiency": 0.714286,
+        "upset_rate": 0.285714,
         "consensus_comparison": {
-          "shared_evaluated_matches": 1,
-          "market_correct": 0,
-          "consensus_correct": 1,
-          "market_efficiency": 0,
-          "consensus_efficiency": 1,
-          "consensus_vs_market_delta": 1
+          "shared_evaluated_matches": 7,
+          "market_correct": 5,
+          "consensus_correct": 5,
+          "market_efficiency": 0.714286,
+          "consensus_efficiency": 0.714286,
+          "consensus_vs_market_delta": 0
         },
-        "primary_insight": null
+        "primary_insight": {
+          "insight_code": "NO_CLEAR_COLLECTIVE_EDGE"
+        }
       },
       "matches": [
         {
@@ -38,6 +40,54 @@
           "evaluation_status": "evaluated",
           "winner_team_id": "MIN",
           "favorite_won": false
+        },
+        {
+          "match_id": "REG196",
+          "favorite_team_id": "CAR",
+          "underdog_team_id": "NO",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CAR",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG197",
+          "favorite_team_id": "CLE",
+          "underdog_team_id": "ATL",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CLE",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG198",
+          "favorite_team_id": "DET",
+          "underdog_team_id": "TEN",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "DET",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG199",
+          "favorite_team_id": "CHI",
+          "underdog_team_id": "MIA",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CHI",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG202",
+          "favorite_team_id": "HOU",
+          "underdog_team_id": "WSH",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "WSH",
+          "favorite_won": false
+        },
+        {
+          "match_id": "REG204",
+          "favorite_team_id": "CIN",
+          "underdog_team_id": "KC",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CIN",
+          "favorite_won": true
         }
       ]
     },
@@ -45,20 +95,20 @@
       "perspective_id": "stage:all",
       "season_type": "Regular Season",
       "result": {
-        "evaluated_matches": 193,
-        "favorite_wins": 115,
-        "underdog_wins": 77,
+        "evaluated_matches": 199,
+        "favorite_wins": 120,
+        "underdog_wins": 78,
         "official_ties": 1,
         "pending_matches": 0,
-        "market_efficiency": 0.595855,
-        "upset_rate": 0.398964,
+        "market_efficiency": 0.603015,
+        "upset_rate": 0.39196,
         "consensus_comparison": {
-          "shared_evaluated_matches": 193,
-          "market_correct": 115,
-          "consensus_correct": 130,
-          "market_efficiency": 0.595855,
-          "consensus_efficiency": 0.673575,
-          "consensus_vs_market_delta": 0.07772
+          "shared_evaluated_matches": 199,
+          "market_correct": 120,
+          "consensus_correct": 134,
+          "market_efficiency": 0.603015,
+          "consensus_efficiency": 0.673367,
+          "consensus_vs_market_delta": 0.070352
         },
         "primary_insight": {
           "insight_code": "COMMUNITY_BEATS_MARKET"
@@ -1608,26 +1658,74 @@
           "evaluation_status": "evaluated",
           "winner_team_id": "MIN",
           "favorite_won": false
+        },
+        {
+          "match_id": "REG196",
+          "favorite_team_id": "CAR",
+          "underdog_team_id": "NO",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CAR",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG197",
+          "favorite_team_id": "CLE",
+          "underdog_team_id": "ATL",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CLE",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG198",
+          "favorite_team_id": "DET",
+          "underdog_team_id": "TEN",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "DET",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG199",
+          "favorite_team_id": "CHI",
+          "underdog_team_id": "MIA",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CHI",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG202",
+          "favorite_team_id": "HOU",
+          "underdog_team_id": "WSH",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "WSH",
+          "favorite_won": false
+        },
+        {
+          "match_id": "REG204",
+          "favorite_team_id": "CIN",
+          "underdog_team_id": "KC",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CIN",
+          "favorite_won": true
         }
       ]
     },
     {
       "perspective_id": "season:all",
       "result": {
-        "evaluated_matches": 193,
-        "favorite_wins": 115,
-        "underdog_wins": 77,
+        "evaluated_matches": 199,
+        "favorite_wins": 120,
+        "underdog_wins": 78,
         "official_ties": 1,
         "pending_matches": 0,
-        "market_efficiency": 0.595855,
-        "upset_rate": 0.398964,
+        "market_efficiency": 0.603015,
+        "upset_rate": 0.39196,
         "consensus_comparison": {
-          "shared_evaluated_matches": 193,
-          "market_correct": 115,
-          "consensus_correct": 130,
-          "market_efficiency": 0.595855,
-          "consensus_efficiency": 0.673575,
-          "consensus_vs_market_delta": 0.07772
+          "shared_evaluated_matches": 199,
+          "market_correct": 120,
+          "consensus_correct": 134,
+          "market_efficiency": 0.603015,
+          "consensus_efficiency": 0.673367,
+          "consensus_vs_market_delta": 0.070352
         },
         "primary_insight": {
           "insight_code": "COMMUNITY_BEATS_MARKET"
@@ -3177,6 +3275,54 @@
           "evaluation_status": "evaluated",
           "winner_team_id": "MIN",
           "favorite_won": false
+        },
+        {
+          "match_id": "REG196",
+          "favorite_team_id": "CAR",
+          "underdog_team_id": "NO",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CAR",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG197",
+          "favorite_team_id": "CLE",
+          "underdog_team_id": "ATL",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CLE",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG198",
+          "favorite_team_id": "DET",
+          "underdog_team_id": "TEN",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "DET",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG199",
+          "favorite_team_id": "CHI",
+          "underdog_team_id": "MIA",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CHI",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG202",
+          "favorite_team_id": "HOU",
+          "underdog_team_id": "WSH",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "WSH",
+          "favorite_won": false
+        },
+        {
+          "match_id": "REG204",
+          "favorite_team_id": "CIN",
+          "underdog_team_id": "KC",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "CIN",
+          "favorite_won": true
         }
       ]
     }

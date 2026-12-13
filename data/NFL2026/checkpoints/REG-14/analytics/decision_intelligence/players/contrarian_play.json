@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_player_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG194",
-  "evaluation_cursor": "REG194",
+  "freeze_cursor": "REG204",
+  "evaluation_cursor": "REG204",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "contrarian_play",
@@ -17,22 +17,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 0,
-            "aligned_picks": 0,
-            "contrarian_picks": 0,
+            "classified_matches": 7,
+            "aligned_picks": 5,
+            "contrarian_picks": 2,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": null,
-            "contrarian_rate": null,
-            "aligned_evaluated_matches": 0,
-            "aligned_correct_matches": 0,
-            "aligned_efficiency": null,
-            "contrarian_evaluated_matches": 0,
-            "contrarian_correct_matches": 0,
-            "contrarian_efficiency": null,
-            "contrarian_advantage": null,
-            "tier": null,
+            "aligned_rate": 0.714286,
+            "contrarian_rate": 0.285714,
+            "aligned_evaluated_matches": 5,
+            "aligned_correct_matches": 3,
+            "aligned_efficiency": 0.6,
+            "contrarian_evaluated_matches": 2,
+            "contrarian_correct_matches": 1,
+            "contrarian_efficiency": 0.5,
+            "contrarian_advantage": -0.1,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -43,6 +43,62 @@
               "classification_status": "missing_prediction",
               "evaluation_status": "not_applicable",
               "correct": null
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "NO",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "IND",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -50,21 +106,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 181,
-            "aligned_picks": 138,
-            "contrarian_picks": 43,
+            "classified_matches": 188,
+            "aligned_picks": 143,
+            "contrarian_picks": 45,
             "neutral_picks": 0,
             "missing_predictions": 13,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.762431,
-            "contrarian_rate": 0.237569,
-            "aligned_evaluated_matches": 138,
-            "aligned_correct_matches": 97,
-            "aligned_efficiency": 0.702899,
-            "contrarian_evaluated_matches": 43,
-            "contrarian_correct_matches": 17,
-            "contrarian_efficiency": 0.395349,
-            "contrarian_advantage": -0.30755,
+            "aligned_rate": 0.760638,
+            "contrarian_rate": 0.239362,
+            "aligned_evaluated_matches": 143,
+            "aligned_correct_matches": 100,
+            "aligned_efficiency": 0.699301,
+            "contrarian_evaluated_matches": 45,
+            "contrarian_correct_matches": 18,
+            "contrarian_efficiency": 0.4,
+            "contrarian_advantage": -0.299301,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -1622,27 +1678,83 @@
               "classification_status": "missing_prediction",
               "evaluation_status": "not_applicable",
               "correct": null
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "NO",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "IND",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 181,
-            "aligned_picks": 138,
-            "contrarian_picks": 43,
+            "classified_matches": 188,
+            "aligned_picks": 143,
+            "contrarian_picks": 45,
             "neutral_picks": 0,
             "missing_predictions": 13,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.762431,
-            "contrarian_rate": 0.237569,
-            "aligned_evaluated_matches": 138,
-            "aligned_correct_matches": 97,
-            "aligned_efficiency": 0.702899,
-            "contrarian_evaluated_matches": 43,
-            "contrarian_correct_matches": 17,
-            "contrarian_efficiency": 0.395349,
-            "contrarian_advantage": -0.30755,
+            "aligned_rate": 0.760638,
+            "contrarian_rate": 0.239362,
+            "aligned_evaluated_matches": 143,
+            "aligned_correct_matches": 100,
+            "aligned_efficiency": 0.699301,
+            "contrarian_evaluated_matches": 45,
+            "contrarian_correct_matches": 18,
+            "contrarian_efficiency": 0.4,
+            "contrarian_advantage": -0.299301,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -3200,6 +3312,62 @@
               "classification_status": "missing_prediction",
               "evaluation_status": "not_applicable",
               "correct": null
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "NO",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "IND",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -3214,22 +3382,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
+            "classified_matches": 8,
+            "aligned_picks": 8,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 1,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.625,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
             "contrarian_advantage": null,
-            "tier": null,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -3240,6 +3408,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -3247,21 +3471,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 178,
+            "classified_matches": 201,
+            "aligned_picks": 185,
             "contrarian_picks": 16,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.917526,
-            "contrarian_rate": 0.082474,
-            "aligned_evaluated_matches": 178,
-            "aligned_correct_matches": 122,
-            "aligned_efficiency": 0.685393,
+            "aligned_rate": 0.920398,
+            "contrarian_rate": 0.079602,
+            "aligned_evaluated_matches": 185,
+            "aligned_correct_matches": 126,
+            "aligned_efficiency": 0.681081,
             "contrarian_evaluated_matches": 16,
             "contrarian_correct_matches": 6,
             "contrarian_efficiency": 0.375,
-            "contrarian_advantage": -0.310393,
+            "contrarian_advantage": -0.306081,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -4819,27 +5043,83 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 178,
+            "classified_matches": 201,
+            "aligned_picks": 185,
             "contrarian_picks": 16,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.917526,
-            "contrarian_rate": 0.082474,
-            "aligned_evaluated_matches": 178,
-            "aligned_correct_matches": 122,
-            "aligned_efficiency": 0.685393,
+            "aligned_rate": 0.920398,
+            "contrarian_rate": 0.079602,
+            "aligned_evaluated_matches": 185,
+            "aligned_correct_matches": 126,
+            "aligned_efficiency": 0.681081,
             "contrarian_evaluated_matches": 16,
             "contrarian_correct_matches": 6,
             "contrarian_efficiency": 0.375,
-            "contrarian_advantage": -0.310393,
+            "contrarian_advantage": -0.306081,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -6397,6 +6677,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -6411,22 +6747,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
+            "classified_matches": 8,
+            "aligned_picks": 8,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 1,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.625,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
             "contrarian_advantage": null,
-            "tier": null,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -6437,6 +6773,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -6444,21 +6836,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 176,
+            "classified_matches": 201,
+            "aligned_picks": 183,
             "contrarian_picks": 18,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.907216,
-            "contrarian_rate": 0.092784,
-            "aligned_evaluated_matches": 176,
-            "aligned_correct_matches": 120,
-            "aligned_efficiency": 0.681818,
+            "aligned_rate": 0.910448,
+            "contrarian_rate": 0.089552,
+            "aligned_evaluated_matches": 183,
+            "aligned_correct_matches": 124,
+            "aligned_efficiency": 0.677596,
             "contrarian_evaluated_matches": 18,
             "contrarian_correct_matches": 6,
             "contrarian_efficiency": 0.333333,
-            "contrarian_advantage": -0.348485,
+            "contrarian_advantage": -0.344263,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -8016,27 +8408,83 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 176,
+            "classified_matches": 201,
+            "aligned_picks": 183,
             "contrarian_picks": 18,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.907216,
-            "contrarian_rate": 0.092784,
-            "aligned_evaluated_matches": 176,
-            "aligned_correct_matches": 120,
-            "aligned_efficiency": 0.681818,
+            "aligned_rate": 0.910448,
+            "contrarian_rate": 0.089552,
+            "aligned_evaluated_matches": 183,
+            "aligned_correct_matches": 124,
+            "aligned_efficiency": 0.677596,
             "contrarian_evaluated_matches": 18,
             "contrarian_correct_matches": 6,
             "contrarian_efficiency": 0.333333,
-            "contrarian_advantage": -0.348485,
+            "contrarian_advantage": -0.344263,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -9594,6 +10042,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -9608,22 +10112,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
-            "contrarian_picks": 0,
+            "classified_matches": 8,
+            "aligned_picks": 4,
+            "contrarian_picks": 4,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 1,
-            "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
+            "aligned_rate": 0.5,
+            "contrarian_rate": 0.5,
+            "aligned_evaluated_matches": 4,
+            "aligned_correct_matches": 4,
             "aligned_efficiency": 1,
-            "contrarian_evaluated_matches": 0,
-            "contrarian_correct_matches": 0,
-            "contrarian_efficiency": null,
-            "contrarian_advantage": null,
-            "tier": null,
+            "contrarian_evaluated_matches": 4,
+            "contrarian_correct_matches": 3,
+            "contrarian_efficiency": 0.75,
+            "contrarian_advantage": -0.25,
+            "tier": "balanced",
             "primary_insight": null
           },
           "matches": [
@@ -9634,6 +10138,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "ATL",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "IND",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "WSH",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "CIN",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -9641,21 +10201,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 170,
-            "aligned_picks": 129,
-            "contrarian_picks": 41,
+            "classified_matches": 177,
+            "aligned_picks": 132,
+            "contrarian_picks": 45,
             "neutral_picks": 0,
             "missing_predictions": 24,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.758824,
-            "contrarian_rate": 0.241176,
-            "aligned_evaluated_matches": 129,
-            "aligned_correct_matches": 94,
-            "aligned_efficiency": 0.728682,
-            "contrarian_evaluated_matches": 41,
-            "contrarian_correct_matches": 16,
-            "contrarian_efficiency": 0.390244,
-            "contrarian_advantage": -0.338438,
+            "aligned_rate": 0.745763,
+            "contrarian_rate": 0.254237,
+            "aligned_evaluated_matches": 132,
+            "aligned_correct_matches": 97,
+            "aligned_efficiency": 0.734848,
+            "contrarian_evaluated_matches": 45,
+            "contrarian_correct_matches": 19,
+            "contrarian_efficiency": 0.422222,
+            "contrarian_advantage": -0.312626,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -11210,6 +11770,62 @@
               "match_id": "REG194",
               "pick_team_id": "MIN",
               "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "ATL",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "IND",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "WSH",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "CIN",
+              "relation": "contrarian",
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
@@ -11219,21 +11835,21 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 170,
-            "aligned_picks": 129,
-            "contrarian_picks": 41,
+            "classified_matches": 177,
+            "aligned_picks": 132,
+            "contrarian_picks": 45,
             "neutral_picks": 0,
             "missing_predictions": 24,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.758824,
-            "contrarian_rate": 0.241176,
-            "aligned_evaluated_matches": 129,
-            "aligned_correct_matches": 94,
-            "aligned_efficiency": 0.728682,
-            "contrarian_evaluated_matches": 41,
-            "contrarian_correct_matches": 16,
-            "contrarian_efficiency": 0.390244,
-            "contrarian_advantage": -0.338438,
+            "aligned_rate": 0.745763,
+            "contrarian_rate": 0.254237,
+            "aligned_evaluated_matches": 132,
+            "aligned_correct_matches": 97,
+            "aligned_efficiency": 0.734848,
+            "contrarian_evaluated_matches": 45,
+            "contrarian_correct_matches": 19,
+            "contrarian_efficiency": 0.422222,
+            "contrarian_advantage": -0.312626,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -12788,6 +13404,62 @@
               "match_id": "REG194",
               "pick_team_id": "MIN",
               "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "ATL",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "IND",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "WSH",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "CIN",
+              "relation": "contrarian",
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
@@ -12805,22 +13477,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
-            "contrarian_picks": 0,
+            "classified_matches": 8,
+            "aligned_picks": 6,
+            "contrarian_picks": 2,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 1,
-            "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 1,
-            "contrarian_evaluated_matches": 0,
-            "contrarian_correct_matches": 0,
-            "contrarian_efficiency": null,
-            "contrarian_advantage": null,
-            "tier": null,
+            "aligned_rate": 0.75,
+            "contrarian_rate": 0.25,
+            "aligned_evaluated_matches": 6,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.833333,
+            "contrarian_evaluated_matches": 2,
+            "contrarian_correct_matches": 2,
+            "contrarian_efficiency": 1,
+            "contrarian_advantage": 0.166667,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -12831,6 +13503,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "IND",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "CIN",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -12838,21 +13566,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 193,
-            "aligned_picks": 147,
-            "contrarian_picks": 46,
+            "classified_matches": 200,
+            "aligned_picks": 152,
+            "contrarian_picks": 48,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.761658,
-            "contrarian_rate": 0.238342,
-            "aligned_evaluated_matches": 147,
-            "aligned_correct_matches": 99,
-            "aligned_efficiency": 0.673469,
-            "contrarian_evaluated_matches": 46,
-            "contrarian_correct_matches": 15,
-            "contrarian_efficiency": 0.326087,
-            "contrarian_advantage": -0.347382,
+            "aligned_rate": 0.76,
+            "contrarian_rate": 0.24,
+            "aligned_evaluated_matches": 152,
+            "aligned_correct_matches": 103,
+            "aligned_efficiency": 0.677632,
+            "contrarian_evaluated_matches": 48,
+            "contrarian_correct_matches": 17,
+            "contrarian_efficiency": 0.354167,
+            "contrarian_advantage": -0.323465,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -14407,6 +15135,62 @@
               "match_id": "REG194",
               "pick_team_id": "MIN",
               "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "IND",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "CIN",
+              "relation": "contrarian",
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
@@ -14416,21 +15200,21 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 193,
-            "aligned_picks": 147,
-            "contrarian_picks": 46,
+            "classified_matches": 200,
+            "aligned_picks": 152,
+            "contrarian_picks": 48,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.761658,
-            "contrarian_rate": 0.238342,
-            "aligned_evaluated_matches": 147,
-            "aligned_correct_matches": 99,
-            "aligned_efficiency": 0.673469,
-            "contrarian_evaluated_matches": 46,
-            "contrarian_correct_matches": 15,
-            "contrarian_efficiency": 0.326087,
-            "contrarian_advantage": -0.347382,
+            "aligned_rate": 0.76,
+            "contrarian_rate": 0.24,
+            "aligned_evaluated_matches": 152,
+            "aligned_correct_matches": 103,
+            "aligned_efficiency": 0.677632,
+            "contrarian_evaluated_matches": 48,
+            "contrarian_correct_matches": 17,
+            "contrarian_efficiency": 0.354167,
+            "contrarian_advantage": -0.323465,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -15985,6 +16769,62 @@
               "match_id": "REG194",
               "pick_team_id": "MIN",
               "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "IND",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "CIN",
+              "relation": "contrarian",
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
@@ -16002,22 +16842,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
-            "contrarian_picks": 0,
+            "classified_matches": 8,
+            "aligned_picks": 6,
+            "contrarian_picks": 2,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 1,
-            "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 1,
-            "contrarian_evaluated_matches": 0,
-            "contrarian_correct_matches": 0,
-            "contrarian_efficiency": null,
-            "contrarian_advantage": null,
-            "tier": null,
+            "aligned_rate": 0.75,
+            "contrarian_rate": 0.25,
+            "aligned_evaluated_matches": 6,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.833333,
+            "contrarian_evaluated_matches": 2,
+            "contrarian_correct_matches": 2,
+            "contrarian_efficiency": 1,
+            "contrarian_advantage": 0.166667,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -16028,6 +16868,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "WSH",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "CIN",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -16035,21 +16931,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 176,
-            "aligned_picks": 142,
-            "contrarian_picks": 34,
+            "classified_matches": 183,
+            "aligned_picks": 147,
+            "contrarian_picks": 36,
             "neutral_picks": 0,
             "missing_predictions": 18,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.806818,
-            "contrarian_rate": 0.193182,
-            "aligned_evaluated_matches": 142,
-            "aligned_correct_matches": 101,
-            "aligned_efficiency": 0.711268,
-            "contrarian_evaluated_matches": 34,
-            "contrarian_correct_matches": 11,
-            "contrarian_efficiency": 0.323529,
-            "contrarian_advantage": -0.387739,
+            "aligned_rate": 0.803279,
+            "contrarian_rate": 0.196721,
+            "aligned_evaluated_matches": 147,
+            "aligned_correct_matches": 105,
+            "aligned_efficiency": 0.714286,
+            "contrarian_evaluated_matches": 36,
+            "contrarian_correct_matches": 13,
+            "contrarian_efficiency": 0.361111,
+            "contrarian_advantage": -0.353175,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -17604,6 +18500,62 @@
               "match_id": "REG194",
               "pick_team_id": "MIN",
               "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "WSH",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "CIN",
+              "relation": "contrarian",
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
@@ -17613,21 +18565,21 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 176,
-            "aligned_picks": 142,
-            "contrarian_picks": 34,
+            "classified_matches": 183,
+            "aligned_picks": 147,
+            "contrarian_picks": 36,
             "neutral_picks": 0,
             "missing_predictions": 18,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.806818,
-            "contrarian_rate": 0.193182,
-            "aligned_evaluated_matches": 142,
-            "aligned_correct_matches": 101,
-            "aligned_efficiency": 0.711268,
-            "contrarian_evaluated_matches": 34,
-            "contrarian_correct_matches": 11,
-            "contrarian_efficiency": 0.323529,
-            "contrarian_advantage": -0.387739,
+            "aligned_rate": 0.803279,
+            "contrarian_rate": 0.196721,
+            "aligned_evaluated_matches": 147,
+            "aligned_correct_matches": 105,
+            "aligned_efficiency": 0.714286,
+            "contrarian_evaluated_matches": 36,
+            "contrarian_correct_matches": 13,
+            "contrarian_efficiency": 0.361111,
+            "contrarian_advantage": -0.353175,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -19182,6 +20134,62 @@
               "match_id": "REG194",
               "pick_team_id": "MIN",
               "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "WSH",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "CIN",
+              "relation": "contrarian",
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
@@ -19199,22 +20207,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
+            "classified_matches": 8,
+            "aligned_picks": 8,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 1,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.625,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
             "contrarian_advantage": null,
-            "tier": null,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -19225,6 +20233,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -19232,21 +20296,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 153,
+            "classified_matches": 201,
+            "aligned_picks": 160,
             "contrarian_picks": 41,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.78866,
-            "contrarian_rate": 0.21134,
-            "aligned_evaluated_matches": 153,
-            "aligned_correct_matches": 107,
-            "aligned_efficiency": 0.699346,
+            "aligned_rate": 0.79602,
+            "contrarian_rate": 0.20398,
+            "aligned_evaluated_matches": 160,
+            "aligned_correct_matches": 111,
+            "aligned_efficiency": 0.69375,
             "contrarian_evaluated_matches": 41,
             "contrarian_correct_matches": 16,
             "contrarian_efficiency": 0.390244,
-            "contrarian_advantage": -0.309102,
+            "contrarian_advantage": -0.303506,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -20804,27 +21868,83 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 153,
+            "classified_matches": 201,
+            "aligned_picks": 160,
             "contrarian_picks": 41,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.78866,
-            "contrarian_rate": 0.21134,
-            "aligned_evaluated_matches": 153,
-            "aligned_correct_matches": 107,
-            "aligned_efficiency": 0.699346,
+            "aligned_rate": 0.79602,
+            "contrarian_rate": 0.20398,
+            "aligned_evaluated_matches": 160,
+            "aligned_correct_matches": 111,
+            "aligned_efficiency": 0.69375,
             "contrarian_evaluated_matches": 41,
             "contrarian_correct_matches": 16,
             "contrarian_efficiency": 0.390244,
-            "contrarian_advantage": -0.309102,
+            "contrarian_advantage": -0.303506,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -22382,6 +23502,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -22396,22 +23572,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 0,
-            "aligned_picks": 0,
+            "classified_matches": 7,
+            "aligned_picks": 7,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": null,
-            "contrarian_rate": null,
-            "aligned_evaluated_matches": 0,
-            "aligned_correct_matches": 0,
-            "aligned_efficiency": null,
+            "aligned_rate": 1,
+            "contrarian_rate": 0,
+            "aligned_evaluated_matches": 7,
+            "aligned_correct_matches": 4,
+            "aligned_efficiency": 0.571429,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
             "contrarian_advantage": null,
-            "tier": null,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -22422,6 +23598,62 @@
               "classification_status": "missing_prediction",
               "evaluation_status": "not_applicable",
               "correct": null
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -22429,21 +23661,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 175,
-            "aligned_picks": 161,
+            "classified_matches": 182,
+            "aligned_picks": 168,
             "contrarian_picks": 14,
             "neutral_picks": 0,
             "missing_predictions": 19,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.92,
-            "contrarian_rate": 0.08,
-            "aligned_evaluated_matches": 161,
-            "aligned_correct_matches": 112,
-            "aligned_efficiency": 0.695652,
+            "aligned_rate": 0.923077,
+            "contrarian_rate": 0.076923,
+            "aligned_evaluated_matches": 168,
+            "aligned_correct_matches": 116,
+            "aligned_efficiency": 0.690476,
             "contrarian_evaluated_matches": 14,
             "contrarian_correct_matches": 5,
             "contrarian_efficiency": 0.357143,
-            "contrarian_advantage": -0.338509,
+            "contrarian_advantage": -0.333333,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -24001,27 +25233,83 @@
               "classification_status": "missing_prediction",
               "evaluation_status": "not_applicable",
               "correct": null
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 175,
-            "aligned_picks": 161,
+            "classified_matches": 182,
+            "aligned_picks": 168,
             "contrarian_picks": 14,
             "neutral_picks": 0,
             "missing_predictions": 19,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.92,
-            "contrarian_rate": 0.08,
-            "aligned_evaluated_matches": 161,
-            "aligned_correct_matches": 112,
-            "aligned_efficiency": 0.695652,
+            "aligned_rate": 0.923077,
+            "contrarian_rate": 0.076923,
+            "aligned_evaluated_matches": 168,
+            "aligned_correct_matches": 116,
+            "aligned_efficiency": 0.690476,
             "contrarian_evaluated_matches": 14,
             "contrarian_correct_matches": 5,
             "contrarian_efficiency": 0.357143,
-            "contrarian_advantage": -0.338509,
+            "contrarian_advantage": -0.333333,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -25579,6 +26867,62 @@
               "classification_status": "missing_prediction",
               "evaluation_status": "not_applicable",
               "correct": null
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -25593,22 +26937,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
+            "classified_matches": 8,
+            "aligned_picks": 8,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 1,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.625,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
             "contrarian_advantage": null,
-            "tier": null,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -25619,6 +26963,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -25626,21 +27026,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 193,
-            "aligned_picks": 167,
+            "classified_matches": 200,
+            "aligned_picks": 174,
             "contrarian_picks": 26,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.865285,
-            "contrarian_rate": 0.134715,
-            "aligned_evaluated_matches": 167,
-            "aligned_correct_matches": 116,
-            "aligned_efficiency": 0.694611,
+            "aligned_rate": 0.87,
+            "contrarian_rate": 0.13,
+            "aligned_evaluated_matches": 174,
+            "aligned_correct_matches": 120,
+            "aligned_efficiency": 0.689655,
             "contrarian_evaluated_matches": 26,
             "contrarian_correct_matches": 12,
             "contrarian_efficiency": 0.461538,
-            "contrarian_advantage": -0.233073,
+            "contrarian_advantage": -0.228117,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -27198,27 +28598,83 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 193,
-            "aligned_picks": 167,
+            "classified_matches": 200,
+            "aligned_picks": 174,
             "contrarian_picks": 26,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.865285,
-            "contrarian_rate": 0.134715,
-            "aligned_evaluated_matches": 167,
-            "aligned_correct_matches": 116,
-            "aligned_efficiency": 0.694611,
+            "aligned_rate": 0.87,
+            "contrarian_rate": 0.13,
+            "aligned_evaluated_matches": 174,
+            "aligned_correct_matches": 120,
+            "aligned_efficiency": 0.689655,
             "contrarian_evaluated_matches": 26,
             "contrarian_correct_matches": 12,
             "contrarian_efficiency": 0.461538,
-            "contrarian_advantage": -0.233073,
+            "contrarian_advantage": -0.228117,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -28776,6 +30232,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -28790,22 +30302,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
+            "classified_matches": 8,
+            "aligned_picks": 8,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 1,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.625,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
             "contrarian_advantage": null,
-            "tier": null,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -28816,6 +30328,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -28823,21 +30391,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 162,
+            "classified_matches": 201,
+            "aligned_picks": 169,
             "contrarian_picks": 32,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.835052,
-            "contrarian_rate": 0.164948,
-            "aligned_evaluated_matches": 162,
-            "aligned_correct_matches": 115,
-            "aligned_efficiency": 0.709877,
+            "aligned_rate": 0.840796,
+            "contrarian_rate": 0.159204,
+            "aligned_evaluated_matches": 169,
+            "aligned_correct_matches": 119,
+            "aligned_efficiency": 0.704142,
             "contrarian_evaluated_matches": 32,
             "contrarian_correct_matches": 15,
             "contrarian_efficiency": 0.46875,
-            "contrarian_advantage": -0.241127,
+            "contrarian_advantage": -0.235392,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -30395,27 +31963,83 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 162,
+            "classified_matches": 201,
+            "aligned_picks": 169,
             "contrarian_picks": 32,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.835052,
-            "contrarian_rate": 0.164948,
-            "aligned_evaluated_matches": 162,
-            "aligned_correct_matches": 115,
-            "aligned_efficiency": 0.709877,
+            "aligned_rate": 0.840796,
+            "contrarian_rate": 0.159204,
+            "aligned_evaluated_matches": 169,
+            "aligned_correct_matches": 119,
+            "aligned_efficiency": 0.704142,
             "contrarian_evaluated_matches": 32,
             "contrarian_correct_matches": 15,
             "contrarian_efficiency": 0.46875,
-            "contrarian_advantage": -0.241127,
+            "contrarian_advantage": -0.235392,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -31973,6 +33597,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -31987,22 +33667,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
+            "classified_matches": 8,
+            "aligned_picks": 8,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 1,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.625,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
             "contrarian_advantage": null,
-            "tier": null,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -32013,6 +33693,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -32020,21 +33756,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 165,
+            "classified_matches": 201,
+            "aligned_picks": 172,
             "contrarian_picks": 29,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.850515,
-            "contrarian_rate": 0.149485,
-            "aligned_evaluated_matches": 165,
-            "aligned_correct_matches": 113,
-            "aligned_efficiency": 0.684848,
+            "aligned_rate": 0.855721,
+            "contrarian_rate": 0.144279,
+            "aligned_evaluated_matches": 172,
+            "aligned_correct_matches": 117,
+            "aligned_efficiency": 0.680233,
             "contrarian_evaluated_matches": 29,
             "contrarian_correct_matches": 11,
             "contrarian_efficiency": 0.37931,
-            "contrarian_advantage": -0.305538,
+            "contrarian_advantage": -0.300923,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -33592,27 +35328,83 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 165,
+            "classified_matches": 201,
+            "aligned_picks": 172,
             "contrarian_picks": 29,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.850515,
-            "contrarian_rate": 0.149485,
-            "aligned_evaluated_matches": 165,
-            "aligned_correct_matches": 113,
-            "aligned_efficiency": 0.684848,
+            "aligned_rate": 0.855721,
+            "contrarian_rate": 0.144279,
+            "aligned_evaluated_matches": 172,
+            "aligned_correct_matches": 117,
+            "aligned_efficiency": 0.680233,
             "contrarian_evaluated_matches": 29,
             "contrarian_correct_matches": 11,
             "contrarian_efficiency": 0.37931,
-            "contrarian_advantage": -0.305538,
+            "contrarian_advantage": -0.300923,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -35170,6 +36962,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -35184,22 +37032,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 0,
-            "aligned_picks": 0,
+            "classified_matches": 7,
+            "aligned_picks": 7,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": null,
-            "contrarian_rate": null,
-            "aligned_evaluated_matches": 0,
-            "aligned_correct_matches": 0,
-            "aligned_efficiency": null,
+            "aligned_rate": 1,
+            "contrarian_rate": 0,
+            "aligned_evaluated_matches": 7,
+            "aligned_correct_matches": 4,
+            "aligned_efficiency": 0.571429,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
             "contrarian_advantage": null,
-            "tier": null,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -35210,6 +37058,62 @@
               "classification_status": "missing_prediction",
               "evaluation_status": "not_applicable",
               "correct": null
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -35217,21 +37121,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 193,
-            "aligned_picks": 168,
+            "classified_matches": 200,
+            "aligned_picks": 175,
             "contrarian_picks": 25,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.870466,
-            "contrarian_rate": 0.129534,
-            "aligned_evaluated_matches": 168,
-            "aligned_correct_matches": 113,
-            "aligned_efficiency": 0.672619,
+            "aligned_rate": 0.875,
+            "contrarian_rate": 0.125,
+            "aligned_evaluated_matches": 175,
+            "aligned_correct_matches": 117,
+            "aligned_efficiency": 0.668571,
             "contrarian_evaluated_matches": 25,
             "contrarian_correct_matches": 8,
             "contrarian_efficiency": 0.32,
-            "contrarian_advantage": -0.352619,
+            "contrarian_advantage": -0.348571,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -36789,27 +38693,83 @@
               "classification_status": "missing_prediction",
               "evaluation_status": "not_applicable",
               "correct": null
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 193,
-            "aligned_picks": 168,
+            "classified_matches": 200,
+            "aligned_picks": 175,
             "contrarian_picks": 25,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.870466,
-            "contrarian_rate": 0.129534,
-            "aligned_evaluated_matches": 168,
-            "aligned_correct_matches": 113,
-            "aligned_efficiency": 0.672619,
+            "aligned_rate": 0.875,
+            "contrarian_rate": 0.125,
+            "aligned_evaluated_matches": 175,
+            "aligned_correct_matches": 117,
+            "aligned_efficiency": 0.668571,
             "contrarian_evaluated_matches": 25,
             "contrarian_correct_matches": 8,
             "contrarian_efficiency": 0.32,
-            "contrarian_advantage": -0.352619,
+            "contrarian_advantage": -0.348571,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -38367,6 +40327,62 @@
               "classification_status": "missing_prediction",
               "evaluation_status": "not_applicable",
               "correct": null
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -38381,22 +40397,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
-            "contrarian_picks": 0,
+            "classified_matches": 8,
+            "aligned_picks": 7,
+            "contrarian_picks": 1,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 1,
-            "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 1,
-            "contrarian_evaluated_matches": 0,
-            "contrarian_correct_matches": 0,
-            "contrarian_efficiency": null,
-            "contrarian_advantage": null,
-            "tier": null,
+            "aligned_rate": 0.875,
+            "contrarian_rate": 0.125,
+            "aligned_evaluated_matches": 7,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.714286,
+            "contrarian_evaluated_matches": 1,
+            "contrarian_correct_matches": 1,
+            "contrarian_efficiency": 1,
+            "contrarian_advantage": 0.285714,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -38407,6 +40423,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "WSH",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -38414,21 +40486,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 193,
-            "aligned_picks": 172,
-            "contrarian_picks": 21,
+            "classified_matches": 200,
+            "aligned_picks": 178,
+            "contrarian_picks": 22,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.891192,
-            "contrarian_rate": 0.108808,
-            "aligned_evaluated_matches": 172,
-            "aligned_correct_matches": 119,
-            "aligned_efficiency": 0.69186,
-            "contrarian_evaluated_matches": 21,
-            "contrarian_correct_matches": 10,
-            "contrarian_efficiency": 0.47619,
-            "contrarian_advantage": -0.21567,
+            "aligned_rate": 0.89,
+            "contrarian_rate": 0.11,
+            "aligned_evaluated_matches": 178,
+            "aligned_correct_matches": 123,
+            "aligned_efficiency": 0.691011,
+            "contrarian_evaluated_matches": 22,
+            "contrarian_correct_matches": 11,
+            "contrarian_efficiency": 0.5,
+            "contrarian_advantage": -0.191011,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -39986,27 +42058,83 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "WSH",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 193,
-            "aligned_picks": 172,
-            "contrarian_picks": 21,
+            "classified_matches": 200,
+            "aligned_picks": 178,
+            "contrarian_picks": 22,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.891192,
-            "contrarian_rate": 0.108808,
-            "aligned_evaluated_matches": 172,
-            "aligned_correct_matches": 119,
-            "aligned_efficiency": 0.69186,
-            "contrarian_evaluated_matches": 21,
-            "contrarian_correct_matches": 10,
-            "contrarian_efficiency": 0.47619,
-            "contrarian_advantage": -0.21567,
+            "aligned_rate": 0.89,
+            "contrarian_rate": 0.11,
+            "aligned_evaluated_matches": 178,
+            "aligned_correct_matches": 123,
+            "aligned_efficiency": 0.691011,
+            "contrarian_evaluated_matches": 22,
+            "contrarian_correct_matches": 11,
+            "contrarian_efficiency": 0.5,
+            "contrarian_advantage": -0.191011,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -41564,6 +43692,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "WSH",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -41578,22 +43762,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
-            "contrarian_picks": 0,
+            "classified_matches": 8,
+            "aligned_picks": 7,
+            "contrarian_picks": 1,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 1,
-            "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 1,
-            "contrarian_evaluated_matches": 0,
-            "contrarian_correct_matches": 0,
-            "contrarian_efficiency": null,
-            "contrarian_advantage": null,
-            "tier": null,
+            "aligned_rate": 0.875,
+            "contrarian_rate": 0.125,
+            "aligned_evaluated_matches": 7,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.714286,
+            "contrarian_evaluated_matches": 1,
+            "contrarian_correct_matches": 1,
+            "contrarian_efficiency": 1,
+            "contrarian_advantage": 0.285714,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -41604,6 +43788,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "WSH",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -41611,21 +43851,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 193,
-            "aligned_picks": 170,
-            "contrarian_picks": 23,
+            "classified_matches": 200,
+            "aligned_picks": 176,
+            "contrarian_picks": 24,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.880829,
-            "contrarian_rate": 0.119171,
-            "aligned_evaluated_matches": 170,
-            "aligned_correct_matches": 118,
-            "aligned_efficiency": 0.694118,
-            "contrarian_evaluated_matches": 23,
-            "contrarian_correct_matches": 10,
-            "contrarian_efficiency": 0.434783,
-            "contrarian_advantage": -0.259335,
+            "aligned_rate": 0.88,
+            "contrarian_rate": 0.12,
+            "aligned_evaluated_matches": 176,
+            "aligned_correct_matches": 122,
+            "aligned_efficiency": 0.693182,
+            "contrarian_evaluated_matches": 24,
+            "contrarian_correct_matches": 11,
+            "contrarian_efficiency": 0.458333,
+            "contrarian_advantage": -0.234849,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -43183,27 +45423,83 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "WSH",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 193,
-            "aligned_picks": 170,
-            "contrarian_picks": 23,
+            "classified_matches": 200,
+            "aligned_picks": 176,
+            "contrarian_picks": 24,
             "neutral_picks": 0,
             "missing_predictions": 1,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.880829,
-            "contrarian_rate": 0.119171,
-            "aligned_evaluated_matches": 170,
-            "aligned_correct_matches": 118,
-            "aligned_efficiency": 0.694118,
-            "contrarian_evaluated_matches": 23,
-            "contrarian_correct_matches": 10,
-            "contrarian_efficiency": 0.434783,
-            "contrarian_advantage": -0.259335,
+            "aligned_rate": 0.88,
+            "contrarian_rate": 0.12,
+            "aligned_evaluated_matches": 176,
+            "aligned_correct_matches": 122,
+            "aligned_efficiency": 0.693182,
+            "contrarian_evaluated_matches": 24,
+            "contrarian_correct_matches": 11,
+            "contrarian_efficiency": 0.458333,
+            "contrarian_advantage": -0.234849,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -44761,6 +47057,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "WSH",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -44775,22 +47127,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
+            "classified_matches": 8,
+            "aligned_picks": 8,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 1,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.625,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
             "contrarian_advantage": null,
-            "tier": null,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -44801,6 +47153,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -44808,21 +47216,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 165,
+            "classified_matches": 201,
+            "aligned_picks": 172,
             "contrarian_picks": 29,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.850515,
-            "contrarian_rate": 0.149485,
-            "aligned_evaluated_matches": 165,
-            "aligned_correct_matches": 118,
-            "aligned_efficiency": 0.715152,
+            "aligned_rate": 0.855721,
+            "contrarian_rate": 0.144279,
+            "aligned_evaluated_matches": 172,
+            "aligned_correct_matches": 122,
+            "aligned_efficiency": 0.709302,
             "contrarian_evaluated_matches": 29,
             "contrarian_correct_matches": 16,
             "contrarian_efficiency": 0.551724,
-            "contrarian_advantage": -0.163428,
+            "contrarian_advantage": -0.157578,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -46380,27 +48788,83 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 165,
+            "classified_matches": 201,
+            "aligned_picks": 172,
             "contrarian_picks": 29,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.850515,
-            "contrarian_rate": 0.149485,
-            "aligned_evaluated_matches": 165,
-            "aligned_correct_matches": 118,
-            "aligned_efficiency": 0.715152,
+            "aligned_rate": 0.855721,
+            "contrarian_rate": 0.144279,
+            "aligned_evaluated_matches": 172,
+            "aligned_correct_matches": 122,
+            "aligned_efficiency": 0.709302,
             "contrarian_evaluated_matches": 29,
             "contrarian_correct_matches": 16,
             "contrarian_efficiency": 0.551724,
-            "contrarian_advantage": -0.163428,
+            "contrarian_advantage": -0.157578,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -47958,6 +50422,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -47972,22 +50492,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 0,
-            "contrarian_picks": 1,
+            "classified_matches": 8,
+            "aligned_picks": 6,
+            "contrarian_picks": 2,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0,
-            "contrarian_rate": 1,
-            "aligned_evaluated_matches": 0,
-            "aligned_correct_matches": 0,
-            "aligned_efficiency": null,
-            "contrarian_evaluated_matches": 1,
-            "contrarian_correct_matches": 0,
-            "contrarian_efficiency": 0,
-            "contrarian_advantage": null,
-            "tier": null,
+            "aligned_rate": 0.75,
+            "contrarian_rate": 0.25,
+            "aligned_evaluated_matches": 6,
+            "aligned_correct_matches": 4,
+            "aligned_efficiency": 0.666667,
+            "contrarian_evaluated_matches": 2,
+            "contrarian_correct_matches": 1,
+            "contrarian_efficiency": 0.5,
+            "contrarian_advantage": -0.166667,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -47998,6 +50518,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "IND",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -48005,21 +50581,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 190,
-            "aligned_picks": 147,
-            "contrarian_picks": 43,
+            "classified_matches": 197,
+            "aligned_picks": 153,
+            "contrarian_picks": 44,
             "neutral_picks": 0,
             "missing_predictions": 4,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.773684,
-            "contrarian_rate": 0.226316,
-            "aligned_evaluated_matches": 147,
-            "aligned_correct_matches": 102,
-            "aligned_efficiency": 0.693878,
-            "contrarian_evaluated_matches": 43,
-            "contrarian_correct_matches": 16,
-            "contrarian_efficiency": 0.372093,
-            "contrarian_advantage": -0.321785,
+            "aligned_rate": 0.77665,
+            "contrarian_rate": 0.22335,
+            "aligned_evaluated_matches": 153,
+            "aligned_correct_matches": 106,
+            "aligned_efficiency": 0.69281,
+            "contrarian_evaluated_matches": 44,
+            "contrarian_correct_matches": 17,
+            "contrarian_efficiency": 0.386364,
+            "contrarian_advantage": -0.306446,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -49574,6 +52150,62 @@
               "match_id": "REG194",
               "pick_team_id": "NE",
               "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "IND",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
@@ -49583,21 +52215,21 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 190,
-            "aligned_picks": 147,
-            "contrarian_picks": 43,
+            "classified_matches": 197,
+            "aligned_picks": 153,
+            "contrarian_picks": 44,
             "neutral_picks": 0,
             "missing_predictions": 4,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.773684,
-            "contrarian_rate": 0.226316,
-            "aligned_evaluated_matches": 147,
-            "aligned_correct_matches": 102,
-            "aligned_efficiency": 0.693878,
-            "contrarian_evaluated_matches": 43,
-            "contrarian_correct_matches": 16,
-            "contrarian_efficiency": 0.372093,
-            "contrarian_advantage": -0.321785,
+            "aligned_rate": 0.77665,
+            "contrarian_rate": 0.22335,
+            "aligned_evaluated_matches": 153,
+            "aligned_correct_matches": 106,
+            "aligned_efficiency": 0.69281,
+            "contrarian_evaluated_matches": 44,
+            "contrarian_correct_matches": 17,
+            "contrarian_efficiency": 0.386364,
+            "contrarian_advantage": -0.306446,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -51152,6 +53784,62 @@
               "match_id": "REG194",
               "pick_team_id": "NE",
               "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "IND",
+              "relation": "contrarian",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": false
@@ -51169,22 +53857,22 @@
           "season_type": "Regular Season",
           "week": 14,
           "result": {
-            "classified_matches": 1,
-            "aligned_picks": 1,
+            "classified_matches": 8,
+            "aligned_picks": 8,
             "contrarian_picks": 0,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
             "aligned_rate": 1,
             "contrarian_rate": 0,
-            "aligned_evaluated_matches": 1,
-            "aligned_correct_matches": 1,
-            "aligned_efficiency": 1,
+            "aligned_evaluated_matches": 8,
+            "aligned_correct_matches": 5,
+            "aligned_efficiency": 0.625,
             "contrarian_evaluated_matches": 0,
             "contrarian_correct_matches": 0,
             "contrarian_efficiency": null,
             "contrarian_advantage": null,
-            "tier": null,
+            "tier": "consensus_leaning",
             "primary_insight": null
           },
           "matches": [
@@ -51195,6 +53883,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -51202,21 +53946,21 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 165,
+            "classified_matches": 201,
+            "aligned_picks": 172,
             "contrarian_picks": 29,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.850515,
-            "contrarian_rate": 0.149485,
-            "aligned_evaluated_matches": 165,
-            "aligned_correct_matches": 115,
-            "aligned_efficiency": 0.69697,
+            "aligned_rate": 0.855721,
+            "contrarian_rate": 0.144279,
+            "aligned_evaluated_matches": 172,
+            "aligned_correct_matches": 119,
+            "aligned_efficiency": 0.69186,
             "contrarian_evaluated_matches": 29,
             "contrarian_correct_matches": 13,
             "contrarian_efficiency": 0.448276,
-            "contrarian_advantage": -0.248694,
+            "contrarian_advantage": -0.243584,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -52774,27 +55518,83 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "classified_matches": 194,
-            "aligned_picks": 165,
+            "classified_matches": 201,
+            "aligned_picks": 172,
             "contrarian_picks": 29,
             "neutral_picks": 0,
             "missing_predictions": 0,
             "insufficient_consensus_matches": 0,
-            "aligned_rate": 0.850515,
-            "contrarian_rate": 0.149485,
-            "aligned_evaluated_matches": 165,
-            "aligned_correct_matches": 115,
-            "aligned_efficiency": 0.69697,
+            "aligned_rate": 0.855721,
+            "contrarian_rate": 0.144279,
+            "aligned_evaluated_matches": 172,
+            "aligned_correct_matches": 119,
+            "aligned_efficiency": 0.69186,
             "contrarian_evaluated_matches": 29,
             "contrarian_correct_matches": 13,
             "contrarian_efficiency": 0.448276,
-            "contrarian_advantage": -0.248694,
+            "contrarian_advantage": -0.243584,
             "tier": "consensus_leaning",
             "primary_insight": {
               "insight_code": "CONSENSUS_PAYS_OFF"
@@ -54352,6 +57152,62 @@
               "classification_status": "classified",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG196",
+              "pick_team_id": "CAR",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG197",
+              "pick_team_id": "CLE",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG198",
+              "pick_team_id": "DET",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG199",
+              "pick_team_id": "CHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG201",
+              "pick_team_id": "PHI",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG202",
+              "pick_team_id": "HOU",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG204",
+              "pick_team_id": "KC",
+              "relation": "aligned",
+              "classification_status": "classified",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
