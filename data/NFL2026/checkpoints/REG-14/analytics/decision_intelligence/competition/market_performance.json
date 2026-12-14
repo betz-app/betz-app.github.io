@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_competition_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG204",
-  "evaluation_cursor": "REG204",
+  "freeze_cursor": "REG206",
+  "evaluation_cursor": "REG206",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "market_performance",
@@ -13,23 +13,23 @@
       "season_type": "Regular Season",
       "week": 14,
       "result": {
-        "evaluated_matches": 10,
-        "favorite_wins": 7,
-        "underdog_wins": 3,
+        "evaluated_matches": 12,
+        "favorite_wins": 8,
+        "underdog_wins": 4,
         "official_ties": 0,
         "pending_matches": 0,
-        "market_efficiency": 0.7,
-        "upset_rate": 0.3,
+        "market_efficiency": 0.666667,
+        "upset_rate": 0.333333,
         "consensus_comparison": {
-          "shared_evaluated_matches": 10,
-          "market_correct": 7,
-          "consensus_correct": 6,
-          "market_efficiency": 0.7,
-          "consensus_efficiency": 0.6,
-          "consensus_vs_market_delta": -0.1
+          "shared_evaluated_matches": 12,
+          "market_correct": 8,
+          "consensus_correct": 8,
+          "market_efficiency": 0.666667,
+          "consensus_efficiency": 0.666667,
+          "consensus_vs_market_delta": 0
         },
         "primary_insight": {
-          "insight_code": "MARKET_BEATS_COMMUNITY"
+          "insight_code": "NO_CLEAR_COLLECTIVE_EDGE"
         }
       },
       "matches": [
@@ -112,6 +112,22 @@
           "evaluation_status": "evaluated",
           "winner_team_id": "CIN",
           "favorite_won": true
+        },
+        {
+          "match_id": "REG205",
+          "favorite_team_id": "SEA",
+          "underdog_team_id": "NYG",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "SEA",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG206",
+          "favorite_team_id": "LAR",
+          "underdog_team_id": "SF",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "SF",
+          "favorite_won": false
         }
       ]
     },
@@ -119,20 +135,20 @@
       "perspective_id": "stage:all",
       "season_type": "Regular Season",
       "result": {
-        "evaluated_matches": 202,
-        "favorite_wins": 122,
-        "underdog_wins": 79,
+        "evaluated_matches": 204,
+        "favorite_wins": 123,
+        "underdog_wins": 80,
         "official_ties": 1,
         "pending_matches": 0,
-        "market_efficiency": 0.60396,
-        "upset_rate": 0.391089,
+        "market_efficiency": 0.602941,
+        "upset_rate": 0.392157,
         "consensus_comparison": {
-          "shared_evaluated_matches": 202,
-          "market_correct": 122,
-          "consensus_correct": 135,
-          "market_efficiency": 0.60396,
-          "consensus_efficiency": 0.668317,
-          "consensus_vs_market_delta": 0.064357
+          "shared_evaluated_matches": 204,
+          "market_correct": 123,
+          "consensus_correct": 137,
+          "market_efficiency": 0.602941,
+          "consensus_efficiency": 0.671569,
+          "consensus_vs_market_delta": 0.068628
         },
         "primary_insight": {
           "insight_code": "COMMUNITY_BEATS_MARKET"
@@ -1754,26 +1770,42 @@
           "evaluation_status": "evaluated",
           "winner_team_id": "CIN",
           "favorite_won": true
+        },
+        {
+          "match_id": "REG205",
+          "favorite_team_id": "SEA",
+          "underdog_team_id": "NYG",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "SEA",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG206",
+          "favorite_team_id": "LAR",
+          "underdog_team_id": "SF",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "SF",
+          "favorite_won": false
         }
       ]
     },
     {
       "perspective_id": "season:all",
       "result": {
-        "evaluated_matches": 202,
-        "favorite_wins": 122,
-        "underdog_wins": 79,
+        "evaluated_matches": 204,
+        "favorite_wins": 123,
+        "underdog_wins": 80,
         "official_ties": 1,
         "pending_matches": 0,
-        "market_efficiency": 0.60396,
-        "upset_rate": 0.391089,
+        "market_efficiency": 0.602941,
+        "upset_rate": 0.392157,
         "consensus_comparison": {
-          "shared_evaluated_matches": 202,
-          "market_correct": 122,
-          "consensus_correct": 135,
-          "market_efficiency": 0.60396,
-          "consensus_efficiency": 0.668317,
-          "consensus_vs_market_delta": 0.064357
+          "shared_evaluated_matches": 204,
+          "market_correct": 123,
+          "consensus_correct": 137,
+          "market_efficiency": 0.602941,
+          "consensus_efficiency": 0.671569,
+          "consensus_vs_market_delta": 0.068628
         },
         "primary_insight": {
           "insight_code": "COMMUNITY_BEATS_MARKET"
@@ -3395,6 +3427,22 @@
           "evaluation_status": "evaluated",
           "winner_team_id": "CIN",
           "favorite_won": true
+        },
+        {
+          "match_id": "REG205",
+          "favorite_team_id": "SEA",
+          "underdog_team_id": "NYG",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "SEA",
+          "favorite_won": true
+        },
+        {
+          "match_id": "REG206",
+          "favorite_team_id": "LAR",
+          "underdog_team_id": "SF",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "SF",
+          "favorite_won": false
         }
       ]
     }
