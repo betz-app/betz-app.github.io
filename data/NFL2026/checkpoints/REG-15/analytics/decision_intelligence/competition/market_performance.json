@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_competition_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG210",
-  "evaluation_cursor": "REG210",
+  "freeze_cursor": "REG211",
+  "evaluation_cursor": "REG211",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "market_performance",
@@ -13,20 +13,20 @@
       "season_type": "Regular Season",
       "week": 15,
       "result": {
-        "evaluated_matches": 2,
-        "favorite_wins": 0,
+        "evaluated_matches": 3,
+        "favorite_wins": 1,
         "underdog_wins": 2,
         "official_ties": 0,
         "pending_matches": 0,
-        "market_efficiency": 0,
-        "upset_rate": 1,
+        "market_efficiency": 0.333333,
+        "upset_rate": 0.666667,
         "consensus_comparison": {
-          "shared_evaluated_matches": 2,
-          "market_correct": 0,
-          "consensus_correct": 2,
-          "market_efficiency": 0,
+          "shared_evaluated_matches": 3,
+          "market_correct": 1,
+          "consensus_correct": 3,
+          "market_efficiency": 0.333333,
           "consensus_efficiency": 1,
-          "consensus_vs_market_delta": 1
+          "consensus_vs_market_delta": 0.666667
         },
         "primary_insight": null
       },
@@ -46,6 +46,14 @@
           "evaluation_status": "evaluated",
           "winner_team_id": "SEA",
           "favorite_won": false
+        },
+        {
+          "match_id": "REG211",
+          "favorite_team_id": "BUF",
+          "underdog_team_id": "CHI",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "BUF",
+          "favorite_won": true
         }
       ]
     },
@@ -53,20 +61,20 @@
       "perspective_id": "stage:all",
       "season_type": "Regular Season",
       "result": {
-        "evaluated_matches": 208,
-        "favorite_wins": 124,
+        "evaluated_matches": 209,
+        "favorite_wins": 125,
         "underdog_wins": 83,
         "official_ties": 1,
         "pending_matches": 0,
-        "market_efficiency": 0.596154,
-        "upset_rate": 0.399038,
+        "market_efficiency": 0.598086,
+        "upset_rate": 0.397129,
         "consensus_comparison": {
-          "shared_evaluated_matches": 208,
-          "market_correct": 124,
-          "consensus_correct": 141,
-          "market_efficiency": 0.596154,
-          "consensus_efficiency": 0.677885,
-          "consensus_vs_market_delta": 0.081731
+          "shared_evaluated_matches": 209,
+          "market_correct": 125,
+          "consensus_correct": 142,
+          "market_efficiency": 0.598086,
+          "consensus_efficiency": 0.679426,
+          "consensus_vs_market_delta": 0.08134
         },
         "primary_insight": {
           "insight_code": "COMMUNITY_BEATS_MARKET"
@@ -1736,26 +1744,34 @@
           "evaluation_status": "evaluated",
           "winner_team_id": "SEA",
           "favorite_won": false
+        },
+        {
+          "match_id": "REG211",
+          "favorite_team_id": "BUF",
+          "underdog_team_id": "CHI",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "BUF",
+          "favorite_won": true
         }
       ]
     },
     {
       "perspective_id": "season:all",
       "result": {
-        "evaluated_matches": 208,
-        "favorite_wins": 124,
+        "evaluated_matches": 209,
+        "favorite_wins": 125,
         "underdog_wins": 83,
         "official_ties": 1,
         "pending_matches": 0,
-        "market_efficiency": 0.596154,
-        "upset_rate": 0.399038,
+        "market_efficiency": 0.598086,
+        "upset_rate": 0.397129,
         "consensus_comparison": {
-          "shared_evaluated_matches": 208,
-          "market_correct": 124,
-          "consensus_correct": 141,
-          "market_efficiency": 0.596154,
-          "consensus_efficiency": 0.677885,
-          "consensus_vs_market_delta": 0.081731
+          "shared_evaluated_matches": 209,
+          "market_correct": 125,
+          "consensus_correct": 142,
+          "market_efficiency": 0.598086,
+          "consensus_efficiency": 0.679426,
+          "consensus_vs_market_delta": 0.08134
         },
         "primary_insight": {
           "insight_code": "COMMUNITY_BEATS_MARKET"
@@ -3425,6 +3441,14 @@
           "evaluation_status": "evaluated",
           "winner_team_id": "SEA",
           "favorite_won": false
+        },
+        {
+          "match_id": "REG211",
+          "favorite_team_id": "BUF",
+          "underdog_team_id": "CHI",
+          "evaluation_status": "evaluated",
+          "winner_team_id": "BUF",
+          "favorite_won": true
         }
       ]
     }
