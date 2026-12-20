@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_competition_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG211",
-  "evaluation_cursor": "REG211",
+  "freeze_cursor": "REG219",
+  "evaluation_cursor": "REG219",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "market_alignment",
@@ -13,15 +13,17 @@
       "season_type": "Regular Season",
       "week": 15,
       "result": {
-        "classified_consensus_matches": 3,
-        "community_favorite_picks": 1,
+        "classified_consensus_matches": 8,
+        "community_favorite_picks": 6,
         "community_underdog_picks": 2,
-        "community_favorite_rate": 0.333333,
-        "community_underdog_rate": 0.666667,
+        "community_favorite_rate": 0.75,
+        "community_underdog_rate": 0.25,
         "split_consensus_matches": 0,
         "even_market_matches": 0,
         "market_unavailable_matches": 0,
-        "primary_insight": null
+        "primary_insight": {
+          "insight_code": "COMMUNITY_FOLLOWS_MARKET"
+        }
       },
       "matches": [
         {
@@ -46,6 +48,46 @@
           "favorite_team_id": "BUF",
           "underdog_team_id": "CHI",
           "consensus_team_id": "BUF",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG212",
+          "market_status": "available",
+          "favorite_team_id": "CIN",
+          "underdog_team_id": "CAR",
+          "consensus_team_id": "CIN",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG213",
+          "market_status": "available",
+          "favorite_team_id": "GB",
+          "underdog_team_id": "MIA",
+          "consensus_team_id": "GB",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG215",
+          "market_status": "available",
+          "favorite_team_id": "NYG",
+          "underdog_team_id": "CLE",
+          "consensus_team_id": "NYG",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG218",
+          "market_status": "available",
+          "favorite_team_id": "IND",
+          "underdog_team_id": "TEN",
+          "consensus_team_id": "IND",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG219",
+          "market_status": "available",
+          "favorite_team_id": "WSH",
+          "underdog_team_id": "ATL",
+          "consensus_team_id": "WSH",
           "community_market_position": "favorite"
         }
       ]
@@ -54,11 +96,11 @@
       "perspective_id": "stage:all",
       "season_type": "Regular Season",
       "result": {
-        "classified_consensus_matches": 209,
-        "community_favorite_picks": 163,
+        "classified_consensus_matches": 214,
+        "community_favorite_picks": 168,
         "community_underdog_picks": 46,
-        "community_favorite_rate": 0.779904,
-        "community_underdog_rate": 0.220096,
+        "community_favorite_rate": 0.785047,
+        "community_underdog_rate": 0.214953,
         "split_consensus_matches": 0,
         "even_market_matches": 2,
         "market_unavailable_matches": 0,
@@ -1753,6 +1795,46 @@
           "favorite_team_id": "BUF",
           "underdog_team_id": "CHI",
           "consensus_team_id": "BUF",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG212",
+          "market_status": "available",
+          "favorite_team_id": "CIN",
+          "underdog_team_id": "CAR",
+          "consensus_team_id": "CIN",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG213",
+          "market_status": "available",
+          "favorite_team_id": "GB",
+          "underdog_team_id": "MIA",
+          "consensus_team_id": "GB",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG215",
+          "market_status": "available",
+          "favorite_team_id": "NYG",
+          "underdog_team_id": "CLE",
+          "consensus_team_id": "NYG",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG218",
+          "market_status": "available",
+          "favorite_team_id": "IND",
+          "underdog_team_id": "TEN",
+          "consensus_team_id": "IND",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG219",
+          "market_status": "available",
+          "favorite_team_id": "WSH",
+          "underdog_team_id": "ATL",
+          "consensus_team_id": "WSH",
           "community_market_position": "favorite"
         }
       ]
@@ -1760,11 +1842,11 @@
     {
       "perspective_id": "season:all",
       "result": {
-        "classified_consensus_matches": 209,
-        "community_favorite_picks": 163,
+        "classified_consensus_matches": 214,
+        "community_favorite_picks": 168,
         "community_underdog_picks": 46,
-        "community_favorite_rate": 0.779904,
-        "community_underdog_rate": 0.220096,
+        "community_favorite_rate": 0.785047,
+        "community_underdog_rate": 0.214953,
         "split_consensus_matches": 0,
         "even_market_matches": 2,
         "market_unavailable_matches": 0,
@@ -3459,6 +3541,46 @@
           "favorite_team_id": "BUF",
           "underdog_team_id": "CHI",
           "consensus_team_id": "BUF",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG212",
+          "market_status": "available",
+          "favorite_team_id": "CIN",
+          "underdog_team_id": "CAR",
+          "consensus_team_id": "CIN",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG213",
+          "market_status": "available",
+          "favorite_team_id": "GB",
+          "underdog_team_id": "MIA",
+          "consensus_team_id": "GB",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG215",
+          "market_status": "available",
+          "favorite_team_id": "NYG",
+          "underdog_team_id": "CLE",
+          "consensus_team_id": "NYG",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG218",
+          "market_status": "available",
+          "favorite_team_id": "IND",
+          "underdog_team_id": "TEN",
+          "consensus_team_id": "IND",
+          "community_market_position": "favorite"
+        },
+        {
+          "match_id": "REG219",
+          "market_status": "available",
+          "favorite_team_id": "WSH",
+          "underdog_team_id": "ATL",
+          "consensus_team_id": "WSH",
           "community_market_position": "favorite"
         }
       ]

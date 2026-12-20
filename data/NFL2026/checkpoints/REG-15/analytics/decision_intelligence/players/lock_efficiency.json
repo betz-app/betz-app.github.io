@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_player_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG211",
-  "evaluation_cursor": "REG211",
+  "freeze_cursor": "REG219",
+  "evaluation_cursor": "REG219",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "lock_efficiency",
@@ -22,8 +22,8 @@
             "pending_locks": 0,
             "missing_locks": 2,
             "lock_accuracy": 0.846154,
-            "global_efficiency": 0.588496,
-            "lock_vs_global_efficiency_delta": 0.257658,
+            "global_efficiency": 0.578261,
+            "lock_vs_global_efficiency_delta": 0.267893,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -118,8 +118,8 @@
             "pending_locks": 0,
             "missing_locks": 2,
             "lock_accuracy": 0.846154,
-            "global_efficiency": 0.588496,
-            "lock_vs_global_efficiency_delta": 0.257658,
+            "global_efficiency": 0.578261,
+            "lock_vs_global_efficiency_delta": 0.267893,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -221,8 +221,8 @@
             "pending_locks": 0,
             "missing_locks": 0,
             "lock_accuracy": 0.8,
-            "global_efficiency": 0.676991,
-            "lock_vs_global_efficiency_delta": 0.123009,
+            "global_efficiency": 0.666667,
+            "lock_vs_global_efficiency_delta": 0.133333,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -329,8 +329,8 @@
             "pending_locks": 0,
             "missing_locks": 0,
             "lock_accuracy": 0.8,
-            "global_efficiency": 0.676991,
-            "lock_vs_global_efficiency_delta": 0.123009,
+            "global_efficiency": 0.666667,
+            "lock_vs_global_efficiency_delta": 0.133333,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -438,14 +438,14 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "evaluated_locks": 14,
-            "correct_locks": 11,
+            "evaluated_locks": 15,
+            "correct_locks": 12,
             "incorrect_locks": 3,
             "pending_locks": 0,
-            "missing_locks": 1,
-            "lock_accuracy": 0.785714,
-            "global_efficiency": 0.641593,
-            "lock_vs_global_efficiency_delta": 0.144121,
+            "missing_locks": 0,
+            "lock_accuracy": 0.8,
+            "global_efficiency": 0.640693,
+            "lock_vs_global_efficiency_delta": 0.159307,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -532,6 +532,12 @@
             {
               "match_id": "REG199",
               "lock_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG213",
+              "lock_team_id": "GB",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -540,14 +546,14 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "evaluated_locks": 14,
-            "correct_locks": 11,
+            "evaluated_locks": 15,
+            "correct_locks": 12,
             "incorrect_locks": 3,
             "pending_locks": 0,
-            "missing_locks": 1,
-            "lock_accuracy": 0.785714,
-            "global_efficiency": 0.641593,
-            "lock_vs_global_efficiency_delta": 0.144121,
+            "missing_locks": 0,
+            "lock_accuracy": 0.8,
+            "global_efficiency": 0.640693,
+            "lock_vs_global_efficiency_delta": 0.159307,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -634,6 +640,12 @@
             {
               "match_id": "REG199",
               "lock_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG213",
+              "lock_team_id": "GB",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -649,14 +661,14 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "evaluated_locks": 9,
+            "evaluated_locks": 10,
             "correct_locks": 7,
-            "incorrect_locks": 2,
+            "incorrect_locks": 3,
             "pending_locks": 0,
-            "missing_locks": 6,
-            "lock_accuracy": 0.777778,
-            "global_efficiency": 0.561947,
-            "lock_vs_global_efficiency_delta": 0.215831,
+            "missing_locks": 5,
+            "lock_accuracy": 0.7,
+            "global_efficiency": 0.554113,
+            "lock_vs_global_efficiency_delta": 0.145887,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -715,20 +727,26 @@
               "lock_team_id": "CIN",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG212",
+              "lock_team_id": "CIN",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "evaluated_locks": 9,
+            "evaluated_locks": 10,
             "correct_locks": 7,
-            "incorrect_locks": 2,
+            "incorrect_locks": 3,
             "pending_locks": 0,
-            "missing_locks": 6,
-            "lock_accuracy": 0.777778,
-            "global_efficiency": 0.561947,
-            "lock_vs_global_efficiency_delta": 0.215831,
+            "missing_locks": 5,
+            "lock_accuracy": 0.7,
+            "global_efficiency": 0.554113,
+            "lock_vs_global_efficiency_delta": 0.145887,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -787,6 +805,12 @@
               "lock_team_id": "CIN",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG212",
+              "lock_team_id": "CIN",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -806,8 +830,8 @@
             "pending_locks": 0,
             "missing_locks": 3,
             "lock_accuracy": 0.5,
-            "global_efficiency": 0.588496,
-            "lock_vs_global_efficiency_delta": -0.088496,
+            "global_efficiency": 0.578261,
+            "lock_vs_global_efficiency_delta": -0.078261,
             "primary_insight": {
               "insight_code": "LOCKS_UNDERPERFORM_GLOBAL"
             }
@@ -896,8 +920,8 @@
             "pending_locks": 0,
             "missing_locks": 3,
             "lock_accuracy": 0.5,
-            "global_efficiency": 0.588496,
-            "lock_vs_global_efficiency_delta": -0.088496,
+            "global_efficiency": 0.578261,
+            "lock_vs_global_efficiency_delta": -0.078261,
             "primary_insight": {
               "insight_code": "LOCKS_UNDERPERFORM_GLOBAL"
             }
@@ -987,16 +1011,16 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "evaluated_locks": 11,
-            "correct_locks": 7,
+            "evaluated_locks": 12,
+            "correct_locks": 8,
             "incorrect_locks": 4,
             "pending_locks": 0,
-            "missing_locks": 4,
-            "lock_accuracy": 0.636364,
-            "global_efficiency": 0.588496,
-            "lock_vs_global_efficiency_delta": 0.047868,
+            "missing_locks": 3,
+            "lock_accuracy": 0.666667,
+            "global_efficiency": 0.593074,
+            "lock_vs_global_efficiency_delta": 0.073593,
             "primary_insight": {
-              "insight_code": "NO_CLEAR_LOCK_EDGE"
+              "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
           },
           "matches": [
@@ -1063,6 +1087,12 @@
             {
               "match_id": "REG199",
               "lock_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG213",
+              "lock_team_id": "GB",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -1071,16 +1101,16 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "evaluated_locks": 11,
-            "correct_locks": 7,
+            "evaluated_locks": 12,
+            "correct_locks": 8,
             "incorrect_locks": 4,
             "pending_locks": 0,
-            "missing_locks": 4,
-            "lock_accuracy": 0.636364,
-            "global_efficiency": 0.588496,
-            "lock_vs_global_efficiency_delta": 0.047868,
+            "missing_locks": 3,
+            "lock_accuracy": 0.666667,
+            "global_efficiency": 0.593074,
+            "lock_vs_global_efficiency_delta": 0.073593,
             "primary_insight": {
-              "insight_code": "NO_CLEAR_LOCK_EDGE"
+              "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
           },
           "matches": [
@@ -1147,6 +1177,12 @@
             {
               "match_id": "REG199",
               "lock_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG213",
+              "lock_team_id": "GB",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -1168,8 +1204,8 @@
             "pending_locks": 0,
             "missing_locks": 1,
             "lock_accuracy": 0.857143,
-            "global_efficiency": 0.646018,
-            "lock_vs_global_efficiency_delta": 0.211125,
+            "global_efficiency": 0.63913,
+            "lock_vs_global_efficiency_delta": 0.218013,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -1270,8 +1306,8 @@
             "pending_locks": 0,
             "missing_locks": 1,
             "lock_accuracy": 0.857143,
-            "global_efficiency": 0.646018,
-            "lock_vs_global_efficiency_delta": 0.211125,
+            "global_efficiency": 0.63913,
+            "lock_vs_global_efficiency_delta": 0.218013,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -1379,8 +1415,8 @@
             "pending_locks": 0,
             "missing_locks": 3,
             "lock_accuracy": 0.333333,
-            "global_efficiency": 0.588496,
-            "lock_vs_global_efficiency_delta": -0.255163,
+            "global_efficiency": 0.586957,
+            "lock_vs_global_efficiency_delta": -0.253624,
             "primary_insight": {
               "insight_code": "LOCKS_UNDERPERFORM_GLOBAL"
             }
@@ -1469,8 +1505,8 @@
             "pending_locks": 0,
             "missing_locks": 3,
             "lock_accuracy": 0.333333,
-            "global_efficiency": 0.588496,
-            "lock_vs_global_efficiency_delta": -0.255163,
+            "global_efficiency": 0.586957,
+            "lock_vs_global_efficiency_delta": -0.253624,
             "primary_insight": {
               "insight_code": "LOCKS_UNDERPERFORM_GLOBAL"
             }
@@ -1560,14 +1596,14 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "evaluated_locks": 9,
+            "evaluated_locks": 10,
             "correct_locks": 8,
-            "incorrect_locks": 1,
+            "incorrect_locks": 2,
             "pending_locks": 0,
-            "missing_locks": 6,
-            "lock_accuracy": 0.888889,
-            "global_efficiency": 0.654867,
-            "lock_vs_global_efficiency_delta": 0.234022,
+            "missing_locks": 5,
+            "lock_accuracy": 0.8,
+            "global_efficiency": 0.645022,
+            "lock_vs_global_efficiency_delta": 0.154978,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -1626,20 +1662,26 @@
               "lock_team_id": "CLE",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG219",
+              "lock_team_id": "WSH",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "evaluated_locks": 9,
+            "evaluated_locks": 10,
             "correct_locks": 8,
-            "incorrect_locks": 1,
+            "incorrect_locks": 2,
             "pending_locks": 0,
-            "missing_locks": 6,
-            "lock_accuracy": 0.888889,
-            "global_efficiency": 0.654867,
-            "lock_vs_global_efficiency_delta": 0.234022,
+            "missing_locks": 5,
+            "lock_accuracy": 0.8,
+            "global_efficiency": 0.645022,
+            "lock_vs_global_efficiency_delta": 0.154978,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -1698,6 +1740,12 @@
               "lock_team_id": "CLE",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG219",
+              "lock_team_id": "WSH",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -1711,14 +1759,14 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "evaluated_locks": 14,
-            "correct_locks": 12,
+            "evaluated_locks": 15,
+            "correct_locks": 13,
             "incorrect_locks": 2,
             "pending_locks": 0,
-            "missing_locks": 1,
-            "lock_accuracy": 0.857143,
-            "global_efficiency": 0.681416,
-            "lock_vs_global_efficiency_delta": 0.175727,
+            "missing_locks": 0,
+            "lock_accuracy": 0.866667,
+            "global_efficiency": 0.675325,
+            "lock_vs_global_efficiency_delta": 0.191342,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -1805,6 +1853,12 @@
             {
               "match_id": "REG199",
               "lock_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG213",
+              "lock_team_id": "GB",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -1813,14 +1867,14 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "evaluated_locks": 14,
-            "correct_locks": 12,
+            "evaluated_locks": 15,
+            "correct_locks": 13,
             "incorrect_locks": 2,
             "pending_locks": 0,
-            "missing_locks": 1,
-            "lock_accuracy": 0.857143,
-            "global_efficiency": 0.681416,
-            "lock_vs_global_efficiency_delta": 0.175727,
+            "missing_locks": 0,
+            "lock_accuracy": 0.866667,
+            "global_efficiency": 0.675325,
+            "lock_vs_global_efficiency_delta": 0.191342,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -1907,6 +1961,12 @@
             {
               "match_id": "REG199",
               "lock_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG213",
+              "lock_team_id": "GB",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -1922,14 +1982,14 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "evaluated_locks": 14,
-            "correct_locks": 12,
+            "evaluated_locks": 15,
+            "correct_locks": 13,
             "incorrect_locks": 2,
             "pending_locks": 0,
-            "missing_locks": 1,
-            "lock_accuracy": 0.857143,
-            "global_efficiency": 0.654867,
-            "lock_vs_global_efficiency_delta": 0.202276,
+            "missing_locks": 0,
+            "lock_accuracy": 0.866667,
+            "global_efficiency": 0.65368,
+            "lock_vs_global_efficiency_delta": 0.212987,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -2016,6 +2076,12 @@
             {
               "match_id": "REG199",
               "lock_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG213",
+              "lock_team_id": "GB",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -2024,14 +2090,14 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "evaluated_locks": 14,
-            "correct_locks": 12,
+            "evaluated_locks": 15,
+            "correct_locks": 13,
             "incorrect_locks": 2,
             "pending_locks": 0,
-            "missing_locks": 1,
-            "lock_accuracy": 0.857143,
-            "global_efficiency": 0.654867,
-            "lock_vs_global_efficiency_delta": 0.202276,
+            "missing_locks": 0,
+            "lock_accuracy": 0.866667,
+            "global_efficiency": 0.65368,
+            "lock_vs_global_efficiency_delta": 0.212987,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -2118,6 +2184,12 @@
             {
               "match_id": "REG199",
               "lock_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG213",
+              "lock_team_id": "GB",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -2133,14 +2205,14 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "evaluated_locks": 13,
-            "correct_locks": 12,
+            "evaluated_locks": 14,
+            "correct_locks": 13,
             "incorrect_locks": 1,
             "pending_locks": 0,
-            "missing_locks": 2,
-            "lock_accuracy": 0.923077,
-            "global_efficiency": 0.641593,
-            "lock_vs_global_efficiency_delta": 0.281484,
+            "missing_locks": 1,
+            "lock_accuracy": 0.928571,
+            "global_efficiency": 0.640693,
+            "lock_vs_global_efficiency_delta": 0.287878,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -2221,6 +2293,12 @@
             {
               "match_id": "REG199",
               "lock_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG213",
+              "lock_team_id": "GB",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -2229,14 +2307,14 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "evaluated_locks": 13,
-            "correct_locks": 12,
+            "evaluated_locks": 14,
+            "correct_locks": 13,
             "incorrect_locks": 1,
             "pending_locks": 0,
-            "missing_locks": 2,
-            "lock_accuracy": 0.923077,
-            "global_efficiency": 0.641593,
-            "lock_vs_global_efficiency_delta": 0.281484,
+            "missing_locks": 1,
+            "lock_accuracy": 0.928571,
+            "global_efficiency": 0.640693,
+            "lock_vs_global_efficiency_delta": 0.287878,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -2317,6 +2395,12 @@
             {
               "match_id": "REG199",
               "lock_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG213",
+              "lock_team_id": "GB",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -2332,16 +2416,16 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "evaluated_locks": 14,
-            "correct_locks": 10,
+            "evaluated_locks": 15,
+            "correct_locks": 11,
             "incorrect_locks": 4,
             "pending_locks": 0,
-            "missing_locks": 1,
-            "lock_accuracy": 0.714286,
-            "global_efficiency": 0.672566,
-            "lock_vs_global_efficiency_delta": 0.04172,
+            "missing_locks": 0,
+            "lock_accuracy": 0.733333,
+            "global_efficiency": 0.670996,
+            "lock_vs_global_efficiency_delta": 0.062337,
             "primary_insight": {
-              "insight_code": "NO_CLEAR_LOCK_EDGE"
+              "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
           },
           "matches": [
@@ -2426,6 +2510,12 @@
             {
               "match_id": "REG199",
               "lock_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG213",
+              "lock_team_id": "GB",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -2434,16 +2524,16 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "evaluated_locks": 14,
-            "correct_locks": 10,
+            "evaluated_locks": 15,
+            "correct_locks": 11,
             "incorrect_locks": 4,
             "pending_locks": 0,
-            "missing_locks": 1,
-            "lock_accuracy": 0.714286,
-            "global_efficiency": 0.672566,
-            "lock_vs_global_efficiency_delta": 0.04172,
+            "missing_locks": 0,
+            "lock_accuracy": 0.733333,
+            "global_efficiency": 0.670996,
+            "lock_vs_global_efficiency_delta": 0.062337,
             "primary_insight": {
-              "insight_code": "NO_CLEAR_LOCK_EDGE"
+              "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
           },
           "matches": [
@@ -2528,6 +2618,12 @@
             {
               "match_id": "REG199",
               "lock_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG213",
+              "lock_team_id": "GB",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -2549,8 +2645,8 @@
             "pending_locks": 0,
             "missing_locks": 0,
             "lock_accuracy": 0.733333,
-            "global_efficiency": 0.672566,
-            "lock_vs_global_efficiency_delta": 0.060767,
+            "global_efficiency": 0.666667,
+            "lock_vs_global_efficiency_delta": 0.066666,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -2657,8 +2753,8 @@
             "pending_locks": 0,
             "missing_locks": 0,
             "lock_accuracy": 0.733333,
-            "global_efficiency": 0.672566,
-            "lock_vs_global_efficiency_delta": 0.060767,
+            "global_efficiency": 0.666667,
+            "lock_vs_global_efficiency_delta": 0.066666,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -2772,8 +2868,8 @@
             "pending_locks": 0,
             "missing_locks": 1,
             "lock_accuracy": 0.785714,
-            "global_efficiency": 0.690265,
-            "lock_vs_global_efficiency_delta": 0.095449,
+            "global_efficiency": 0.688312,
+            "lock_vs_global_efficiency_delta": 0.097402,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -2874,8 +2970,8 @@
             "pending_locks": 0,
             "missing_locks": 1,
             "lock_accuracy": 0.785714,
-            "global_efficiency": 0.690265,
-            "lock_vs_global_efficiency_delta": 0.095449,
+            "global_efficiency": 0.688312,
+            "lock_vs_global_efficiency_delta": 0.097402,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -2983,8 +3079,8 @@
             "pending_locks": 0,
             "missing_locks": 8,
             "lock_accuracy": 0.857143,
-            "global_efficiency": 0.59292,
-            "lock_vs_global_efficiency_delta": 0.264223,
+            "global_efficiency": 0.586957,
+            "lock_vs_global_efficiency_delta": 0.270186,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -3043,8 +3139,8 @@
             "pending_locks": 0,
             "missing_locks": 8,
             "lock_accuracy": 0.857143,
-            "global_efficiency": 0.59292,
-            "lock_vs_global_efficiency_delta": 0.264223,
+            "global_efficiency": 0.586957,
+            "lock_vs_global_efficiency_delta": 0.270186,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -3110,8 +3206,8 @@
             "pending_locks": 0,
             "missing_locks": 0,
             "lock_accuracy": 0.866667,
-            "global_efficiency": 0.672566,
-            "lock_vs_global_efficiency_delta": 0.194101,
+            "global_efficiency": 0.666667,
+            "lock_vs_global_efficiency_delta": 0.2,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
@@ -3218,8 +3314,8 @@
             "pending_locks": 0,
             "missing_locks": 0,
             "lock_accuracy": 0.866667,
-            "global_efficiency": 0.672566,
-            "lock_vs_global_efficiency_delta": 0.194101,
+            "global_efficiency": 0.666667,
+            "lock_vs_global_efficiency_delta": 0.2,
             "primary_insight": {
               "insight_code": "LOCKS_OUTPERFORM_GLOBAL"
             }
