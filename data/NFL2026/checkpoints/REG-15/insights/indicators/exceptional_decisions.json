@@ -3,7 +3,7 @@
   "contract_version": "1.0",
   "competition_id": "NFL2026",
   "freeze_cursor": "REG223",
-  "evaluation_cursor": "REG222",
+  "evaluation_cursor": "REG223",
   "indicator_id": "exceptional_decisions",
   "players": [
     {
@@ -58,10 +58,10 @@
         "reason_code": null,
         "period_id": "REG-15",
         "supermajority_attempts": {
-          "evaluated": 2,
-          "correct": 1,
+          "evaluated": 3,
+          "correct": 2,
           "incorrect": 1,
-          "accuracy_rate": 0.5
+          "accuracy_rate": 0.666667
         },
         "events": [
           {
@@ -75,6 +75,23 @@
               "valid_predictions": 15,
               "minimum_sample": 9,
               "majority_team_id": "TB",
+              "majority_count": 12,
+              "minority_count": 3,
+              "majority_rate": 0.8,
+              "player_correct": true
+            }
+          },
+          {
+            "insight_code": "CORRECT_AGAINST_SUPERMAJORITY",
+            "evidence": {
+              "match_id": "REG223",
+              "sort_order": 223,
+              "selected_team_id": "DET",
+              "winner_team_id": "DET",
+              "registered_players": 17,
+              "valid_predictions": 15,
+              "minimum_sample": 9,
+              "majority_team_id": "MIN",
               "majority_count": 12,
               "minority_count": 3,
               "majority_rate": 0.8,
@@ -166,15 +183,33 @@
       "user_id": "GSG",
       "decision_highlights": {
         "status": "provisional",
-        "reason_code": "NO_QUALIFYING_EVENTS",
+        "reason_code": null,
         "period_id": "REG-15",
         "supermajority_attempts": {
-          "evaluated": 0,
-          "correct": 0,
+          "evaluated": 1,
+          "correct": 1,
           "incorrect": 0,
-          "accuracy_rate": null
+          "accuracy_rate": 1
         },
-        "events": []
+        "events": [
+          {
+            "insight_code": "CORRECT_AGAINST_SUPERMAJORITY",
+            "evidence": {
+              "match_id": "REG223",
+              "sort_order": 223,
+              "selected_team_id": "DET",
+              "winner_team_id": "DET",
+              "registered_players": 17,
+              "valid_predictions": 15,
+              "minimum_sample": 9,
+              "majority_team_id": "MIN",
+              "majority_count": 12,
+              "minority_count": 3,
+              "majority_rate": 0.8,
+              "player_correct": true
+            }
+          }
+        ]
       }
     },
     {
@@ -277,8 +312,8 @@
         "reason_code": null,
         "period_id": "REG-15",
         "supermajority_attempts": {
-          "evaluated": 1,
-          "correct": 1,
+          "evaluated": 2,
+          "correct": 2,
           "incorrect": 0,
           "accuracy_rate": 1
         },
@@ -297,6 +332,23 @@
               "majority_count": 13,
               "minority_count": 2,
               "majority_rate": 0.866667,
+              "player_correct": true
+            }
+          },
+          {
+            "insight_code": "CORRECT_AGAINST_SUPERMAJORITY",
+            "evidence": {
+              "match_id": "REG223",
+              "sort_order": 223,
+              "selected_team_id": "DET",
+              "winner_team_id": "DET",
+              "registered_players": 17,
+              "valid_predictions": 15,
+              "minimum_sample": 9,
+              "majority_team_id": "MIN",
+              "majority_count": 12,
+              "minority_count": 3,
+              "majority_rate": 0.8,
               "player_correct": true
             }
           }
