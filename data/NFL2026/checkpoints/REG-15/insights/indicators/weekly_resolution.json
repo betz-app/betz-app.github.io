@@ -3,39 +3,119 @@
   "contract_version": "1.0",
   "competition_id": "NFL2026",
   "freeze_cursor": "REG224",
-  "evaluation_cursor": "REG223",
+  "evaluation_cursor": "REG224",
   "indicator_id": "weekly_resolution",
   "players": [
     {
       "user_id": "ADOLFO_LOZANO",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 122,
+          "extra_points": 15,
+          "total_points": 137,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 11
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 4
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 0,
+          "extra_points": 0,
+          "total_points": 0,
           "extra_breakdown": []
         }
       }
@@ -43,135 +123,478 @@
     {
       "user_id": "BTO_Z",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 145,
+          "extra_points": 16,
+          "total_points": 161,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 12
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 4
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 7,
+          "extra_points": 2,
+          "total_points": 9,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "CHIEFS_FAN",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 139,
+          "extra_points": 21,
+          "total_points": 160,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 12
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 9
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 6,
+          "extra_points": 1,
+          "total_points": 7,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "DAVIDMAGANA",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 127,
+          "extra_points": 11,
+          "total_points": 138,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 7
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 4
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 7,
+          "extra_points": 1,
+          "total_points": 8,
+          "extra_breakdown": [
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "DIEGOMAGANA",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 127,
+          "extra_points": 8,
+          "total_points": 135,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 6
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 2
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 0,
+          "extra_points": 0,
+          "total_points": 0,
           "extra_breakdown": []
         }
       }
@@ -179,67 +602,233 @@
     {
       "user_id": "EZC",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 132,
+          "extra_points": 10,
+          "total_points": 142,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 8
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 2
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 9,
+          "extra_points": 1,
+          "total_points": 10,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "GABOBC",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 138,
+          "extra_points": 18,
+          "total_points": 156,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 12
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 6
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 6,
+          "extra_points": 0,
+          "total_points": 6,
           "extra_breakdown": []
         }
       }
@@ -247,33 +836,113 @@
     {
       "user_id": "GOLDEN_EAGLE",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 134,
+          "extra_points": 9,
+          "total_points": 143,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 4
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 5
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 8,
+          "extra_points": 0,
+          "total_points": 8,
           "extra_breakdown": []
         }
       }
@@ -281,33 +950,113 @@
     {
       "user_id": "GSG",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 145,
+          "extra_points": 13,
+          "total_points": 158,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 8
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 5
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 8,
+          "extra_points": 0,
+          "total_points": 8,
           "extra_breakdown": []
         }
       }
@@ -315,272 +1064,970 @@
     {
       "user_id": "HZE",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 146,
+          "extra_points": 22,
+          "total_points": 168,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 13
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 9
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 7,
+          "extra_points": 1,
+          "total_points": 8,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "JMTZCELIZ",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 141,
+          "extra_points": 16,
+          "total_points": 157,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 13
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 3
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 8,
+          "extra_points": 1,
+          "total_points": 9,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "LJMV",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
-        "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "LOST_TIEBREAK",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
+        "eliminated_at_criterion_id": "lock_total_points_distance",
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 139,
+          "extra_points": 17,
+          "total_points": 156,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 13
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 4
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 9,
+          "extra_points": 2,
+          "total_points": 11,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "MARIOVILLARREAL",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "WON_TIEBREAK",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 148,
+          "extra_points": 16,
+          "total_points": 164,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 11
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 5
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 9,
+          "extra_points": 2,
+          "total_points": 11,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "NSA",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
-        "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "LOST_TIEBREAK",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
+        "eliminated_at_criterion_id": "lock_total_points_distance",
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 148,
+          "extra_points": 14,
+          "total_points": 162,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 11
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 3
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 10,
+          "extra_points": 1,
+          "total_points": 11,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "PACOT",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 151,
+          "extra_points": 19,
+          "total_points": 170,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 11
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 8
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 9,
+          "extra_points": 1,
+          "total_points": 10,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "PEPE_SANCHEZ",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 134,
+          "extra_points": 11,
+          "total_points": 145,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 6
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 5
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 6,
+          "extra_points": 1,
+          "total_points": 7,
+          "extra_breakdown": [
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 1
+            }
+          ]
         }
       }
     },
     {
       "user_id": "YEU",
       "weekly_outcome": {
-        "status": "unavailable",
-        "reason_code": "PERIOD_NOT_SETTLED",
-        "outcome_code": null,
-        "official_source_ref": null,
-        "initial_tied_user_ids": [],
-        "winner_ids": [],
-        "prize_split": null,
-        "decisive_criterion_id": null,
+        "status": "available",
+        "reason_code": null,
+        "outcome_code": "OTHER_RESULT",
+        "official_source_ref": "data/NFL2026/checkpoints/REG-15/period_results.json#209_REG209",
+        "initial_tied_user_ids": [
+          "LJMV",
+          "MARIOVILLARREAL",
+          "NSA"
+        ],
+        "winner_ids": [
+          "MARIOVILLARREAL"
+        ],
+        "prize_split": false,
+        "decisive_criterion_id": "lock_total_points_distance",
         "eliminated_at_criterion_id": null,
-        "resolution_steps": [],
-        "lock_evidence": []
+        "resolution_steps": [
+          {
+            "criterion_id": "period_score",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_winner",
+            "outcome": "tie",
+            "remaining_user_ids": [
+              "LJMV",
+              "MARIOVILLARREAL",
+              "NSA"
+            ]
+          },
+          {
+            "criterion_id": "lock_total_points_distance",
+            "outcome": "resolved",
+            "remaining_user_ids": [
+              "MARIOVILLARREAL"
+            ]
+          }
+        ],
+        "lock_evidence": [
+          {
+            "user_id": "LJMV",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 35,
+            "predicted_away_score": 10,
+            "predicted_total_points": 45,
+            "actual_total_points": 35,
+            "total_points_distance": 10,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          },
+          {
+            "user_id": "MARIOVILLARREAL",
+            "eligible": true,
+            "match_id": "REG218",
+            "winner_correct": true,
+            "predicted_home_score": 24,
+            "predicted_away_score": 13,
+            "predicted_total_points": 37,
+            "actual_total_points": 35,
+            "total_points_distance": 2,
+            "eliminated_at_criterion_id": null
+          },
+          {
+            "user_id": "NSA",
+            "eligible": true,
+            "match_id": "REG209",
+            "winner_correct": true,
+            "predicted_home_score": 14,
+            "predicted_away_score": 24,
+            "predicted_total_points": 38,
+            "actual_total_points": 52,
+            "total_points_distance": 14,
+            "eliminated_at_criterion_id": "lock_total_points_distance"
+          }
+        ]
       },
       "scoring_points": {
         "season": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 143,
+          "extra_points": 19,
+          "total_points": 162,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 13
+            },
+            {
+              "source_type": "modifier",
+              "source_id": "random_group_modifier",
+              "points": 6
+            }
+          ]
         },
         "week": {
-          "status": "unavailable",
-          "reason_code": "SCORING_CUTOFF_NOT_ALIGNED",
-          "correct_points": null,
-          "extra_points": null,
-          "total_points": null,
-          "extra_breakdown": []
+          "status": "available",
+          "reason_code": null,
+          "correct_points": 6,
+          "extra_points": 1,
+          "total_points": 7,
+          "extra_breakdown": [
+            {
+              "source_type": "component",
+              "source_id": "lock_winner_bonus",
+              "points": 1
+            }
+          ]
         }
       }
     }
