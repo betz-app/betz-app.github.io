@@ -1124,7 +1124,8 @@ const state = {
   context:null, periodDetailCache:{}, perf:{}, di:{}, diCompetition:{}, knowledge:null, teams:null,
   viewer:DEFAULT_PLAYER, player:DEFAULT_PLAYER, periodIndex:0,
   capturePeriodId:null, periodSettlements:null, publicPodsProjection:null, publicPodsPeriodId:null,
-  podPickStatuses:null, podPickStatusesPeriodId:null,
+  podPickStatuses:null, podPickStatusesPeriodId:null, podPickStatusPhase:"idle", podPickStatusRequest:null,
+  openPodId:null, visibleRoute:null,
   viewerKnown:false, rival:null
 };
 
@@ -1238,19 +1239,35 @@ function renderCheckpointBar(route=currentRoute()){
   if(settlementNote)settlementNote.hidden=podsRoute;
   requestAnimationFrame(()=>el("cpbar").querySelector(".fbtn.on")?.scrollIntoView({ block:"nearest", inline:"center" }));
 }
+function defaultPodPeriodId(requested){
+  if(requested&&podPeriodAvailable(requested))return requested;
+  const active=selectorCurrentPeriodId();
+  return podPeriodAvailable(active)?active:state.cp;
+}
 function selectPodPeriod(periodId){
   const period=state.publicPodsProjection&&state.publicPodsProjection.periods&&state.publicPodsProjection.periods[periodId];
   if(!period)return;
+  if(state.publicPodsPeriodId!==periodId){
+    state.openPodId=null;
+    state.podPickStatuses=null;
+    state.podPickStatusesPeriodId=null;
+    state.podPickStatusPhase="idle";
+    state.podPickStatusRequest=null;
+  }
   state.publicPodsPeriodId=periodId;
   state.publicPods=period;
-  state.podPickStatuses=null;
-  state.podPickStatusesPeriodId=null;
   renderCheckpointBar("pods");
   renderPods();
   loadPodPickStatuses();
 }
 function go(route){
   if(!TABS.some(t=>t[0]===route) && !["loading","error","blocked"].includes(route)) route="perfil";
+  const enteringPods=route==="pods"&&state.visibleRoute!=="pods";
+  state.visibleRoute=route;
+  if(enteringPods){
+    state.openPodId=null;
+    if(state.leaderboard&&state.publicPods){renderPods();loadPodPickStatuses();}
+  }
   document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("active", s.dataset.route===route));
   nav.querySelectorAll("button").forEach(b=>b.classList.toggle("on", b.dataset.go===route));
   if(TABS.some(t=>t[0]===route) && location.hash!=="#/"+route) history.replaceState(null,"",location.pathname+location.search+"#/"+route);
@@ -1360,7 +1377,7 @@ async function boot(){
     return go("blocked");
   }
   state.cp = checkpointRequestValid?requested:current;
-  state.publicPodsPeriodId=podsRequestValid?requested:state.cp;
+  state.publicPodsPeriodId=defaultPodPeriodId(podsRequestValid?requested:null);
   state.publicPods=state.publicPodsProjection&&state.publicPodsProjection.periods?state.publicPodsProjection.periods[state.publicPodsPeriodId]||null:null;
   renderSettlementStatus();
   if(legacyRequest) history.replaceState(null,"",publicCheckpointUrl(podsRequestValid?requested:state.cp));
@@ -1714,6 +1731,22 @@ function podGeneralRankByUser(leaderboardRows){
   });
   return ranks;
 }
+function podMemberPickStatus(userId){
+  const map=state.podPickStatusesPeriodId===state.publicPodsPeriodId?state.podPickStatuses:null;
+  const pickStatus=map&&map[userId];
+  const suffix=state.podPickStatusPhase==="stale"?" · sin actualizar":"";
+  if(pickStatus==="SUBMITTED")return "Pick enviado"+suffix;
+  if(pickStatus==="PENDING")return "Pick pendiente"+suffix;
+  if(state.podPickStatusPhase==="loading"||state.podPickStatusPhase==="idle")return "Consultando estado de pick…";
+  return "Estado de pick no disponible";
+}
+function refreshPodPickStatusLabels(){
+  const host=el("pods-content");
+  if(!host)return;
+  host.querySelectorAll("[data-pod-member-status]").forEach(label=>{
+    label.textContent=podMemberPickStatus(label.dataset.podMemberStatus);
+  });
+}
 function renderPods(){
   const host=el("pods-content"),period=state.publicPods;
   if(!period){host.textContent="La asignación de esta jornada todavía no está publicada.";return;}
@@ -1735,21 +1768,20 @@ function renderPods(){
    const p=pods.find(p=>p.pod_id===button.dataset.pod),wasOpen=button.getAttribute("aria-expanded")==="true";
    host.querySelectorAll("[data-pod]").forEach(b=>b.setAttribute("aria-expanded","false"));
    for(const id of ["my-pod-inline","pod-inline"]){if(el(id))el(id).innerHTML="";}
+   state.openPodId=wasOpen?null:p.pod_id;
    if(wasOpen)return;
    button.setAttribute("aria-expanded","true");
    const slot=el(p===mine?"my-pod-inline":"pod-inline");
-   const pickStatusFor=m=>state.podPickStatuses&&state.podPickStatusesPeriodId===state.publicPodsPeriodId?state.podPickStatuses[m.user_id]:null;
-   const memberStatus=m=>{
-    const pickStatus=pickStatusFor(m);
-    if(pickStatus==="SUBMITTED")return "Pick enviado";
-    if(pickStatus==="PENDING")return "Pick pendiente";
-    return resolved?(m.participated?'Modificador: +'+fmt(m.modifier_points):(m.included_in_pod_average?'No participó · cuenta 0 en el promedio':'No participó · fuera del promedio')):(m.participated?'Puntos base publicados · provisional':(absenceCountsAsZero?'Sin participación · cuenta 0 provisionalmente':'Sin participación publicada · fuera del promedio'));
-   };
+   const memberStatus=m=>resolved?(m.participated?'Modificador: +'+fmt(m.modifier_points):(m.included_in_pod_average?'No participó · cuenta 0 en el promedio':'No participó · fuera del promedio')):podMemberPickStatus(m.user_id);
    slot.innerHTML='<div class="pod-h"><span class="pod-name">'+escapeHtml(groupName(p))+'</span><span>Promedio'+(resolved?' oficial':' provisional')+': '+average(p)+'</span></div>'+
     (resolved&&p.won?'<div class="pod-mod">★ Ganó el modificador. Solo sus integrantes participantes reciben los puntos publicados.</div>':'')+
-    '<div class="pod-card"><div class="pod-table-head" aria-hidden="true"><span>Tabla</span><span>Participante</span><span>Puntos</span></div>'+p.members.map(m=>{const rank=generalRanks.get(String(m.user_id));return '<button type="button" style="width:100%;background:transparent;color:inherit;text-align:left;border:0" class="pod-mem'+(m.user_id===state.viewer?' you':'')+'" data-plr="'+escapeHtml(m.user_id)+'"><span class="pod-rank'+(rank==null?' unranked':'')+'" aria-label="'+(rank==null?'Sin posición en la tabla general':'Posición '+escapeHtml(rank)+' en la tabla general')+'">'+(rank==null?'—':'#'+fmt(rank))+'</span><span class="mn">'+escapeHtml(m.display_name)+(m.user_id===state.viewer?' · tú':'')+'<span class="mstat" style="display:block">'+escapeHtml(memberStatus(m))+'</span></span><span class="mpts">'+(m.score!==null?fmt(m.score):'Pendiente')+'</span></button>';}).join('')+'</div><p class="pod-cap">El número # corresponde a la tabla general acumulada.</p>';
+    '<div class="pod-card"><div class="pod-table-head" aria-hidden="true"><span>Tabla</span><span>Participante</span><span>Puntos</span></div>'+p.members.map(m=>{const rank=generalRanks.get(String(m.user_id));return '<button type="button" style="width:100%;background:transparent;color:inherit;text-align:left;border:0" class="pod-mem'+(m.user_id===state.viewer?' you':'')+'" data-plr="'+escapeHtml(m.user_id)+'"><span class="pod-rank'+(rank==null?' unranked':'')+'" aria-label="'+(rank==null?'Sin posición en la tabla general':'Posición '+escapeHtml(rank)+' en la tabla general')+'">'+(rank==null?'—':'#'+fmt(rank))+'</span><span class="mn">'+escapeHtml(m.display_name)+(m.user_id===state.viewer?' · tú':'')+'<span class="mstat" style="display:block"'+(resolved?'':' data-pod-member-status="'+escapeHtml(m.user_id)+'"')+'>'+escapeHtml(memberStatus(m))+'</span></span><span class="mpts">'+(m.score!==null?fmt(m.score):'Pendiente')+'</span></button>';}).join('')+'</div><p class="pod-cap">El número # corresponde a la tabla general acumulada.</p>';
    slot.querySelectorAll("[data-plr]").forEach(b=>b.onclick=()=>{selectPlayer(b.dataset.plr);go("perfil");});
   });
+  // Structural renders may preserve an explicit user selection; status updates never render the cards again.
+  const previouslyOpened=Array.from(host.querySelectorAll("[data-pod]")).find(button=>button.dataset.pod===state.openPodId);
+  if(previouslyOpened)previouslyOpened.onclick();
+  else state.openPodId=null;
 }
 function renderPodio(){
   const ranked = sortedRows().map((row,index)=>({...row,rank:row.rank??index+1}));
@@ -2565,28 +2597,44 @@ function renderPickChips(hasProfile){
 }
 async function loadPodPickStatuses(){
   const periodId=state.publicPodsPeriodId;
-  if(!periodId||!state.publicPods||!SGV||state.podPickStatusesPeriodId===periodId)return;
-  if(!sgState.token){
-    if(!SGV.runtimeReceiverConfigured(state.runtime))return;
-    let boot;
-    try{ boot=await SGV.runGroupsBootstrap({ runtime:state.runtime, incomingToken:__personalCapability, storage:window.localStorage, sendReceiverInfo }); }
-    catch(e){ return; }
-    __personalCapability="";
-    if(boot.status!=="READY")return;
-    sgState.token=boot.token; sgState.status="READY"; __sgInitStarted=true;
+  if(!periodId||!state.publicPods||state.publicPods.resolution_status==="resolved"||!SGV)return;
+  if(state.podPickStatusRequest?.periodId===periodId)return;
+  if(!hasStoredPersonalToken()){
+    state.podPickStatusPhase="unavailable";
+    refreshPodPickStatusLabels();
+    return;
   }
+  const request={periodId};
+  state.podPickStatusRequest=request;
+  const isCurrent=()=>state.podPickStatusRequest===request&&state.publicPodsPeriodId===periodId;
+  const failed=()=>{
+    if(!isCurrent())return;
+    state.podPickStatusPhase=state.podPickStatusesPeriodId===periodId&&state.podPickStatuses?"stale":"unavailable";
+  };
+  state.podPickStatusPhase="loading";
+  refreshPodPickStatusLabels();
   try{
+    if(!(await ensurePickStatusToken())){failed();return;}
+    if(!isCurrent())return;
     const res=await sgPost(SGV.buildRequest("list_pick_statuses",{
       token:sgState.token, competition_id:sgCompetition(), payload:{ period_id:periodId }
     }));
-    if(!res||!res.ok||res.period_id!==periodId||!Array.isArray(res.pick_statuses))return;
-    state.podPickStatuses={};
+    if(!isCurrent())return;
+    if(!res||!res.ok||res.period_id!==periodId||!Array.isArray(res.pick_statuses)){failed();return;}
+    const map=Object.create(null);
     res.pick_statuses.forEach(item=>{
-      if(item&&item.user_id&&["SUBMITTED","PENDING"].includes(item.pick_status))state.podPickStatuses[item.user_id]=item.pick_status;
+      if(item&&item.user_id&&["SUBMITTED","PENDING"].includes(item.pick_status))map[item.user_id]=item.pick_status;
     });
+    state.podPickStatuses=map;
     state.podPickStatusesPeriodId=periodId;
-    renderPods();
-  }catch(e){}
+    state.podPickStatusPhase="ready";
+  }catch(e){failed();}
+  finally{
+    if(isCurrent()){
+      state.podPickStatusRequest=null;
+      refreshPodPickStatusLabels();
+    }
+  }
 }
 // Mutations: reuse the same client_request_id on retry (idempotency); on an
 // uncertain result, reload list_groups instead of inventing success.
@@ -2991,9 +3039,15 @@ function sgShareCanvas(canvas, filename, groupName){
 }
 
 // Enter Grupos lazily from any navigation path.
-nav.addEventListener("click", e=>{ const b=e.target.closest("button"); if(!b)return; if(b.dataset.go==="grupos")sgOnEnter(); if(b.dataset.go==="pods")loadPodPickStatuses(); });
+nav.addEventListener("click", e=>{ const b=e.target.closest("button"); if(!b)return; if(b.dataset.go==="grupos")sgOnEnter(); });
 document.addEventListener("click", e=>{ const g=e.target.closest('[data-go="grupos"]'); if(g && !g.closest("#nav")) sgOnEnter(); });
-window.addEventListener("hashchange", ()=>{ const route=(location.hash||"").replace("#/",""); if(route==="grupos")sgOnEnter(); if(route==="pods")loadPodPickStatuses(); });
+window.addEventListener("hashchange", ()=>{ const route=(location.hash||"").replace("#/",""); if(route==="grupos")sgOnEnter(); });
+// Refresh only on the visible Pods screen; no polling of historical resolved periods.
+function refreshVisiblePodPickStatuses(){
+  if(state.visibleRoute==="pods"&&!document.hidden)loadPodPickStatuses();
+}
+document.addEventListener("visibilitychange",refreshVisiblePodPickStatuses);
+setInterval(refreshVisiblePodPickStatuses,120000);
 
 /* BEGIN BETZ INSIGHTS JS */
 "use strict";
@@ -3085,7 +3139,7 @@ return {render,percent,points,esc,compare};
 });
 
 "use strict";
-const insightsAppVersion="7d635103c905";
+const insightsAppVersion="fbfb59751c5e";
 //--------------------------------------------------------------
 // 3. Isolated Insights route: share the current profile and checkpoint
 //--------------------------------------------------------------
