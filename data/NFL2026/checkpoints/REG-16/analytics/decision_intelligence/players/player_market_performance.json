@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_player_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG224",
-  "evaluation_cursor": "REG224",
+  "freeze_cursor": "REG225",
+  "evaluation_cursor": "REG225",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "player_market_performance",
@@ -15,26 +15,35 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
             "favorite_evaluated_matches": 0,
             "favorite_correct_matches": 0,
             "favorite_efficiency": null,
-            "underdog_evaluated_matches": 0,
-            "underdog_correct_matches": 0,
-            "underdog_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 0,
-              "player_correct": 0,
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
               "market_correct": 0,
-              "player_efficiency": null,
-              "market_efficiency": null,
-              "player_vs_market_delta": null
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
             "primary_insight": null
           },
-          "matches": []
+          "matches": [
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            }
+          ]
         },
         {
           "perspective_id": "stage:all",
@@ -43,17 +52,17 @@
             "favorite_evaluated_matches": 121,
             "favorite_correct_matches": 83,
             "favorite_efficiency": 0.68595,
-            "underdog_evaluated_matches": 72,
-            "underdog_correct_matches": 37,
-            "underdog_efficiency": 0.513889,
+            "underdog_evaluated_matches": 73,
+            "underdog_correct_matches": 38,
+            "underdog_efficiency": 0.520548,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 193,
-              "player_correct": 120,
+              "shared_evaluated_matches": 194,
+              "player_correct": 121,
               "market_correct": 117,
-              "player_efficiency": 0.621762,
-              "market_efficiency": 0.606218,
-              "player_vs_market_delta": 0.015544
+              "player_efficiency": 0.623711,
+              "market_efficiency": 0.603093,
+              "player_vs_market_delta": 0.020618
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -1601,6 +1610,14 @@
               "pick_team_id": "JAX",
               "market_position": "favorite",
               "favorite_team_id": "JAX",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -1612,17 +1629,17 @@
             "favorite_evaluated_matches": 121,
             "favorite_correct_matches": 83,
             "favorite_efficiency": 0.68595,
-            "underdog_evaluated_matches": 72,
-            "underdog_correct_matches": 37,
-            "underdog_efficiency": 0.513889,
+            "underdog_evaluated_matches": 73,
+            "underdog_correct_matches": 38,
+            "underdog_efficiency": 0.520548,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 193,
-              "player_correct": 120,
+              "shared_evaluated_matches": 194,
+              "player_correct": 121,
               "market_correct": 117,
-              "player_efficiency": 0.621762,
-              "market_efficiency": 0.606218,
-              "player_vs_market_delta": 0.015544
+              "player_efficiency": 0.623711,
+              "market_efficiency": 0.603093,
+              "player_vs_market_delta": 0.020618
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -3170,6 +3187,14 @@
               "pick_team_id": "JAX",
               "market_position": "favorite",
               "favorite_team_id": "JAX",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -3184,147 +3209,33 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 10,
-            "favorite_correct_matches": 5,
-            "favorite_efficiency": 0.5,
-            "underdog_evaluated_matches": 5,
-            "underdog_correct_matches": 2,
-            "underdog_efficiency": 0.4,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 15,
-              "player_correct": 7,
-              "market_correct": 7,
-              "player_efficiency": 0.466667,
-              "market_efficiency": 0.466667,
-              "player_vs_market_delta": 0
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "NO_CLEAR_MARKET_EDGE"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG209",
-              "pick_team_id": "SF",
-              "market_position": "underdog",
-              "favorite_team_id": "LAC",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
               "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "BUF",
-              "market_position": "favorite",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "CLE",
-              "market_position": "underdog",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "TB",
-              "market_position": "favorite",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "NYJ",
-              "market_position": "favorite",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "MIN",
-              "market_position": "underdog",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
-              "evaluation_status": "evaluated",
-              "correct": false
             }
           ]
         },
@@ -3335,17 +3246,17 @@
             "favorite_evaluated_matches": 167,
             "favorite_correct_matches": 111,
             "favorite_efficiency": 0.664671,
-            "underdog_evaluated_matches": 54,
-            "underdog_correct_matches": 33,
-            "underdog_efficiency": 0.611111,
+            "underdog_evaluated_matches": 55,
+            "underdog_correct_matches": 34,
+            "underdog_efficiency": 0.618182,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 221,
-              "player_correct": 144,
+              "shared_evaluated_matches": 222,
+              "player_correct": 145,
               "market_correct": 131,
-              "player_efficiency": 0.651584,
-              "market_efficiency": 0.59276,
-              "player_vs_market_delta": 0.058824
+              "player_efficiency": 0.653153,
+              "market_efficiency": 0.59009,
+              "player_vs_market_delta": 0.063063
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -5119,6 +5030,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -5128,17 +5047,17 @@
             "favorite_evaluated_matches": 167,
             "favorite_correct_matches": 111,
             "favorite_efficiency": 0.664671,
-            "underdog_evaluated_matches": 54,
-            "underdog_correct_matches": 33,
-            "underdog_efficiency": 0.611111,
+            "underdog_evaluated_matches": 55,
+            "underdog_correct_matches": 34,
+            "underdog_efficiency": 0.618182,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 221,
-              "player_correct": 144,
+              "shared_evaluated_matches": 222,
+              "player_correct": 145,
               "market_correct": 131,
-              "player_efficiency": 0.651584,
-              "market_efficiency": 0.59276,
-              "player_vs_market_delta": 0.058824
+              "player_efficiency": 0.653153,
+              "market_efficiency": 0.59009,
+              "player_vs_market_delta": 0.063063
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -6912,6 +6831,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -6924,139 +6851,33 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 10,
-            "favorite_correct_matches": 5,
-            "favorite_efficiency": 0.5,
-            "underdog_evaluated_matches": 4,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 1,
-            "underdog_efficiency": 0.25,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 14,
-              "player_correct": 6,
-              "market_correct": 7,
-              "player_efficiency": 0.428571,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": -0.071429
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "MARKET_BEATS_PLAYER"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
               "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "CHI",
-              "market_position": "underdog",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "NYG",
-              "market_position": "favorite",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "TB",
-              "market_position": "favorite",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "NYJ",
-              "market_position": "favorite",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "MIN",
-              "market_position": "underdog",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
-              "evaluation_status": "evaluated",
-              "correct": false
             }
           ]
         },
@@ -7067,17 +6888,17 @@
             "favorite_evaluated_matches": 168,
             "favorite_correct_matches": 109,
             "favorite_efficiency": 0.64881,
-            "underdog_evaluated_matches": 52,
-            "underdog_correct_matches": 29,
-            "underdog_efficiency": 0.557692,
+            "underdog_evaluated_matches": 53,
+            "underdog_correct_matches": 30,
+            "underdog_efficiency": 0.566038,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 220,
-              "player_correct": 138,
+              "shared_evaluated_matches": 221,
+              "player_correct": 139,
               "market_correct": 131,
-              "player_efficiency": 0.627273,
-              "market_efficiency": 0.595455,
-              "player_vs_market_delta": 0.031818
+              "player_efficiency": 0.628959,
+              "market_efficiency": 0.59276,
+              "player_vs_market_delta": 0.036199
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -8843,6 +8664,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -8852,17 +8681,17 @@
             "favorite_evaluated_matches": 168,
             "favorite_correct_matches": 109,
             "favorite_efficiency": 0.64881,
-            "underdog_evaluated_matches": 52,
-            "underdog_correct_matches": 29,
-            "underdog_efficiency": 0.557692,
+            "underdog_evaluated_matches": 53,
+            "underdog_correct_matches": 30,
+            "underdog_efficiency": 0.566038,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 220,
-              "player_correct": 138,
+              "shared_evaluated_matches": 221,
+              "player_correct": 139,
               "market_correct": 131,
-              "player_efficiency": 0.627273,
-              "market_efficiency": 0.595455,
-              "player_vs_market_delta": 0.031818
+              "player_efficiency": 0.628959,
+              "market_efficiency": 0.59276,
+              "player_vs_market_delta": 0.036199
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -10628,6 +10457,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -10640,121 +10477,31 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 10,
-            "favorite_correct_matches": 5,
-            "favorite_efficiency": 0.5,
-            "underdog_evaluated_matches": 2,
-            "underdog_correct_matches": 1,
-            "underdog_efficiency": 0.5,
+            "favorite_evaluated_matches": 1,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": 0,
+            "underdog_evaluated_matches": 0,
+            "underdog_correct_matches": 0,
+            "underdog_efficiency": null,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 12,
-              "player_correct": 6,
-              "market_correct": 6,
-              "player_efficiency": 0.5,
-              "market_efficiency": 0.5,
+              "shared_evaluated_matches": 1,
+              "player_correct": 0,
+              "market_correct": 0,
+              "player_efficiency": 0,
+              "market_efficiency": 0,
               "player_vs_market_delta": 0
             },
-            "primary_insight": {
-              "insight_code": "NO_CLEAR_MARKET_EDGE"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
+              "match_id": "REG225",
+              "pick_team_id": "PHI",
               "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "CLE",
-              "market_position": "underdog",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "BAL",
-              "market_position": "favorite",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "NO",
-              "market_position": "underdog",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "NYJ",
-              "market_position": "favorite",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "DET",
-              "market_position": "favorite",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
+              "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -10764,20 +10511,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 120,
+            "favorite_evaluated_matches": 121,
             "favorite_correct_matches": 85,
-            "favorite_efficiency": 0.708333,
+            "favorite_efficiency": 0.702479,
             "underdog_evaluated_matches": 74,
             "underdog_correct_matches": 39,
             "underdog_efficiency": 0.527027,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 194,
+              "shared_evaluated_matches": 195,
               "player_correct": 124,
               "market_correct": 119,
-              "player_efficiency": 0.639175,
-              "market_efficiency": 0.613402,
-              "player_vs_market_delta": 0.025773
+              "player_efficiency": 0.635897,
+              "market_efficiency": 0.610256,
+              "player_vs_market_delta": 0.025641
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -12333,6 +12080,14 @@
               "pick_team_id": "KC",
               "market_position": "favorite",
               "favorite_team_id": "KC",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "PHI",
+              "market_position": "favorite",
+              "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -12341,20 +12096,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 120,
+            "favorite_evaluated_matches": 121,
             "favorite_correct_matches": 85,
-            "favorite_efficiency": 0.708333,
+            "favorite_efficiency": 0.702479,
             "underdog_evaluated_matches": 74,
             "underdog_correct_matches": 39,
             "underdog_efficiency": 0.527027,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 194,
+              "shared_evaluated_matches": 195,
               "player_correct": 124,
               "market_correct": 119,
-              "player_efficiency": 0.639175,
-              "market_efficiency": 0.613402,
-              "player_vs_market_delta": 0.025773
+              "player_efficiency": 0.635897,
+              "market_efficiency": 0.610256,
+              "player_vs_market_delta": 0.025641
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -13910,6 +13665,14 @@
               "pick_team_id": "KC",
               "market_position": "favorite",
               "favorite_team_id": "KC",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "PHI",
+              "market_position": "favorite",
+              "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -13924,26 +13687,35 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
             "favorite_evaluated_matches": 0,
             "favorite_correct_matches": 0,
             "favorite_efficiency": null,
-            "underdog_evaluated_matches": 0,
-            "underdog_correct_matches": 0,
-            "underdog_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 0,
-              "player_correct": 0,
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
               "market_correct": 0,
-              "player_efficiency": null,
-              "market_efficiency": null,
-              "player_vs_market_delta": null
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
             "primary_insight": null
           },
-          "matches": []
+          "matches": [
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            }
+          ]
         },
         {
           "perspective_id": "stage:all",
@@ -13952,17 +13724,17 @@
             "favorite_evaluated_matches": 135,
             "favorite_correct_matches": 90,
             "favorite_efficiency": 0.666667,
-            "underdog_evaluated_matches": 70,
-            "underdog_correct_matches": 36,
-            "underdog_efficiency": 0.514286,
+            "underdog_evaluated_matches": 71,
+            "underdog_correct_matches": 37,
+            "underdog_efficiency": 0.521127,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 205,
-              "player_correct": 126,
+              "shared_evaluated_matches": 206,
+              "player_correct": 127,
               "market_correct": 123,
-              "player_efficiency": 0.614634,
-              "market_efficiency": 0.6,
-              "player_vs_market_delta": 0.014634
+              "player_efficiency": 0.616505,
+              "market_efficiency": 0.597087,
+              "player_vs_market_delta": 0.019418
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -15606,6 +15378,14 @@
               "pick_team_id": "JAX",
               "market_position": "favorite",
               "favorite_team_id": "JAX",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -15617,17 +15397,17 @@
             "favorite_evaluated_matches": 135,
             "favorite_correct_matches": 90,
             "favorite_efficiency": 0.666667,
-            "underdog_evaluated_matches": 70,
-            "underdog_correct_matches": 36,
-            "underdog_efficiency": 0.514286,
+            "underdog_evaluated_matches": 71,
+            "underdog_correct_matches": 37,
+            "underdog_efficiency": 0.521127,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 205,
-              "player_correct": 126,
+              "shared_evaluated_matches": 206,
+              "player_correct": 127,
               "market_correct": 123,
-              "player_efficiency": 0.614634,
-              "market_efficiency": 0.6,
-              "player_vs_market_delta": 0.014634
+              "player_efficiency": 0.616505,
+              "market_efficiency": 0.597087,
+              "player_vs_market_delta": 0.019418
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -17271,6 +17051,14 @@
               "pick_team_id": "JAX",
               "market_position": "favorite",
               "favorite_team_id": "JAX",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -17285,147 +17073,33 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 9,
-            "favorite_correct_matches": 5,
-            "favorite_efficiency": 0.555556,
-            "underdog_evaluated_matches": 6,
-            "underdog_correct_matches": 3,
-            "underdog_efficiency": 0.5,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 15,
-              "player_correct": 8,
-              "market_correct": 7,
-              "player_efficiency": 0.533333,
-              "market_efficiency": 0.466667,
-              "player_vs_market_delta": 0.066666
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "PLAYER_BEATS_MARKET"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG209",
-              "pick_team_id": "SF",
-              "market_position": "underdog",
-              "favorite_team_id": "LAC",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
               "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "BUF",
-              "market_position": "favorite",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CAR",
-              "market_position": "underdog",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "NYG",
-              "market_position": "favorite",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "TB",
-              "market_position": "favorite",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "ARI",
-              "market_position": "underdog",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "MIN",
-              "market_position": "underdog",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
-              "evaluation_status": "evaluated",
-              "correct": false
             }
           ]
         },
@@ -17436,17 +17110,17 @@
             "favorite_evaluated_matches": 144,
             "favorite_correct_matches": 97,
             "favorite_efficiency": 0.673611,
-            "underdog_evaluated_matches": 59,
-            "underdog_correct_matches": 33,
-            "underdog_efficiency": 0.559322,
+            "underdog_evaluated_matches": 60,
+            "underdog_correct_matches": 34,
+            "underdog_efficiency": 0.566667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 203,
-              "player_correct": 130,
+              "shared_evaluated_matches": 204,
+              "player_correct": 131,
               "market_correct": 122,
-              "player_efficiency": 0.640394,
-              "market_efficiency": 0.600985,
-              "player_vs_market_delta": 0.039409
+              "player_efficiency": 0.642157,
+              "market_efficiency": 0.598039,
+              "player_vs_market_delta": 0.044118
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -19076,6 +18750,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -19085,17 +18767,17 @@
             "favorite_evaluated_matches": 144,
             "favorite_correct_matches": 97,
             "favorite_efficiency": 0.673611,
-            "underdog_evaluated_matches": 59,
-            "underdog_correct_matches": 33,
-            "underdog_efficiency": 0.559322,
+            "underdog_evaluated_matches": 60,
+            "underdog_correct_matches": 34,
+            "underdog_efficiency": 0.566667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 203,
-              "player_correct": 130,
+              "shared_evaluated_matches": 204,
+              "player_correct": 131,
               "market_correct": 122,
-              "player_efficiency": 0.640394,
-              "market_efficiency": 0.600985,
-              "player_vs_market_delta": 0.039409
+              "player_efficiency": 0.642157,
+              "market_efficiency": 0.598039,
+              "player_vs_market_delta": 0.044118
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -20725,6 +20407,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -20737,147 +20427,33 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 9,
-            "favorite_correct_matches": 4,
-            "favorite_efficiency": 0.444444,
-            "underdog_evaluated_matches": 6,
-            "underdog_correct_matches": 2,
-            "underdog_efficiency": 0.333333,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 15,
-              "player_correct": 6,
-              "market_correct": 7,
-              "player_efficiency": 0.4,
-              "market_efficiency": 0.466667,
-              "player_vs_market_delta": -0.066667
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "MARKET_BEATS_PLAYER"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG209",
-              "pick_team_id": "SF",
-              "market_position": "underdog",
-              "favorite_team_id": "LAC",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
               "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "CHI",
-              "market_position": "underdog",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "CLE",
-              "market_position": "underdog",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "TB",
-              "market_position": "favorite",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "NYJ",
-              "market_position": "favorite",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "MIN",
-              "market_position": "underdog",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
-              "evaluation_status": "evaluated",
-              "correct": false
             }
           ]
         },
@@ -20888,17 +20464,17 @@
             "favorite_evaluated_matches": 150,
             "favorite_correct_matches": 99,
             "favorite_efficiency": 0.66,
-            "underdog_evaluated_matches": 71,
-            "underdog_correct_matches": 38,
-            "underdog_efficiency": 0.535211,
+            "underdog_evaluated_matches": 72,
+            "underdog_correct_matches": 39,
+            "underdog_efficiency": 0.541667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 221,
-              "player_correct": 137,
+              "shared_evaluated_matches": 222,
+              "player_correct": 138,
               "market_correct": 131,
-              "player_efficiency": 0.61991,
-              "market_efficiency": 0.59276,
-              "player_vs_market_delta": 0.02715
+              "player_efficiency": 0.621622,
+              "market_efficiency": 0.59009,
+              "player_vs_market_delta": 0.031532
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -22672,6 +22248,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -22681,17 +22265,17 @@
             "favorite_evaluated_matches": 150,
             "favorite_correct_matches": 99,
             "favorite_efficiency": 0.66,
-            "underdog_evaluated_matches": 71,
-            "underdog_correct_matches": 38,
-            "underdog_efficiency": 0.535211,
+            "underdog_evaluated_matches": 72,
+            "underdog_correct_matches": 39,
+            "underdog_efficiency": 0.541667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 221,
-              "player_correct": 137,
+              "shared_evaluated_matches": 222,
+              "player_correct": 138,
               "market_correct": 131,
-              "player_efficiency": 0.61991,
-              "market_efficiency": 0.59276,
-              "player_vs_market_delta": 0.02715
+              "player_efficiency": 0.621622,
+              "market_efficiency": 0.59009,
+              "player_vs_market_delta": 0.031532
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -24465,6 +24049,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -24477,147 +24069,33 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 11,
-            "favorite_correct_matches": 6,
-            "favorite_efficiency": 0.545455,
-            "underdog_evaluated_matches": 4,
-            "underdog_correct_matches": 2,
-            "underdog_efficiency": 0.5,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 15,
-              "player_correct": 8,
-              "market_correct": 7,
-              "player_efficiency": 0.533333,
-              "market_efficiency": 0.466667,
-              "player_vs_market_delta": 0.066666
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "PLAYER_BEATS_MARKET"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG209",
-              "pick_team_id": "SF",
-              "market_position": "underdog",
-              "favorite_team_id": "LAC",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
               "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "BUF",
-              "market_position": "favorite",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "NYG",
-              "market_position": "favorite",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "TB",
-              "market_position": "favorite",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "NYJ",
-              "market_position": "favorite",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "MIN",
-              "market_position": "underdog",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
-              "evaluation_status": "evaluated",
-              "correct": false
             }
           ]
         },
@@ -24628,20 +24106,20 @@
             "favorite_evaluated_matches": 163,
             "favorite_correct_matches": 109,
             "favorite_efficiency": 0.668712,
-            "underdog_evaluated_matches": 39,
-            "underdog_correct_matches": 24,
-            "underdog_efficiency": 0.615385,
+            "underdog_evaluated_matches": 40,
+            "underdog_correct_matches": 25,
+            "underdog_efficiency": 0.625,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 202,
-              "player_correct": 133,
+              "shared_evaluated_matches": 203,
+              "player_correct": 134,
               "market_correct": 123,
-              "player_efficiency": 0.658416,
-              "market_efficiency": 0.608911,
-              "player_vs_market_delta": 0.049505
+              "player_efficiency": 0.660099,
+              "market_efficiency": 0.605911,
+              "player_vs_market_delta": 0.054188
             },
             "primary_insight": {
-              "insight_code": "NO_CLEAR_MARKET_EDGE"
+              "insight_code": "PLAYER_BEATS_MARKET"
             }
           },
           "matches": [
@@ -26260,6 +25738,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -26269,20 +25755,20 @@
             "favorite_evaluated_matches": 163,
             "favorite_correct_matches": 109,
             "favorite_efficiency": 0.668712,
-            "underdog_evaluated_matches": 39,
-            "underdog_correct_matches": 24,
-            "underdog_efficiency": 0.615385,
+            "underdog_evaluated_matches": 40,
+            "underdog_correct_matches": 25,
+            "underdog_efficiency": 0.625,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 202,
-              "player_correct": 133,
+              "shared_evaluated_matches": 203,
+              "player_correct": 134,
               "market_correct": 123,
-              "player_efficiency": 0.658416,
-              "market_efficiency": 0.608911,
-              "player_vs_market_delta": 0.049505
+              "player_efficiency": 0.660099,
+              "market_efficiency": 0.605911,
+              "player_vs_market_delta": 0.054188
             },
             "primary_insight": {
-              "insight_code": "NO_CLEAR_MARKET_EDGE"
+              "insight_code": "PLAYER_BEATS_MARKET"
             }
           },
           "matches": [
@@ -27901,6 +27387,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -27913,147 +27407,33 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 11,
-            "favorite_correct_matches": 6,
-            "favorite_efficiency": 0.545455,
-            "underdog_evaluated_matches": 4,
-            "underdog_correct_matches": 2,
-            "underdog_efficiency": 0.5,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 15,
-              "player_correct": 8,
-              "market_correct": 7,
-              "player_efficiency": 0.533333,
-              "market_efficiency": 0.466667,
-              "player_vs_market_delta": 0.066666
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "PLAYER_BEATS_MARKET"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG209",
-              "pick_team_id": "SF",
-              "market_position": "underdog",
-              "favorite_team_id": "LAC",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
               "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "BUF",
-              "market_position": "favorite",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "CLE",
-              "market_position": "underdog",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "TB",
-              "market_position": "favorite",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "NYJ",
-              "market_position": "favorite",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "DET",
-              "market_position": "favorite",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
-              "evaluation_status": "evaluated",
-              "correct": false
             }
           ]
         },
@@ -28064,17 +27444,17 @@
             "favorite_evaluated_matches": 171,
             "favorite_correct_matches": 114,
             "favorite_efficiency": 0.666667,
-            "underdog_evaluated_matches": 49,
-            "underdog_correct_matches": 31,
-            "underdog_efficiency": 0.632653,
+            "underdog_evaluated_matches": 50,
+            "underdog_correct_matches": 32,
+            "underdog_efficiency": 0.64,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 220,
-              "player_correct": 145,
+              "shared_evaluated_matches": 221,
+              "player_correct": 146,
               "market_correct": 130,
-              "player_efficiency": 0.659091,
-              "market_efficiency": 0.590909,
-              "player_vs_market_delta": 0.068182
+              "player_efficiency": 0.660633,
+              "market_efficiency": 0.588235,
+              "player_vs_market_delta": 0.072398
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -29840,6 +29220,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -29849,17 +29237,17 @@
             "favorite_evaluated_matches": 171,
             "favorite_correct_matches": 114,
             "favorite_efficiency": 0.666667,
-            "underdog_evaluated_matches": 49,
-            "underdog_correct_matches": 31,
-            "underdog_efficiency": 0.632653,
+            "underdog_evaluated_matches": 50,
+            "underdog_correct_matches": 32,
+            "underdog_efficiency": 0.64,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 220,
-              "player_correct": 145,
+              "shared_evaluated_matches": 221,
+              "player_correct": 146,
               "market_correct": 130,
-              "player_efficiency": 0.659091,
-              "market_efficiency": 0.590909,
-              "player_vs_market_delta": 0.068182
+              "player_efficiency": 0.660633,
+              "market_efficiency": 0.588235,
+              "player_vs_market_delta": 0.072398
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -31625,6 +31013,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -31637,145 +31033,31 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 10,
-            "favorite_correct_matches": 5,
-            "favorite_efficiency": 0.5,
-            "underdog_evaluated_matches": 5,
-            "underdog_correct_matches": 2,
-            "underdog_efficiency": 0.4,
+            "favorite_evaluated_matches": 1,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": 0,
+            "underdog_evaluated_matches": 0,
+            "underdog_correct_matches": 0,
+            "underdog_efficiency": null,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 15,
-              "player_correct": 7,
-              "market_correct": 7,
-              "player_efficiency": 0.466667,
-              "market_efficiency": 0.466667,
+              "shared_evaluated_matches": 1,
+              "player_correct": 0,
+              "market_correct": 0,
+              "player_efficiency": 0,
+              "market_efficiency": 0,
               "player_vs_market_delta": 0
             },
-            "primary_insight": {
-              "insight_code": "NO_CLEAR_MARKET_EDGE"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG209",
-              "pick_team_id": "SF",
-              "market_position": "underdog",
-              "favorite_team_id": "LAC",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
-              "market_position": "underdog",
+              "match_id": "REG225",
+              "pick_team_id": "PHI",
+              "market_position": "favorite",
               "favorite_team_id": "PHI",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "BUF",
-              "market_position": "favorite",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "CLE",
-              "market_position": "underdog",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "TB",
-              "market_position": "favorite",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "NYJ",
-              "market_position": "favorite",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "MIN",
-              "market_position": "underdog",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -31785,20 +31067,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 161,
+            "favorite_evaluated_matches": 162,
             "favorite_correct_matches": 109,
-            "favorite_efficiency": 0.677019,
+            "favorite_efficiency": 0.67284,
             "underdog_evaluated_matches": 60,
             "underdog_correct_matches": 37,
             "underdog_efficiency": 0.616667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 221,
+              "shared_evaluated_matches": 222,
               "player_correct": 146,
               "market_correct": 131,
-              "player_efficiency": 0.660633,
-              "market_efficiency": 0.59276,
-              "player_vs_market_delta": 0.067873
+              "player_efficiency": 0.657658,
+              "market_efficiency": 0.59009,
+              "player_vs_market_delta": 0.067568
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -33570,6 +32852,14 @@
               "pick_team_id": "KC",
               "market_position": "favorite",
               "favorite_team_id": "KC",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "PHI",
+              "market_position": "favorite",
+              "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -33578,20 +32868,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 161,
+            "favorite_evaluated_matches": 162,
             "favorite_correct_matches": 109,
-            "favorite_efficiency": 0.677019,
+            "favorite_efficiency": 0.67284,
             "underdog_evaluated_matches": 60,
             "underdog_correct_matches": 37,
             "underdog_efficiency": 0.616667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 221,
+              "shared_evaluated_matches": 222,
               "player_correct": 146,
               "market_correct": 131,
-              "player_efficiency": 0.660633,
-              "market_efficiency": 0.59276,
-              "player_vs_market_delta": 0.067873
+              "player_efficiency": 0.657658,
+              "market_efficiency": 0.59009,
+              "player_vs_market_delta": 0.067568
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -35363,6 +34653,14 @@
               "pick_team_id": "KC",
               "market_position": "favorite",
               "favorite_team_id": "KC",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "PHI",
+              "market_position": "favorite",
+              "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -35377,147 +34675,33 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 11,
-            "favorite_correct_matches": 6,
-            "favorite_efficiency": 0.545455,
-            "underdog_evaluated_matches": 4,
-            "underdog_correct_matches": 2,
-            "underdog_efficiency": 0.5,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 15,
-              "player_correct": 8,
-              "market_correct": 7,
-              "player_efficiency": 0.533333,
-              "market_efficiency": 0.466667,
-              "player_vs_market_delta": 0.066666
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "PLAYER_BEATS_MARKET"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG209",
-              "pick_team_id": "SF",
-              "market_position": "underdog",
-              "favorite_team_id": "LAC",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
               "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "BUF",
-              "market_position": "favorite",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "NYG",
-              "market_position": "favorite",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "TB",
-              "market_position": "favorite",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "NYJ",
-              "market_position": "favorite",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "MIN",
-              "market_position": "underdog",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
-              "evaluation_status": "evaluated",
-              "correct": false
             }
           ]
         },
@@ -35528,17 +34712,17 @@
             "favorite_evaluated_matches": 164,
             "favorite_correct_matches": 108,
             "favorite_efficiency": 0.658537,
-            "underdog_evaluated_matches": 57,
-            "underdog_correct_matches": 32,
-            "underdog_efficiency": 0.561404,
+            "underdog_evaluated_matches": 58,
+            "underdog_correct_matches": 33,
+            "underdog_efficiency": 0.568966,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 221,
-              "player_correct": 140,
+              "shared_evaluated_matches": 222,
+              "player_correct": 141,
               "market_correct": 131,
-              "player_efficiency": 0.633484,
-              "market_efficiency": 0.59276,
-              "player_vs_market_delta": 0.040724
+              "player_efficiency": 0.635135,
+              "market_efficiency": 0.59009,
+              "player_vs_market_delta": 0.045045
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -37312,6 +36496,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -37321,17 +36513,17 @@
             "favorite_evaluated_matches": 164,
             "favorite_correct_matches": 108,
             "favorite_efficiency": 0.658537,
-            "underdog_evaluated_matches": 57,
-            "underdog_correct_matches": 32,
-            "underdog_efficiency": 0.561404,
+            "underdog_evaluated_matches": 58,
+            "underdog_correct_matches": 33,
+            "underdog_efficiency": 0.568966,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 221,
-              "player_correct": 140,
+              "shared_evaluated_matches": 222,
+              "player_correct": 141,
               "market_correct": 131,
-              "player_efficiency": 0.633484,
-              "market_efficiency": 0.59276,
-              "player_vs_market_delta": 0.040724
+              "player_efficiency": 0.635135,
+              "market_efficiency": 0.59009,
+              "player_vs_market_delta": 0.045045
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -39105,6 +38297,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -39117,147 +38317,33 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 11,
-            "favorite_correct_matches": 6,
-            "favorite_efficiency": 0.545455,
-            "underdog_evaluated_matches": 4,
-            "underdog_correct_matches": 2,
-            "underdog_efficiency": 0.5,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 15,
-              "player_correct": 8,
-              "market_correct": 7,
-              "player_efficiency": 0.533333,
-              "market_efficiency": 0.466667,
-              "player_vs_market_delta": 0.066666
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "PLAYER_BEATS_MARKET"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG209",
-              "pick_team_id": "SF",
-              "market_position": "underdog",
-              "favorite_team_id": "LAC",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
               "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "BUF",
-              "market_position": "favorite",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "NYG",
-              "market_position": "favorite",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "TB",
-              "market_position": "favorite",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "NYJ",
-              "market_position": "favorite",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "MIN",
-              "market_position": "underdog",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
-              "evaluation_status": "evaluated",
-              "correct": false
             }
           ]
         },
@@ -39268,17 +38354,17 @@
             "favorite_evaluated_matches": 166,
             "favorite_correct_matches": 108,
             "favorite_efficiency": 0.650602,
-            "underdog_evaluated_matches": 54,
-            "underdog_correct_matches": 29,
-            "underdog_efficiency": 0.537037,
+            "underdog_evaluated_matches": 55,
+            "underdog_correct_matches": 30,
+            "underdog_efficiency": 0.545455,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 220,
-              "player_correct": 137,
+              "shared_evaluated_matches": 221,
+              "player_correct": 138,
               "market_correct": 131,
-              "player_efficiency": 0.622727,
-              "market_efficiency": 0.595455,
-              "player_vs_market_delta": 0.027272
+              "player_efficiency": 0.624434,
+              "market_efficiency": 0.59276,
+              "player_vs_market_delta": 0.031674
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -41044,6 +40130,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -41053,17 +40147,17 @@
             "favorite_evaluated_matches": 166,
             "favorite_correct_matches": 108,
             "favorite_efficiency": 0.650602,
-            "underdog_evaluated_matches": 54,
-            "underdog_correct_matches": 29,
-            "underdog_efficiency": 0.537037,
+            "underdog_evaluated_matches": 55,
+            "underdog_correct_matches": 30,
+            "underdog_efficiency": 0.545455,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 220,
-              "player_correct": 137,
+              "shared_evaluated_matches": 221,
+              "player_correct": 138,
               "market_correct": 131,
-              "player_efficiency": 0.622727,
-              "market_efficiency": 0.595455,
-              "player_vs_market_delta": 0.027272
+              "player_efficiency": 0.624434,
+              "market_efficiency": 0.59276,
+              "player_vs_market_delta": 0.031674
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -42829,6 +41923,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -42841,147 +41943,33 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 11,
-            "favorite_correct_matches": 6,
-            "favorite_efficiency": 0.545455,
-            "underdog_evaluated_matches": 4,
-            "underdog_correct_matches": 2,
-            "underdog_efficiency": 0.5,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 15,
-              "player_correct": 8,
-              "market_correct": 7,
-              "player_efficiency": 0.533333,
-              "market_efficiency": 0.466667,
-              "player_vs_market_delta": 0.066666
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "PLAYER_BEATS_MARKET"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG209",
-              "pick_team_id": "SF",
-              "market_position": "underdog",
-              "favorite_team_id": "LAC",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
               "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "BUF",
-              "market_position": "favorite",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "NYG",
-              "market_position": "favorite",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "TB",
-              "market_position": "favorite",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "NYJ",
-              "market_position": "favorite",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "MIN",
-              "market_position": "underdog",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
-              "evaluation_status": "evaluated",
-              "correct": false
             }
           ]
         },
@@ -42992,17 +41980,17 @@
             "favorite_evaluated_matches": 161,
             "favorite_correct_matches": 110,
             "favorite_efficiency": 0.68323,
-            "underdog_evaluated_matches": 59,
-            "underdog_correct_matches": 36,
-            "underdog_efficiency": 0.610169,
+            "underdog_evaluated_matches": 60,
+            "underdog_correct_matches": 37,
+            "underdog_efficiency": 0.616667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 220,
-              "player_correct": 146,
+              "shared_evaluated_matches": 221,
+              "player_correct": 147,
               "market_correct": 131,
-              "player_efficiency": 0.663636,
-              "market_efficiency": 0.595455,
-              "player_vs_market_delta": 0.068181
+              "player_efficiency": 0.665158,
+              "market_efficiency": 0.59276,
+              "player_vs_market_delta": 0.072398
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -44768,6 +43756,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -44777,17 +43773,17 @@
             "favorite_evaluated_matches": 161,
             "favorite_correct_matches": 110,
             "favorite_efficiency": 0.68323,
-            "underdog_evaluated_matches": 59,
-            "underdog_correct_matches": 36,
-            "underdog_efficiency": 0.610169,
+            "underdog_evaluated_matches": 60,
+            "underdog_correct_matches": 37,
+            "underdog_efficiency": 0.616667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 220,
-              "player_correct": 146,
+              "shared_evaluated_matches": 221,
+              "player_correct": 147,
               "market_correct": 131,
-              "player_efficiency": 0.663636,
-              "market_efficiency": 0.595455,
-              "player_vs_market_delta": 0.068181
+              "player_efficiency": 0.665158,
+              "market_efficiency": 0.59276,
+              "player_vs_market_delta": 0.072398
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -46553,6 +45549,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -46565,147 +45569,33 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 10,
-            "favorite_correct_matches": 6,
-            "favorite_efficiency": 0.6,
-            "underdog_evaluated_matches": 5,
-            "underdog_correct_matches": 3,
-            "underdog_efficiency": 0.6,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 15,
-              "player_correct": 9,
-              "market_correct": 7,
-              "player_efficiency": 0.6,
-              "market_efficiency": 0.466667,
-              "player_vs_market_delta": 0.133333
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "PLAYER_BEATS_MARKET"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG209",
-              "pick_team_id": "SF",
-              "market_position": "underdog",
-              "favorite_team_id": "LAC",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
               "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "BUF",
-              "market_position": "favorite",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "NYG",
-              "market_position": "favorite",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "NO",
-              "market_position": "underdog",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "NYJ",
-              "market_position": "favorite",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "MIN",
-              "market_position": "underdog",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
-              "evaluation_status": "evaluated",
-              "correct": false
             }
           ]
         },
@@ -46716,17 +45606,17 @@
             "favorite_evaluated_matches": 169,
             "favorite_correct_matches": 113,
             "favorite_efficiency": 0.668639,
-            "underdog_evaluated_matches": 51,
-            "underdog_correct_matches": 33,
-            "underdog_efficiency": 0.647059,
+            "underdog_evaluated_matches": 52,
+            "underdog_correct_matches": 34,
+            "underdog_efficiency": 0.653846,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 220,
-              "player_correct": 146,
+              "shared_evaluated_matches": 221,
+              "player_correct": 147,
               "market_correct": 130,
-              "player_efficiency": 0.663636,
-              "market_efficiency": 0.590909,
-              "player_vs_market_delta": 0.072727
+              "player_efficiency": 0.665158,
+              "market_efficiency": 0.588235,
+              "player_vs_market_delta": 0.076923
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -48492,6 +47382,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -48501,17 +47399,17 @@
             "favorite_evaluated_matches": 169,
             "favorite_correct_matches": 113,
             "favorite_efficiency": 0.668639,
-            "underdog_evaluated_matches": 51,
-            "underdog_correct_matches": 33,
-            "underdog_efficiency": 0.647059,
+            "underdog_evaluated_matches": 52,
+            "underdog_correct_matches": 34,
+            "underdog_efficiency": 0.653846,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 220,
-              "player_correct": 146,
+              "shared_evaluated_matches": 221,
+              "player_correct": 147,
               "market_correct": 130,
-              "player_efficiency": 0.663636,
-              "market_efficiency": 0.590909,
-              "player_vs_market_delta": 0.072727
+              "player_efficiency": 0.665158,
+              "market_efficiency": 0.588235,
+              "player_vs_market_delta": 0.076923
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -50277,6 +49175,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -50289,147 +49195,33 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 10,
-            "favorite_correct_matches": 6,
-            "favorite_efficiency": 0.6,
-            "underdog_evaluated_matches": 5,
-            "underdog_correct_matches": 3,
-            "underdog_efficiency": 0.6,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 15,
-              "player_correct": 9,
-              "market_correct": 7,
-              "player_efficiency": 0.6,
-              "market_efficiency": 0.466667,
-              "player_vs_market_delta": 0.133333
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "PLAYER_BEATS_MARKET"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG209",
-              "pick_team_id": "SF",
-              "market_position": "underdog",
-              "favorite_team_id": "LAC",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
               "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "BUF",
-              "market_position": "favorite",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "NYG",
-              "market_position": "favorite",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "TB",
-              "market_position": "favorite",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "TEN",
-              "market_position": "underdog",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "ARI",
-              "market_position": "underdog",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "DET",
-              "market_position": "favorite",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
-              "evaluation_status": "evaluated",
-              "correct": false
             }
           ]
         },
@@ -50440,17 +49232,17 @@
             "favorite_evaluated_matches": 158,
             "favorite_correct_matches": 110,
             "favorite_efficiency": 0.696203,
-            "underdog_evaluated_matches": 63,
-            "underdog_correct_matches": 40,
-            "underdog_efficiency": 0.634921,
+            "underdog_evaluated_matches": 64,
+            "underdog_correct_matches": 41,
+            "underdog_efficiency": 0.640625,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 221,
-              "player_correct": 150,
+              "shared_evaluated_matches": 222,
+              "player_correct": 151,
               "market_correct": 131,
-              "player_efficiency": 0.678733,
-              "market_efficiency": 0.59276,
-              "player_vs_market_delta": 0.085973
+              "player_efficiency": 0.68018,
+              "market_efficiency": 0.59009,
+              "player_vs_market_delta": 0.09009
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -52224,6 +51016,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -52233,17 +51033,17 @@
             "favorite_evaluated_matches": 158,
             "favorite_correct_matches": 110,
             "favorite_efficiency": 0.696203,
-            "underdog_evaluated_matches": 63,
-            "underdog_correct_matches": 40,
-            "underdog_efficiency": 0.634921,
+            "underdog_evaluated_matches": 64,
+            "underdog_correct_matches": 41,
+            "underdog_efficiency": 0.640625,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 221,
-              "player_correct": 150,
+              "shared_evaluated_matches": 222,
+              "player_correct": 151,
               "market_correct": 131,
-              "player_efficiency": 0.678733,
-              "market_efficiency": 0.59276,
-              "player_vs_market_delta": 0.085973
+              "player_efficiency": 0.68018,
+              "market_efficiency": 0.59009,
+              "player_vs_market_delta": 0.09009
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -54017,6 +52817,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -54029,121 +52837,31 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 7,
-            "favorite_correct_matches": 3,
-            "favorite_efficiency": 0.428571,
-            "underdog_evaluated_matches": 5,
-            "underdog_correct_matches": 2,
-            "underdog_efficiency": 0.4,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 12,
-              "player_correct": 5,
-              "market_correct": 6,
-              "player_efficiency": 0.416667,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": -0.083333
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "MARKET_BEATS_PLAYER"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "CLE",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "BAL",
-              "market_position": "favorite",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "NO",
-              "market_position": "underdog",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "IND",
-              "market_position": "favorite",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "ARI",
-              "market_position": "underdog",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "MIN",
-              "market_position": "underdog",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "NE",
-              "market_position": "underdog",
-              "favorite_team_id": "KC",
+              "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -54156,17 +52874,17 @@
             "favorite_evaluated_matches": 148,
             "favorite_correct_matches": 97,
             "favorite_efficiency": 0.655405,
-            "underdog_evaluated_matches": 66,
-            "underdog_correct_matches": 34,
-            "underdog_efficiency": 0.515152,
+            "underdog_evaluated_matches": 67,
+            "underdog_correct_matches": 35,
+            "underdog_efficiency": 0.522388,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 214,
-              "player_correct": 131,
+              "shared_evaluated_matches": 215,
+              "player_correct": 132,
               "market_correct": 129,
-              "player_efficiency": 0.61215,
-              "market_efficiency": 0.602804,
-              "player_vs_market_delta": 0.009346
+              "player_efficiency": 0.613953,
+              "market_efficiency": 0.6,
+              "player_vs_market_delta": 0.013953
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -55882,6 +54600,14 @@
               "pick_team_id": "NE",
               "market_position": "underdog",
               "favorite_team_id": "KC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -55893,17 +54619,17 @@
             "favorite_evaluated_matches": 148,
             "favorite_correct_matches": 97,
             "favorite_efficiency": 0.655405,
-            "underdog_evaluated_matches": 66,
-            "underdog_correct_matches": 34,
-            "underdog_efficiency": 0.515152,
+            "underdog_evaluated_matches": 67,
+            "underdog_correct_matches": 35,
+            "underdog_efficiency": 0.522388,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 214,
-              "player_correct": 131,
+              "shared_evaluated_matches": 215,
+              "player_correct": 132,
               "market_correct": 129,
-              "player_efficiency": 0.61215,
-              "market_efficiency": 0.602804,
-              "player_vs_market_delta": 0.009346
+              "player_efficiency": 0.613953,
+              "market_efficiency": 0.6,
+              "player_vs_market_delta": 0.013953
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -57619,6 +56345,14 @@
               "pick_team_id": "NE",
               "market_position": "underdog",
               "favorite_team_id": "KC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -57633,147 +56367,33 @@
         {
           "perspective_id": "week:all",
           "season_type": "Regular Season",
-          "week": 15,
+          "week": 16,
           "result": {
-            "favorite_evaluated_matches": 7,
-            "favorite_correct_matches": 3,
-            "favorite_efficiency": 0.428571,
-            "underdog_evaluated_matches": 8,
-            "underdog_correct_matches": 3,
-            "underdog_efficiency": 0.375,
+            "favorite_evaluated_matches": 0,
+            "favorite_correct_matches": 0,
+            "favorite_efficiency": null,
+            "underdog_evaluated_matches": 1,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 15,
-              "player_correct": 6,
-              "market_correct": 7,
-              "player_efficiency": 0.4,
-              "market_efficiency": 0.466667,
-              "player_vs_market_delta": -0.066667
+              "shared_evaluated_matches": 1,
+              "player_correct": 1,
+              "market_correct": 0,
+              "player_efficiency": 1,
+              "market_efficiency": 0,
+              "player_vs_market_delta": 1
             },
-            "primary_insight": {
-              "insight_code": "MARKET_BEATS_PLAYER"
-            }
+            "primary_insight": null
           },
           "matches": [
             {
-              "match_id": "REG209",
-              "pick_team_id": "SF",
-              "market_position": "underdog",
-              "favorite_team_id": "LAC",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG210",
-              "pick_team_id": "SEA",
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
               "market_position": "underdog",
               "favorite_team_id": "PHI",
               "evaluation_status": "evaluated",
               "correct": true
-            },
-            {
-              "match_id": "REG211",
-              "pick_team_id": "CHI",
-              "market_position": "underdog",
-              "favorite_team_id": "BUF",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG212",
-              "pick_team_id": "CIN",
-              "market_position": "favorite",
-              "favorite_team_id": "CIN",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG213",
-              "pick_team_id": "GB",
-              "market_position": "favorite",
-              "favorite_team_id": "GB",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG215",
-              "pick_team_id": "CLE",
-              "market_position": "underdog",
-              "favorite_team_id": "NYG",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG216",
-              "pick_team_id": "PIT",
-              "market_position": "underdog",
-              "favorite_team_id": "BAL",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG217",
-              "pick_team_id": "TB",
-              "market_position": "favorite",
-              "favorite_team_id": "TB",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG218",
-              "pick_team_id": "TEN",
-              "market_position": "underdog",
-              "favorite_team_id": "IND",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG219",
-              "pick_team_id": "WSH",
-              "market_position": "favorite",
-              "favorite_team_id": "WSH",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG220",
-              "pick_team_id": "ARI",
-              "market_position": "underdog",
-              "favorite_team_id": "NYJ",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG221",
-              "pick_team_id": "LAR",
-              "market_position": "favorite",
-              "favorite_team_id": "LAR",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG222",
-              "pick_team_id": "DEN",
-              "market_position": "favorite",
-              "favorite_team_id": "DEN",
-              "evaluation_status": "evaluated",
-              "correct": true
-            },
-            {
-              "match_id": "REG223",
-              "pick_team_id": "MIN",
-              "market_position": "underdog",
-              "favorite_team_id": "DET",
-              "evaluation_status": "evaluated",
-              "correct": false
-            },
-            {
-              "match_id": "REG224",
-              "pick_team_id": "KC",
-              "market_position": "favorite",
-              "favorite_team_id": "KC",
-              "evaluation_status": "evaluated",
-              "correct": false
             }
           ]
         },
@@ -57784,20 +56404,20 @@
             "favorite_evaluated_matches": 148,
             "favorite_correct_matches": 101,
             "favorite_efficiency": 0.682432,
-            "underdog_evaluated_matches": 73,
-            "underdog_correct_matches": 41,
-            "underdog_efficiency": 0.561644,
+            "underdog_evaluated_matches": 74,
+            "underdog_correct_matches": 42,
+            "underdog_efficiency": 0.567568,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 221,
-              "player_correct": 142,
+              "shared_evaluated_matches": 222,
+              "player_correct": 143,
               "market_correct": 131,
-              "player_efficiency": 0.642534,
-              "market_efficiency": 0.59276,
-              "player_vs_market_delta": 0.049774
+              "player_efficiency": 0.644144,
+              "market_efficiency": 0.59009,
+              "player_vs_market_delta": 0.054054
             },
             "primary_insight": {
-              "insight_code": "NO_CLEAR_MARKET_EDGE"
+              "insight_code": "PLAYER_BEATS_MARKET"
             }
           },
           "matches": [
@@ -59568,6 +58188,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -59577,20 +58205,20 @@
             "favorite_evaluated_matches": 148,
             "favorite_correct_matches": 101,
             "favorite_efficiency": 0.682432,
-            "underdog_evaluated_matches": 73,
-            "underdog_correct_matches": 41,
-            "underdog_efficiency": 0.561644,
+            "underdog_evaluated_matches": 74,
+            "underdog_correct_matches": 42,
+            "underdog_efficiency": 0.567568,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 221,
-              "player_correct": 142,
+              "shared_evaluated_matches": 222,
+              "player_correct": 143,
               "market_correct": 131,
-              "player_efficiency": 0.642534,
-              "market_efficiency": 0.59276,
-              "player_vs_market_delta": 0.049774
+              "player_efficiency": 0.644144,
+              "market_efficiency": 0.59009,
+              "player_vs_market_delta": 0.054054
             },
             "primary_insight": {
-              "insight_code": "NO_CLEAR_MARKET_EDGE"
+              "insight_code": "PLAYER_BEATS_MARKET"
             }
           },
           "matches": [
@@ -61361,6 +59989,14 @@
               "favorite_team_id": "KC",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG225",
+              "pick_team_id": "HOU",
+              "market_position": "underdog",
+              "favorite_team_id": "PHI",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
