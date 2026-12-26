@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_player_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG226",
-  "evaluation_cursor": "REG226",
+  "freeze_cursor": "REG227",
+  "evaluation_cursor": "REG227",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "player_market_performance",
@@ -20,17 +20,17 @@
             "favorite_evaluated_matches": 1,
             "favorite_correct_matches": 1,
             "favorite_efficiency": 1,
-            "underdog_evaluated_matches": 1,
+            "underdog_evaluated_matches": 2,
             "underdog_correct_matches": 1,
-            "underdog_efficiency": 1,
+            "underdog_efficiency": 0.5,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
+              "shared_evaluated_matches": 3,
               "player_correct": 2,
-              "market_correct": 1,
-              "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_correct": 2,
+              "player_efficiency": 0.666667,
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0
             },
             "primary_insight": null
           },
@@ -50,6 +50,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "DEN",
+              "market_position": "underdog",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -60,17 +68,17 @@
             "favorite_evaluated_matches": 122,
             "favorite_correct_matches": 84,
             "favorite_efficiency": 0.688525,
-            "underdog_evaluated_matches": 73,
+            "underdog_evaluated_matches": 74,
             "underdog_correct_matches": 38,
-            "underdog_efficiency": 0.520548,
+            "underdog_efficiency": 0.513514,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 195,
+              "shared_evaluated_matches": 196,
               "player_correct": 122,
-              "market_correct": 118,
-              "player_efficiency": 0.625641,
-              "market_efficiency": 0.605128,
-              "player_vs_market_delta": 0.020513
+              "market_correct": 119,
+              "player_efficiency": 0.622449,
+              "market_efficiency": 0.607143,
+              "player_vs_market_delta": 0.015306
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -1636,6 +1644,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "DEN",
+              "market_position": "underdog",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -1645,17 +1661,17 @@
             "favorite_evaluated_matches": 122,
             "favorite_correct_matches": 84,
             "favorite_efficiency": 0.688525,
-            "underdog_evaluated_matches": 73,
+            "underdog_evaluated_matches": 74,
             "underdog_correct_matches": 38,
-            "underdog_efficiency": 0.520548,
+            "underdog_efficiency": 0.513514,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 195,
+              "shared_evaluated_matches": 196,
               "player_correct": 122,
-              "market_correct": 118,
-              "player_efficiency": 0.625641,
-              "market_efficiency": 0.605128,
-              "player_vs_market_delta": 0.020513
+              "market_correct": 119,
+              "player_efficiency": 0.622449,
+              "market_efficiency": 0.607143,
+              "player_vs_market_delta": 0.015306
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -3221,6 +3237,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "DEN",
+              "market_position": "underdog",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -3235,20 +3259,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 1,
-            "favorite_correct_matches": 1,
+            "favorite_evaluated_matches": 2,
+            "favorite_correct_matches": 2,
             "favorite_efficiency": 1,
             "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 1,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 2,
-              "market_correct": 1,
+              "shared_evaluated_matches": 3,
+              "player_correct": 3,
+              "market_correct": 2,
               "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0.333333
             },
             "primary_insight": null
           },
@@ -3268,6 +3292,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -3275,20 +3307,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 168,
-            "favorite_correct_matches": 112,
-            "favorite_efficiency": 0.666667,
+            "favorite_evaluated_matches": 169,
+            "favorite_correct_matches": 113,
+            "favorite_efficiency": 0.668639,
             "underdog_evaluated_matches": 55,
             "underdog_correct_matches": 34,
             "underdog_efficiency": 0.618182,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 223,
-              "player_correct": 146,
-              "market_correct": 132,
-              "player_efficiency": 0.654709,
-              "market_efficiency": 0.591928,
-              "player_vs_market_delta": 0.062781
+              "shared_evaluated_matches": 224,
+              "player_correct": 147,
+              "market_correct": 133,
+              "player_efficiency": 0.65625,
+              "market_efficiency": 0.59375,
+              "player_vs_market_delta": 0.0625
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -5076,6 +5108,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -5084,20 +5124,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 168,
-            "favorite_correct_matches": 112,
-            "favorite_efficiency": 0.666667,
+            "favorite_evaluated_matches": 169,
+            "favorite_correct_matches": 113,
+            "favorite_efficiency": 0.668639,
             "underdog_evaluated_matches": 55,
             "underdog_correct_matches": 34,
             "underdog_efficiency": 0.618182,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 223,
-              "player_correct": 146,
-              "market_correct": 132,
-              "player_efficiency": 0.654709,
-              "market_efficiency": 0.591928,
-              "player_vs_market_delta": 0.062781
+              "shared_evaluated_matches": 224,
+              "player_correct": 147,
+              "market_correct": 133,
+              "player_efficiency": 0.65625,
+              "market_efficiency": 0.59375,
+              "player_vs_market_delta": 0.0625
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -6885,6 +6925,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -6904,17 +6952,17 @@
             "favorite_evaluated_matches": 1,
             "favorite_correct_matches": 1,
             "favorite_efficiency": 1,
-            "underdog_evaluated_matches": 1,
+            "underdog_evaluated_matches": 2,
             "underdog_correct_matches": 1,
-            "underdog_efficiency": 1,
+            "underdog_efficiency": 0.5,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
+              "shared_evaluated_matches": 3,
               "player_correct": 2,
-              "market_correct": 1,
-              "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_correct": 2,
+              "player_efficiency": 0.666667,
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0
             },
             "primary_insight": null
           },
@@ -6934,6 +6982,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "DEN",
+              "market_position": "underdog",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -6944,17 +7000,17 @@
             "favorite_evaluated_matches": 169,
             "favorite_correct_matches": 110,
             "favorite_efficiency": 0.650888,
-            "underdog_evaluated_matches": 53,
+            "underdog_evaluated_matches": 54,
             "underdog_correct_matches": 30,
-            "underdog_efficiency": 0.566038,
+            "underdog_efficiency": 0.555556,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 222,
+              "shared_evaluated_matches": 223,
               "player_correct": 140,
-              "market_correct": 132,
-              "player_efficiency": 0.630631,
-              "market_efficiency": 0.594595,
-              "player_vs_market_delta": 0.036036
+              "market_correct": 133,
+              "player_efficiency": 0.627803,
+              "market_efficiency": 0.596413,
+              "player_vs_market_delta": 0.03139
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -8736,6 +8792,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "DEN",
+              "market_position": "underdog",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -8745,17 +8809,17 @@
             "favorite_evaluated_matches": 169,
             "favorite_correct_matches": 110,
             "favorite_efficiency": 0.650888,
-            "underdog_evaluated_matches": 53,
+            "underdog_evaluated_matches": 54,
             "underdog_correct_matches": 30,
-            "underdog_efficiency": 0.566038,
+            "underdog_efficiency": 0.555556,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 222,
+              "shared_evaluated_matches": 223,
               "player_correct": 140,
-              "market_correct": 132,
-              "player_efficiency": 0.630631,
-              "market_efficiency": 0.594595,
-              "player_vs_market_delta": 0.036036
+              "market_correct": 133,
+              "player_efficiency": 0.627803,
+              "market_efficiency": 0.596413,
+              "player_vs_market_delta": 0.03139
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -10537,6 +10601,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "DEN",
+              "market_position": "underdog",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -10551,20 +10623,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 1,
-            "favorite_correct_matches": 0,
-            "favorite_efficiency": 0,
+            "favorite_evaluated_matches": 2,
+            "favorite_correct_matches": 1,
+            "favorite_efficiency": 0.5,
             "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 0,
             "underdog_efficiency": 0,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 0,
-              "market_correct": 1,
-              "player_efficiency": 0,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": -0.5
+              "shared_evaluated_matches": 3,
+              "player_correct": 1,
+              "market_correct": 2,
+              "player_efficiency": 0.333333,
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": -0.333334
             },
             "primary_insight": null
           },
@@ -10584,6 +10656,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -10591,20 +10671,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 121,
-            "favorite_correct_matches": 85,
-            "favorite_efficiency": 0.702479,
+            "favorite_evaluated_matches": 122,
+            "favorite_correct_matches": 86,
+            "favorite_efficiency": 0.704918,
             "underdog_evaluated_matches": 75,
             "underdog_correct_matches": 39,
             "underdog_efficiency": 0.52,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 196,
-              "player_correct": 124,
-              "market_correct": 120,
-              "player_efficiency": 0.632653,
-              "market_efficiency": 0.612245,
-              "player_vs_market_delta": 0.020408
+              "shared_evaluated_matches": 197,
+              "player_correct": 125,
+              "market_correct": 121,
+              "player_efficiency": 0.634518,
+              "market_efficiency": 0.614213,
+              "player_vs_market_delta": 0.020305
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -12178,26 +12258,34 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 121,
-            "favorite_correct_matches": 85,
-            "favorite_efficiency": 0.702479,
+            "favorite_evaluated_matches": 122,
+            "favorite_correct_matches": 86,
+            "favorite_efficiency": 0.704918,
             "underdog_evaluated_matches": 75,
             "underdog_correct_matches": 39,
             "underdog_efficiency": 0.52,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 196,
-              "player_correct": 124,
-              "market_correct": 120,
-              "player_efficiency": 0.632653,
-              "market_efficiency": 0.612245,
-              "player_vs_market_delta": 0.020408
+              "shared_evaluated_matches": 197,
+              "player_correct": 125,
+              "market_correct": 121,
+              "player_efficiency": 0.634518,
+              "market_efficiency": 0.614213,
+              "player_vs_market_delta": 0.020305
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -13771,6 +13859,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -13785,19 +13881,19 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 0,
-            "favorite_correct_matches": 0,
-            "favorite_efficiency": null,
+            "favorite_evaluated_matches": 1,
+            "favorite_correct_matches": 1,
+            "favorite_efficiency": 1,
             "underdog_evaluated_matches": 2,
             "underdog_correct_matches": 1,
             "underdog_efficiency": 0.5,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 1,
-              "market_correct": 1,
-              "player_efficiency": 0.5,
-              "market_efficiency": 0.5,
+              "shared_evaluated_matches": 3,
+              "player_correct": 2,
+              "market_correct": 2,
+              "player_efficiency": 0.666667,
+              "market_efficiency": 0.666667,
               "player_vs_market_delta": 0
             },
             "primary_insight": null
@@ -13818,6 +13914,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -13825,20 +13929,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 135,
-            "favorite_correct_matches": 90,
-            "favorite_efficiency": 0.666667,
+            "favorite_evaluated_matches": 136,
+            "favorite_correct_matches": 91,
+            "favorite_efficiency": 0.669118,
             "underdog_evaluated_matches": 72,
             "underdog_correct_matches": 37,
             "underdog_efficiency": 0.513889,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 207,
-              "player_correct": 127,
-              "market_correct": 124,
-              "player_efficiency": 0.613527,
-              "market_efficiency": 0.599034,
-              "player_vs_market_delta": 0.014493
+              "shared_evaluated_matches": 208,
+              "player_correct": 128,
+              "market_correct": 125,
+              "player_efficiency": 0.615385,
+              "market_efficiency": 0.600962,
+              "player_vs_market_delta": 0.014423
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -15500,26 +15604,34 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 135,
-            "favorite_correct_matches": 90,
-            "favorite_efficiency": 0.666667,
+            "favorite_evaluated_matches": 136,
+            "favorite_correct_matches": 91,
+            "favorite_efficiency": 0.669118,
             "underdog_evaluated_matches": 72,
             "underdog_correct_matches": 37,
             "underdog_efficiency": 0.513889,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 207,
-              "player_correct": 127,
-              "market_correct": 124,
-              "player_efficiency": 0.613527,
-              "market_efficiency": 0.599034,
-              "player_vs_market_delta": 0.014493
+              "shared_evaluated_matches": 208,
+              "player_correct": 128,
+              "market_correct": 125,
+              "player_efficiency": 0.615385,
+              "market_efficiency": 0.600962,
+              "player_vs_market_delta": 0.014423
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -17181,6 +17293,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -17195,20 +17315,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 1,
-            "favorite_correct_matches": 1,
+            "favorite_evaluated_matches": 2,
+            "favorite_correct_matches": 2,
             "favorite_efficiency": 1,
             "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 1,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 2,
-              "market_correct": 1,
+              "shared_evaluated_matches": 3,
+              "player_correct": 3,
+              "market_correct": 2,
               "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0.333333
             },
             "primary_insight": null
           },
@@ -17228,6 +17348,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -17235,20 +17363,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 145,
-            "favorite_correct_matches": 98,
-            "favorite_efficiency": 0.675862,
+            "favorite_evaluated_matches": 146,
+            "favorite_correct_matches": 99,
+            "favorite_efficiency": 0.678082,
             "underdog_evaluated_matches": 60,
             "underdog_correct_matches": 34,
             "underdog_efficiency": 0.566667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 205,
-              "player_correct": 132,
-              "market_correct": 123,
-              "player_efficiency": 0.643902,
-              "market_efficiency": 0.6,
-              "player_vs_market_delta": 0.043902
+              "shared_evaluated_matches": 206,
+              "player_correct": 133,
+              "market_correct": 124,
+              "player_efficiency": 0.645631,
+              "market_efficiency": 0.601942,
+              "player_vs_market_delta": 0.043689
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -18892,6 +19020,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -18900,20 +19036,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 145,
-            "favorite_correct_matches": 98,
-            "favorite_efficiency": 0.675862,
+            "favorite_evaluated_matches": 146,
+            "favorite_correct_matches": 99,
+            "favorite_efficiency": 0.678082,
             "underdog_evaluated_matches": 60,
             "underdog_correct_matches": 34,
             "underdog_efficiency": 0.566667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 205,
-              "player_correct": 132,
-              "market_correct": 123,
-              "player_efficiency": 0.643902,
-              "market_efficiency": 0.6,
-              "player_vs_market_delta": 0.043902
+              "shared_evaluated_matches": 206,
+              "player_correct": 133,
+              "market_correct": 124,
+              "player_efficiency": 0.645631,
+              "market_efficiency": 0.601942,
+              "player_vs_market_delta": 0.043689
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -20557,6 +20693,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -20576,17 +20720,17 @@
             "favorite_evaluated_matches": 1,
             "favorite_correct_matches": 1,
             "favorite_efficiency": 1,
-            "underdog_evaluated_matches": 1,
+            "underdog_evaluated_matches": 2,
             "underdog_correct_matches": 1,
-            "underdog_efficiency": 1,
+            "underdog_efficiency": 0.5,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
+              "shared_evaluated_matches": 3,
               "player_correct": 2,
-              "market_correct": 1,
-              "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_correct": 2,
+              "player_efficiency": 0.666667,
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0
             },
             "primary_insight": null
           },
@@ -20606,6 +20750,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "DEN",
+              "market_position": "underdog",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -20616,17 +20768,17 @@
             "favorite_evaluated_matches": 151,
             "favorite_correct_matches": 100,
             "favorite_efficiency": 0.662252,
-            "underdog_evaluated_matches": 72,
+            "underdog_evaluated_matches": 73,
             "underdog_correct_matches": 39,
-            "underdog_efficiency": 0.541667,
+            "underdog_efficiency": 0.534247,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 223,
+              "shared_evaluated_matches": 224,
               "player_correct": 139,
-              "market_correct": 132,
-              "player_efficiency": 0.623318,
-              "market_efficiency": 0.591928,
-              "player_vs_market_delta": 0.03139
+              "market_correct": 133,
+              "player_efficiency": 0.620536,
+              "market_efficiency": 0.59375,
+              "player_vs_market_delta": 0.026786
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -22416,6 +22568,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "DEN",
+              "market_position": "underdog",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -22425,17 +22585,17 @@
             "favorite_evaluated_matches": 151,
             "favorite_correct_matches": 100,
             "favorite_efficiency": 0.662252,
-            "underdog_evaluated_matches": 72,
+            "underdog_evaluated_matches": 73,
             "underdog_correct_matches": 39,
-            "underdog_efficiency": 0.541667,
+            "underdog_efficiency": 0.534247,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 223,
+              "shared_evaluated_matches": 224,
               "player_correct": 139,
-              "market_correct": 132,
-              "player_efficiency": 0.623318,
-              "market_efficiency": 0.591928,
-              "player_vs_market_delta": 0.03139
+              "market_correct": 133,
+              "player_efficiency": 0.620536,
+              "market_efficiency": 0.59375,
+              "player_vs_market_delta": 0.026786
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -24225,6 +24385,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "DEN",
+              "market_position": "underdog",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -24239,20 +24407,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 1,
-            "favorite_correct_matches": 1,
+            "favorite_evaluated_matches": 2,
+            "favorite_correct_matches": 2,
             "favorite_efficiency": 1,
             "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 1,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 2,
-              "market_correct": 1,
+              "shared_evaluated_matches": 3,
+              "player_correct": 3,
+              "market_correct": 2,
               "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0.333333
             },
             "primary_insight": null
           },
@@ -24272,6 +24440,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -24279,20 +24455,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 164,
-            "favorite_correct_matches": 110,
-            "favorite_efficiency": 0.670732,
+            "favorite_evaluated_matches": 165,
+            "favorite_correct_matches": 111,
+            "favorite_efficiency": 0.672727,
             "underdog_evaluated_matches": 40,
             "underdog_correct_matches": 25,
             "underdog_efficiency": 0.625,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 204,
-              "player_correct": 135,
-              "market_correct": 124,
-              "player_efficiency": 0.661765,
-              "market_efficiency": 0.607843,
-              "player_vs_market_delta": 0.053922
+              "shared_evaluated_matches": 205,
+              "player_correct": 136,
+              "market_correct": 125,
+              "player_efficiency": 0.663415,
+              "market_efficiency": 0.609756,
+              "player_vs_market_delta": 0.053659
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -25928,6 +26104,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -25936,20 +26120,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 164,
-            "favorite_correct_matches": 110,
-            "favorite_efficiency": 0.670732,
+            "favorite_evaluated_matches": 165,
+            "favorite_correct_matches": 111,
+            "favorite_efficiency": 0.672727,
             "underdog_evaluated_matches": 40,
             "underdog_correct_matches": 25,
             "underdog_efficiency": 0.625,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 204,
-              "player_correct": 135,
-              "market_correct": 124,
-              "player_efficiency": 0.661765,
-              "market_efficiency": 0.607843,
-              "player_vs_market_delta": 0.053922
+              "shared_evaluated_matches": 205,
+              "player_correct": 136,
+              "market_correct": 125,
+              "player_efficiency": 0.663415,
+              "market_efficiency": 0.609756,
+              "player_vs_market_delta": 0.053659
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -27585,6 +27769,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -27601,20 +27793,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 1,
-            "favorite_correct_matches": 1,
+            "favorite_evaluated_matches": 2,
+            "favorite_correct_matches": 2,
             "favorite_efficiency": 1,
             "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 1,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 2,
-              "market_correct": 1,
+              "shared_evaluated_matches": 3,
+              "player_correct": 3,
+              "market_correct": 2,
               "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0.333333
             },
             "primary_insight": null
           },
@@ -27634,6 +27826,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -27641,20 +27841,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 172,
-            "favorite_correct_matches": 115,
-            "favorite_efficiency": 0.668605,
+            "favorite_evaluated_matches": 173,
+            "favorite_correct_matches": 116,
+            "favorite_efficiency": 0.67052,
             "underdog_evaluated_matches": 50,
             "underdog_correct_matches": 32,
             "underdog_efficiency": 0.64,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 222,
-              "player_correct": 147,
-              "market_correct": 131,
-              "player_efficiency": 0.662162,
-              "market_efficiency": 0.59009,
-              "player_vs_market_delta": 0.072072
+              "shared_evaluated_matches": 223,
+              "player_correct": 148,
+              "market_correct": 132,
+              "player_efficiency": 0.663677,
+              "market_efficiency": 0.591928,
+              "player_vs_market_delta": 0.071749
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -29434,6 +29634,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -29442,20 +29650,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 172,
-            "favorite_correct_matches": 115,
-            "favorite_efficiency": 0.668605,
+            "favorite_evaluated_matches": 173,
+            "favorite_correct_matches": 116,
+            "favorite_efficiency": 0.67052,
             "underdog_evaluated_matches": 50,
             "underdog_correct_matches": 32,
             "underdog_efficiency": 0.64,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 222,
-              "player_correct": 147,
-              "market_correct": 131,
-              "player_efficiency": 0.662162,
-              "market_efficiency": 0.59009,
-              "player_vs_market_delta": 0.072072
+              "shared_evaluated_matches": 223,
+              "player_correct": 148,
+              "market_correct": 132,
+              "player_efficiency": 0.663677,
+              "market_efficiency": 0.591928,
+              "player_vs_market_delta": 0.071749
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -31235,6 +31443,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -31254,17 +31470,17 @@
             "favorite_evaluated_matches": 2,
             "favorite_correct_matches": 1,
             "favorite_efficiency": 0.5,
-            "underdog_evaluated_matches": 0,
+            "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 0,
-            "underdog_efficiency": null,
+            "underdog_efficiency": 0,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
+              "shared_evaluated_matches": 3,
               "player_correct": 1,
-              "market_correct": 1,
-              "player_efficiency": 0.5,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0
+              "market_correct": 2,
+              "player_efficiency": 0.333333,
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": -0.333334
             },
             "primary_insight": null
           },
@@ -31284,6 +31500,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "DEN",
+              "market_position": "underdog",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -31294,17 +31518,17 @@
             "favorite_evaluated_matches": 163,
             "favorite_correct_matches": 110,
             "favorite_efficiency": 0.674847,
-            "underdog_evaluated_matches": 60,
+            "underdog_evaluated_matches": 61,
             "underdog_correct_matches": 37,
-            "underdog_efficiency": 0.616667,
+            "underdog_efficiency": 0.606557,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 223,
+              "shared_evaluated_matches": 224,
               "player_correct": 147,
-              "market_correct": 132,
-              "player_efficiency": 0.659193,
-              "market_efficiency": 0.591928,
-              "player_vs_market_delta": 0.067265
+              "market_correct": 133,
+              "player_efficiency": 0.65625,
+              "market_efficiency": 0.59375,
+              "player_vs_market_delta": 0.0625
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -33094,6 +33318,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "DEN",
+              "market_position": "underdog",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         },
@@ -33103,17 +33335,17 @@
             "favorite_evaluated_matches": 163,
             "favorite_correct_matches": 110,
             "favorite_efficiency": 0.674847,
-            "underdog_evaluated_matches": 60,
+            "underdog_evaluated_matches": 61,
             "underdog_correct_matches": 37,
-            "underdog_efficiency": 0.616667,
+            "underdog_efficiency": 0.606557,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 223,
+              "shared_evaluated_matches": 224,
               "player_correct": 147,
-              "market_correct": 132,
-              "player_efficiency": 0.659193,
-              "market_efficiency": 0.591928,
-              "player_vs_market_delta": 0.067265
+              "market_correct": 133,
+              "player_efficiency": 0.65625,
+              "market_efficiency": 0.59375,
+              "player_vs_market_delta": 0.0625
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -34903,6 +35135,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "DEN",
+              "market_position": "underdog",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": false
             }
           ]
         }
@@ -34917,20 +35157,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 1,
-            "favorite_correct_matches": 1,
+            "favorite_evaluated_matches": 2,
+            "favorite_correct_matches": 2,
             "favorite_efficiency": 1,
             "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 1,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 2,
-              "market_correct": 1,
+              "shared_evaluated_matches": 3,
+              "player_correct": 3,
+              "market_correct": 2,
               "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0.333333
             },
             "primary_insight": null
           },
@@ -34950,6 +35190,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -34957,20 +35205,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 165,
-            "favorite_correct_matches": 109,
-            "favorite_efficiency": 0.660606,
+            "favorite_evaluated_matches": 166,
+            "favorite_correct_matches": 110,
+            "favorite_efficiency": 0.662651,
             "underdog_evaluated_matches": 58,
             "underdog_correct_matches": 33,
             "underdog_efficiency": 0.568966,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 223,
-              "player_correct": 142,
-              "market_correct": 132,
-              "player_efficiency": 0.636771,
-              "market_efficiency": 0.591928,
-              "player_vs_market_delta": 0.044843
+              "shared_evaluated_matches": 224,
+              "player_correct": 143,
+              "market_correct": 133,
+              "player_efficiency": 0.638393,
+              "market_efficiency": 0.59375,
+              "player_vs_market_delta": 0.044643
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -36758,6 +37006,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -36766,20 +37022,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 165,
-            "favorite_correct_matches": 109,
-            "favorite_efficiency": 0.660606,
+            "favorite_evaluated_matches": 166,
+            "favorite_correct_matches": 110,
+            "favorite_efficiency": 0.662651,
             "underdog_evaluated_matches": 58,
             "underdog_correct_matches": 33,
             "underdog_efficiency": 0.568966,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 223,
-              "player_correct": 142,
-              "market_correct": 132,
-              "player_efficiency": 0.636771,
-              "market_efficiency": 0.591928,
-              "player_vs_market_delta": 0.044843
+              "shared_evaluated_matches": 224,
+              "player_correct": 143,
+              "market_correct": 133,
+              "player_efficiency": 0.638393,
+              "market_efficiency": 0.59375,
+              "player_vs_market_delta": 0.044643
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -38567,6 +38823,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -38583,20 +38847,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 1,
-            "favorite_correct_matches": 1,
+            "favorite_evaluated_matches": 2,
+            "favorite_correct_matches": 2,
             "favorite_efficiency": 1,
             "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 1,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 2,
-              "market_correct": 1,
+              "shared_evaluated_matches": 3,
+              "player_correct": 3,
+              "market_correct": 2,
               "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0.333333
             },
             "primary_insight": null
           },
@@ -38616,6 +38880,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -38623,20 +38895,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 167,
-            "favorite_correct_matches": 109,
-            "favorite_efficiency": 0.652695,
+            "favorite_evaluated_matches": 168,
+            "favorite_correct_matches": 110,
+            "favorite_efficiency": 0.654762,
             "underdog_evaluated_matches": 55,
             "underdog_correct_matches": 30,
             "underdog_efficiency": 0.545455,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 222,
-              "player_correct": 139,
-              "market_correct": 132,
-              "player_efficiency": 0.626126,
-              "market_efficiency": 0.594595,
-              "player_vs_market_delta": 0.031531
+              "shared_evaluated_matches": 223,
+              "player_correct": 140,
+              "market_correct": 133,
+              "player_efficiency": 0.627803,
+              "market_efficiency": 0.596413,
+              "player_vs_market_delta": 0.03139
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -40416,6 +40688,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -40424,20 +40704,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 167,
-            "favorite_correct_matches": 109,
-            "favorite_efficiency": 0.652695,
+            "favorite_evaluated_matches": 168,
+            "favorite_correct_matches": 110,
+            "favorite_efficiency": 0.654762,
             "underdog_evaluated_matches": 55,
             "underdog_correct_matches": 30,
             "underdog_efficiency": 0.545455,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 222,
-              "player_correct": 139,
-              "market_correct": 132,
-              "player_efficiency": 0.626126,
-              "market_efficiency": 0.594595,
-              "player_vs_market_delta": 0.031531
+              "shared_evaluated_matches": 223,
+              "player_correct": 140,
+              "market_correct": 133,
+              "player_efficiency": 0.627803,
+              "market_efficiency": 0.596413,
+              "player_vs_market_delta": 0.03139
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -42217,6 +42497,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -42233,20 +42521,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 1,
-            "favorite_correct_matches": 1,
+            "favorite_evaluated_matches": 2,
+            "favorite_correct_matches": 2,
             "favorite_efficiency": 1,
             "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 1,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 2,
-              "market_correct": 1,
+              "shared_evaluated_matches": 3,
+              "player_correct": 3,
+              "market_correct": 2,
               "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0.333333
             },
             "primary_insight": null
           },
@@ -42266,6 +42554,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -42273,20 +42569,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 162,
-            "favorite_correct_matches": 111,
-            "favorite_efficiency": 0.685185,
+            "favorite_evaluated_matches": 163,
+            "favorite_correct_matches": 112,
+            "favorite_efficiency": 0.687117,
             "underdog_evaluated_matches": 60,
             "underdog_correct_matches": 37,
             "underdog_efficiency": 0.616667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 222,
-              "player_correct": 148,
-              "market_correct": 132,
-              "player_efficiency": 0.666667,
-              "market_efficiency": 0.594595,
-              "player_vs_market_delta": 0.072072
+              "shared_evaluated_matches": 223,
+              "player_correct": 149,
+              "market_correct": 133,
+              "player_efficiency": 0.668161,
+              "market_efficiency": 0.596413,
+              "player_vs_market_delta": 0.071748
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -44066,6 +44362,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -44074,20 +44378,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 162,
-            "favorite_correct_matches": 111,
-            "favorite_efficiency": 0.685185,
+            "favorite_evaluated_matches": 163,
+            "favorite_correct_matches": 112,
+            "favorite_efficiency": 0.687117,
             "underdog_evaluated_matches": 60,
             "underdog_correct_matches": 37,
             "underdog_efficiency": 0.616667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 222,
-              "player_correct": 148,
-              "market_correct": 132,
-              "player_efficiency": 0.666667,
-              "market_efficiency": 0.594595,
-              "player_vs_market_delta": 0.072072
+              "shared_evaluated_matches": 223,
+              "player_correct": 149,
+              "market_correct": 133,
+              "player_efficiency": 0.668161,
+              "market_efficiency": 0.596413,
+              "player_vs_market_delta": 0.071748
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -45867,6 +46171,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -45883,20 +46195,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 1,
-            "favorite_correct_matches": 1,
+            "favorite_evaluated_matches": 2,
+            "favorite_correct_matches": 2,
             "favorite_efficiency": 1,
             "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 1,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 2,
-              "market_correct": 1,
+              "shared_evaluated_matches": 3,
+              "player_correct": 3,
+              "market_correct": 2,
               "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0.333333
             },
             "primary_insight": null
           },
@@ -45916,6 +46228,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -45923,20 +46243,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 170,
-            "favorite_correct_matches": 114,
-            "favorite_efficiency": 0.670588,
+            "favorite_evaluated_matches": 171,
+            "favorite_correct_matches": 115,
+            "favorite_efficiency": 0.672515,
             "underdog_evaluated_matches": 52,
             "underdog_correct_matches": 34,
             "underdog_efficiency": 0.653846,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 222,
-              "player_correct": 148,
-              "market_correct": 131,
-              "player_efficiency": 0.666667,
-              "market_efficiency": 0.59009,
-              "player_vs_market_delta": 0.076577
+              "shared_evaluated_matches": 223,
+              "player_correct": 149,
+              "market_correct": 132,
+              "player_efficiency": 0.668161,
+              "market_efficiency": 0.591928,
+              "player_vs_market_delta": 0.076233
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -47716,6 +48036,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -47724,20 +48052,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 170,
-            "favorite_correct_matches": 114,
-            "favorite_efficiency": 0.670588,
+            "favorite_evaluated_matches": 171,
+            "favorite_correct_matches": 115,
+            "favorite_efficiency": 0.672515,
             "underdog_evaluated_matches": 52,
             "underdog_correct_matches": 34,
             "underdog_efficiency": 0.653846,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 222,
-              "player_correct": 148,
-              "market_correct": 131,
-              "player_efficiency": 0.666667,
-              "market_efficiency": 0.59009,
-              "player_vs_market_delta": 0.076577
+              "shared_evaluated_matches": 223,
+              "player_correct": 149,
+              "market_correct": 132,
+              "player_efficiency": 0.668161,
+              "market_efficiency": 0.591928,
+              "player_vs_market_delta": 0.076233
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -49517,6 +49845,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -49533,20 +49869,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 1,
-            "favorite_correct_matches": 1,
+            "favorite_evaluated_matches": 2,
+            "favorite_correct_matches": 2,
             "favorite_efficiency": 1,
             "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 1,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 2,
-              "market_correct": 1,
+              "shared_evaluated_matches": 3,
+              "player_correct": 3,
+              "market_correct": 2,
               "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0.333333
             },
             "primary_insight": null
           },
@@ -49566,6 +49902,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -49573,20 +49917,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 159,
-            "favorite_correct_matches": 111,
-            "favorite_efficiency": 0.698113,
+            "favorite_evaluated_matches": 160,
+            "favorite_correct_matches": 112,
+            "favorite_efficiency": 0.7,
             "underdog_evaluated_matches": 64,
             "underdog_correct_matches": 41,
             "underdog_efficiency": 0.640625,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 223,
-              "player_correct": 152,
-              "market_correct": 132,
-              "player_efficiency": 0.681614,
-              "market_efficiency": 0.591928,
-              "player_vs_market_delta": 0.089686
+              "shared_evaluated_matches": 224,
+              "player_correct": 153,
+              "market_correct": 133,
+              "player_efficiency": 0.683036,
+              "market_efficiency": 0.59375,
+              "player_vs_market_delta": 0.089286
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -51374,6 +51718,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -51382,20 +51734,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 159,
-            "favorite_correct_matches": 111,
-            "favorite_efficiency": 0.698113,
+            "favorite_evaluated_matches": 160,
+            "favorite_correct_matches": 112,
+            "favorite_efficiency": 0.7,
             "underdog_evaluated_matches": 64,
             "underdog_correct_matches": 41,
             "underdog_efficiency": 0.640625,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 223,
-              "player_correct": 152,
-              "market_correct": 132,
-              "player_efficiency": 0.681614,
-              "market_efficiency": 0.591928,
-              "player_vs_market_delta": 0.089686
+              "shared_evaluated_matches": 224,
+              "player_correct": 153,
+              "market_correct": 133,
+              "player_efficiency": 0.683036,
+              "market_efficiency": 0.59375,
+              "player_vs_market_delta": 0.089286
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -53183,6 +53535,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -53199,20 +53559,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 1,
-            "favorite_correct_matches": 1,
+            "favorite_evaluated_matches": 2,
+            "favorite_correct_matches": 2,
             "favorite_efficiency": 1,
             "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 1,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 2,
-              "market_correct": 1,
+              "shared_evaluated_matches": 3,
+              "player_correct": 3,
+              "market_correct": 2,
               "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0.333333
             },
             "primary_insight": null
           },
@@ -53232,6 +53592,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -53239,20 +53607,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 149,
-            "favorite_correct_matches": 98,
-            "favorite_efficiency": 0.657718,
+            "favorite_evaluated_matches": 150,
+            "favorite_correct_matches": 99,
+            "favorite_efficiency": 0.66,
             "underdog_evaluated_matches": 67,
             "underdog_correct_matches": 35,
             "underdog_efficiency": 0.522388,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 216,
-              "player_correct": 133,
-              "market_correct": 130,
-              "player_efficiency": 0.615741,
-              "market_efficiency": 0.601852,
-              "player_vs_market_delta": 0.013889
+              "shared_evaluated_matches": 217,
+              "player_correct": 134,
+              "market_correct": 131,
+              "player_efficiency": 0.617512,
+              "market_efficiency": 0.603687,
+              "player_vs_market_delta": 0.013825
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -54984,6 +55352,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -54992,20 +55368,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 149,
-            "favorite_correct_matches": 98,
-            "favorite_efficiency": 0.657718,
+            "favorite_evaluated_matches": 150,
+            "favorite_correct_matches": 99,
+            "favorite_efficiency": 0.66,
             "underdog_evaluated_matches": 67,
             "underdog_correct_matches": 35,
             "underdog_efficiency": 0.522388,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 216,
-              "player_correct": 133,
-              "market_correct": 130,
-              "player_efficiency": 0.615741,
-              "market_efficiency": 0.601852,
-              "player_vs_market_delta": 0.013889
+              "shared_evaluated_matches": 217,
+              "player_correct": 134,
+              "market_correct": 131,
+              "player_efficiency": 0.617512,
+              "market_efficiency": 0.603687,
+              "player_vs_market_delta": 0.013825
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -56737,6 +57113,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -56753,20 +57137,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 1,
-            "favorite_correct_matches": 1,
+            "favorite_evaluated_matches": 2,
+            "favorite_correct_matches": 2,
             "favorite_efficiency": 1,
             "underdog_evaluated_matches": 1,
             "underdog_correct_matches": 1,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 2,
-              "player_correct": 2,
-              "market_correct": 1,
+              "shared_evaluated_matches": 3,
+              "player_correct": 3,
+              "market_correct": 2,
               "player_efficiency": 1,
-              "market_efficiency": 0.5,
-              "player_vs_market_delta": 0.5
+              "market_efficiency": 0.666667,
+              "player_vs_market_delta": 0.333333
             },
             "primary_insight": null
           },
@@ -56786,6 +57170,14 @@
               "favorite_team_id": "CHI",
               "evaluation_status": "evaluated",
               "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -56793,20 +57185,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 149,
-            "favorite_correct_matches": 102,
-            "favorite_efficiency": 0.684564,
+            "favorite_evaluated_matches": 150,
+            "favorite_correct_matches": 103,
+            "favorite_efficiency": 0.686667,
             "underdog_evaluated_matches": 74,
             "underdog_correct_matches": 42,
             "underdog_efficiency": 0.567568,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 223,
-              "player_correct": 144,
-              "market_correct": 132,
-              "player_efficiency": 0.64574,
-              "market_efficiency": 0.591928,
-              "player_vs_market_delta": 0.053812
+              "shared_evaluated_matches": 224,
+              "player_correct": 145,
+              "market_correct": 133,
+              "player_efficiency": 0.647321,
+              "market_efficiency": 0.59375,
+              "player_vs_market_delta": 0.053571
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -58594,6 +58986,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
@@ -58602,20 +59002,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 149,
-            "favorite_correct_matches": 102,
-            "favorite_efficiency": 0.684564,
+            "favorite_evaluated_matches": 150,
+            "favorite_correct_matches": 103,
+            "favorite_efficiency": 0.686667,
             "underdog_evaluated_matches": 74,
             "underdog_correct_matches": 42,
             "underdog_efficiency": 0.567568,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 223,
-              "player_correct": 144,
-              "market_correct": 132,
-              "player_efficiency": 0.64574,
-              "market_efficiency": 0.591928,
-              "player_vs_market_delta": 0.053812
+              "shared_evaluated_matches": 224,
+              "player_correct": 145,
+              "market_correct": 133,
+              "player_efficiency": 0.647321,
+              "market_efficiency": 0.59375,
+              "player_vs_market_delta": 0.053571
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -60403,6 +60803,14 @@
               "pick_team_id": "CHI",
               "market_position": "favorite",
               "favorite_team_id": "CHI",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG227",
+              "pick_team_id": "BUF",
+              "market_position": "favorite",
+              "favorite_team_id": "BUF",
               "evaluation_status": "evaluated",
               "correct": true
             }
