@@ -2,8 +2,8 @@
   "contract_type": "decision_intelligence_player_indicator",
   "contract_version": "1.0",
   "competition_id": "NFL2026",
-  "freeze_cursor": "REG239",
-  "evaluation_cursor": "REG239",
+  "freeze_cursor": "REG240",
+  "evaluation_cursor": "REG240",
   "freeze_mode": "rolling",
   "analytics_id": "decision_intelligence",
   "indicator_id": "player_market_performance",
@@ -17,23 +17,23 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 4,
-            "favorite_correct_matches": 3,
-            "favorite_efficiency": 0.75,
-            "underdog_evaluated_matches": 2,
+            "favorite_evaluated_matches": 8,
+            "favorite_correct_matches": 5,
+            "favorite_efficiency": 0.625,
+            "underdog_evaluated_matches": 3,
             "underdog_correct_matches": 1,
-            "underdog_efficiency": 0.5,
+            "underdog_efficiency": 0.333333,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 4,
-              "market_correct": 4,
-              "player_efficiency": 0.666667,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0
+              "shared_evaluated_matches": 11,
+              "player_correct": 6,
+              "market_correct": 7,
+              "player_efficiency": 0.545455,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": -0.090909
             },
             "primary_insight": {
-              "insight_code": "NO_CLEAR_MARKET_EDGE"
+              "insight_code": "MARKET_BEATS_PLAYER"
             }
           },
           "matches": [
@@ -70,6 +70,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "ARI",
+              "market_position": "underdog",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -82,6 +114,14 @@
               "pick_team_id": "MIN",
               "market_position": "favorite",
               "favorite_team_id": "MIN",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "PIT",
+              "market_position": "favorite",
+              "favorite_team_id": "PIT",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -91,20 +131,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 125,
-            "favorite_correct_matches": 86,
-            "favorite_efficiency": 0.688,
-            "underdog_evaluated_matches": 74,
+            "favorite_evaluated_matches": 129,
+            "favorite_correct_matches": 88,
+            "favorite_efficiency": 0.682171,
+            "underdog_evaluated_matches": 75,
             "underdog_correct_matches": 38,
-            "underdog_efficiency": 0.513514,
+            "underdog_efficiency": 0.506667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 199,
-              "player_correct": 124,
-              "market_correct": 121,
-              "player_efficiency": 0.623116,
-              "market_efficiency": 0.60804,
-              "player_vs_market_delta": 0.015076
+              "shared_evaluated_matches": 204,
+              "player_correct": 126,
+              "market_correct": 124,
+              "player_efficiency": 0.617647,
+              "market_efficiency": 0.607843,
+              "player_vs_market_delta": 0.009804
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -1688,6 +1728,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "ARI",
+              "market_position": "underdog",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -1700,6 +1772,14 @@
               "pick_team_id": "MIN",
               "market_position": "favorite",
               "favorite_team_id": "MIN",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "PIT",
+              "market_position": "favorite",
+              "favorite_team_id": "PIT",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -1708,20 +1788,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 125,
-            "favorite_correct_matches": 86,
-            "favorite_efficiency": 0.688,
-            "underdog_evaluated_matches": 74,
+            "favorite_evaluated_matches": 129,
+            "favorite_correct_matches": 88,
+            "favorite_efficiency": 0.682171,
+            "underdog_evaluated_matches": 75,
             "underdog_correct_matches": 38,
-            "underdog_efficiency": 0.513514,
+            "underdog_efficiency": 0.506667,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 199,
-              "player_correct": 124,
-              "market_correct": 121,
-              "player_efficiency": 0.623116,
-              "market_efficiency": 0.60804,
-              "player_vs_market_delta": 0.015076
+              "shared_evaluated_matches": 204,
+              "player_correct": 126,
+              "market_correct": 124,
+              "player_efficiency": 0.617647,
+              "market_efficiency": 0.607843,
+              "player_vs_market_delta": 0.009804
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -3305,6 +3385,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "ARI",
+              "market_position": "underdog",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -3317,6 +3429,14 @@
               "pick_team_id": "MIN",
               "market_position": "favorite",
               "favorite_team_id": "MIN",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "PIT",
+              "market_position": "favorite",
+              "favorite_team_id": "PIT",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -3333,20 +3453,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 5,
-            "favorite_correct_matches": 4,
-            "favorite_efficiency": 0.8,
-            "underdog_evaluated_matches": 1,
-            "underdog_correct_matches": 1,
+            "favorite_evaluated_matches": 8,
+            "favorite_correct_matches": 7,
+            "favorite_efficiency": 0.875,
+            "underdog_evaluated_matches": 3,
+            "underdog_correct_matches": 3,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 5,
-              "market_correct": 4,
-              "player_efficiency": 0.833333,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0.166666
+              "shared_evaluated_matches": 11,
+              "player_correct": 10,
+              "market_correct": 7,
+              "player_efficiency": 0.909091,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0.272727
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -3386,6 +3506,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NYJ",
+              "market_position": "underdog",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -3400,6 +3552,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -3407,20 +3567,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 172,
-            "favorite_correct_matches": 115,
-            "favorite_efficiency": 0.668605,
-            "underdog_evaluated_matches": 55,
-            "underdog_correct_matches": 34,
-            "underdog_efficiency": 0.618182,
+            "favorite_evaluated_matches": 175,
+            "favorite_correct_matches": 118,
+            "favorite_efficiency": 0.674286,
+            "underdog_evaluated_matches": 57,
+            "underdog_correct_matches": 36,
+            "underdog_efficiency": 0.631579,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 227,
-              "player_correct": 149,
-              "market_correct": 135,
-              "player_efficiency": 0.656388,
-              "market_efficiency": 0.594714,
-              "player_vs_market_delta": 0.061674
+              "shared_evaluated_matches": 232,
+              "player_correct": 154,
+              "market_correct": 138,
+              "player_efficiency": 0.663793,
+              "market_efficiency": 0.594828,
+              "player_vs_market_delta": 0.068965
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -5228,6 +5388,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NYJ",
+              "market_position": "underdog",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -5242,26 +5434,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 172,
-            "favorite_correct_matches": 115,
-            "favorite_efficiency": 0.668605,
-            "underdog_evaluated_matches": 55,
-            "underdog_correct_matches": 34,
-            "underdog_efficiency": 0.618182,
+            "favorite_evaluated_matches": 175,
+            "favorite_correct_matches": 118,
+            "favorite_efficiency": 0.674286,
+            "underdog_evaluated_matches": 57,
+            "underdog_correct_matches": 36,
+            "underdog_efficiency": 0.631579,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 227,
-              "player_correct": 149,
-              "market_correct": 135,
-              "player_efficiency": 0.656388,
-              "market_efficiency": 0.594714,
-              "player_vs_market_delta": 0.061674
+              "shared_evaluated_matches": 232,
+              "player_correct": 154,
+              "market_correct": 138,
+              "player_efficiency": 0.663793,
+              "market_efficiency": 0.594828,
+              "player_vs_market_delta": 0.068965
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -7069,6 +7269,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NYJ",
+              "market_position": "underdog",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -7083,6 +7315,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -7097,23 +7337,23 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 4,
-            "favorite_correct_matches": 3,
-            "favorite_efficiency": 0.75,
-            "underdog_evaluated_matches": 2,
-            "underdog_correct_matches": 1,
-            "underdog_efficiency": 0.5,
+            "favorite_evaluated_matches": 7,
+            "favorite_correct_matches": 6,
+            "favorite_efficiency": 0.857143,
+            "underdog_evaluated_matches": 4,
+            "underdog_correct_matches": 3,
+            "underdog_efficiency": 0.75,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 4,
-              "market_correct": 4,
-              "player_efficiency": 0.666667,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0
+              "shared_evaluated_matches": 11,
+              "player_correct": 9,
+              "market_correct": 7,
+              "player_efficiency": 0.818182,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0.181818
             },
             "primary_insight": {
-              "insight_code": "NO_CLEAR_MARKET_EDGE"
+              "insight_code": "PLAYER_BEATS_MARKET"
             }
           },
           "matches": [
@@ -7150,6 +7390,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NYJ",
+              "market_position": "underdog",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -7164,6 +7436,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -7171,20 +7451,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 172,
-            "favorite_correct_matches": 112,
-            "favorite_efficiency": 0.651163,
-            "underdog_evaluated_matches": 54,
-            "underdog_correct_matches": 30,
-            "underdog_efficiency": 0.555556,
+            "favorite_evaluated_matches": 175,
+            "favorite_correct_matches": 115,
+            "favorite_efficiency": 0.657143,
+            "underdog_evaluated_matches": 56,
+            "underdog_correct_matches": 32,
+            "underdog_efficiency": 0.571429,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 226,
-              "player_correct": 142,
-              "market_correct": 135,
-              "player_efficiency": 0.628319,
-              "market_efficiency": 0.597345,
-              "player_vs_market_delta": 0.030974
+              "shared_evaluated_matches": 231,
+              "player_correct": 147,
+              "market_correct": 138,
+              "player_efficiency": 0.636364,
+              "market_efficiency": 0.597403,
+              "player_vs_market_delta": 0.038961
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -8984,6 +9264,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NYJ",
+              "market_position": "underdog",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -8998,26 +9310,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 172,
-            "favorite_correct_matches": 112,
-            "favorite_efficiency": 0.651163,
-            "underdog_evaluated_matches": 54,
-            "underdog_correct_matches": 30,
-            "underdog_efficiency": 0.555556,
+            "favorite_evaluated_matches": 175,
+            "favorite_correct_matches": 115,
+            "favorite_efficiency": 0.657143,
+            "underdog_evaluated_matches": 56,
+            "underdog_correct_matches": 32,
+            "underdog_efficiency": 0.571429,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 226,
-              "player_correct": 142,
-              "market_correct": 135,
-              "player_efficiency": 0.628319,
-              "market_efficiency": 0.597345,
-              "player_vs_market_delta": 0.030974
+              "shared_evaluated_matches": 231,
+              "player_correct": 147,
+              "market_correct": 138,
+              "player_efficiency": 0.636364,
+              "market_efficiency": 0.597403,
+              "player_vs_market_delta": 0.038961
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -10817,6 +11137,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NYJ",
+              "market_position": "underdog",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -10831,6 +11183,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -10845,20 +11205,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 4,
-            "favorite_correct_matches": 2,
-            "favorite_efficiency": 0.5,
-            "underdog_evaluated_matches": 2,
-            "underdog_correct_matches": 0,
-            "underdog_efficiency": 0,
+            "favorite_evaluated_matches": 8,
+            "favorite_correct_matches": 5,
+            "favorite_efficiency": 0.625,
+            "underdog_evaluated_matches": 3,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 0.333333,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 2,
-              "market_correct": 4,
-              "player_efficiency": 0.333333,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": -0.333334
+              "shared_evaluated_matches": 11,
+              "player_correct": 6,
+              "market_correct": 7,
+              "player_efficiency": 0.545455,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": -0.090909
             },
             "primary_insight": {
               "insight_code": "MARKET_BEATS_PLAYER"
@@ -10898,6 +11258,38 @@
               "correct": false
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -10912,6 +11304,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -10919,20 +11319,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 124,
-            "favorite_correct_matches": 87,
-            "favorite_efficiency": 0.701613,
-            "underdog_evaluated_matches": 76,
-            "underdog_correct_matches": 39,
-            "underdog_efficiency": 0.513158,
+            "favorite_evaluated_matches": 128,
+            "favorite_correct_matches": 90,
+            "favorite_efficiency": 0.703125,
+            "underdog_evaluated_matches": 77,
+            "underdog_correct_matches": 40,
+            "underdog_efficiency": 0.519481,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 200,
-              "player_correct": 126,
-              "market_correct": 123,
-              "player_efficiency": 0.63,
-              "market_efficiency": 0.615,
-              "player_vs_market_delta": 0.015
+              "shared_evaluated_matches": 205,
+              "player_correct": 130,
+              "market_correct": 126,
+              "player_efficiency": 0.634146,
+              "market_efficiency": 0.614634,
+              "player_vs_market_delta": 0.019512
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -12524,6 +12924,38 @@
               "correct": false
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -12538,26 +12970,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 124,
-            "favorite_correct_matches": 87,
-            "favorite_efficiency": 0.701613,
-            "underdog_evaluated_matches": 76,
-            "underdog_correct_matches": 39,
-            "underdog_efficiency": 0.513158,
+            "favorite_evaluated_matches": 128,
+            "favorite_correct_matches": 90,
+            "favorite_efficiency": 0.703125,
+            "underdog_evaluated_matches": 77,
+            "underdog_correct_matches": 40,
+            "underdog_efficiency": 0.519481,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 200,
-              "player_correct": 126,
-              "market_correct": 123,
-              "player_efficiency": 0.63,
-              "market_efficiency": 0.615,
-              "player_vs_market_delta": 0.015
+              "shared_evaluated_matches": 205,
+              "player_correct": 130,
+              "market_correct": 126,
+              "player_efficiency": 0.634146,
+              "market_efficiency": 0.614634,
+              "player_vs_market_delta": 0.019512
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -14149,6 +14589,38 @@
               "correct": false
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -14163,6 +14635,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -14177,19 +14657,19 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 4,
-            "favorite_correct_matches": 3,
-            "favorite_efficiency": 0.75,
-            "underdog_evaluated_matches": 2,
-            "underdog_correct_matches": 1,
+            "favorite_evaluated_matches": 7,
+            "favorite_correct_matches": 5,
+            "favorite_efficiency": 0.714286,
+            "underdog_evaluated_matches": 4,
+            "underdog_correct_matches": 2,
             "underdog_efficiency": 0.5,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 4,
-              "market_correct": 4,
-              "player_efficiency": 0.666667,
-              "market_efficiency": 0.666667,
+              "shared_evaluated_matches": 11,
+              "player_correct": 7,
+              "market_correct": 7,
+              "player_efficiency": 0.636364,
+              "market_efficiency": 0.636364,
               "player_vs_market_delta": 0
             },
             "primary_insight": {
@@ -14230,6 +14710,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "ATL",
+              "market_position": "underdog",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -14244,6 +14756,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -14251,20 +14771,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 139,
-            "favorite_correct_matches": 93,
-            "favorite_efficiency": 0.669065,
-            "underdog_evaluated_matches": 72,
-            "underdog_correct_matches": 37,
-            "underdog_efficiency": 0.513889,
+            "favorite_evaluated_matches": 142,
+            "favorite_correct_matches": 95,
+            "favorite_efficiency": 0.669014,
+            "underdog_evaluated_matches": 74,
+            "underdog_correct_matches": 38,
+            "underdog_efficiency": 0.513514,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 211,
-              "player_correct": 130,
-              "market_correct": 127,
-              "player_efficiency": 0.616114,
-              "market_efficiency": 0.601896,
-              "player_vs_market_delta": 0.014218
+              "shared_evaluated_matches": 216,
+              "player_correct": 133,
+              "market_correct": 130,
+              "player_efficiency": 0.615741,
+              "market_efficiency": 0.601852,
+              "player_vs_market_delta": 0.013889
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -15944,6 +16464,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "ATL",
+              "market_position": "underdog",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -15958,26 +16510,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 139,
-            "favorite_correct_matches": 93,
-            "favorite_efficiency": 0.669065,
-            "underdog_evaluated_matches": 72,
-            "underdog_correct_matches": 37,
-            "underdog_efficiency": 0.513889,
+            "favorite_evaluated_matches": 142,
+            "favorite_correct_matches": 95,
+            "favorite_efficiency": 0.669014,
+            "underdog_evaluated_matches": 74,
+            "underdog_correct_matches": 38,
+            "underdog_efficiency": 0.513514,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 211,
-              "player_correct": 130,
-              "market_correct": 127,
-              "player_efficiency": 0.616114,
-              "market_efficiency": 0.601896,
-              "player_vs_market_delta": 0.014218
+              "shared_evaluated_matches": 216,
+              "player_correct": 133,
+              "market_correct": 130,
+              "player_efficiency": 0.615741,
+              "market_efficiency": 0.601852,
+              "player_vs_market_delta": 0.013889
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -17657,6 +18217,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "ATL",
+              "market_position": "underdog",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -17671,6 +18263,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -17685,23 +18285,23 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 5,
-            "favorite_correct_matches": 4,
-            "favorite_efficiency": 0.8,
-            "underdog_evaluated_matches": 1,
+            "favorite_evaluated_matches": 9,
+            "favorite_correct_matches": 6,
+            "favorite_efficiency": 0.666667,
+            "underdog_evaluated_matches": 2,
             "underdog_correct_matches": 1,
-            "underdog_efficiency": 1,
+            "underdog_efficiency": 0.5,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 5,
-              "market_correct": 4,
-              "player_efficiency": 0.833333,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0.166666
+              "shared_evaluated_matches": 11,
+              "player_correct": 7,
+              "market_correct": 7,
+              "player_efficiency": 0.636364,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0
             },
             "primary_insight": {
-              "insight_code": "PLAYER_BEATS_MARKET"
+              "insight_code": "NO_CLEAR_MARKET_EDGE"
             }
           },
           "matches": [
@@ -17738,6 +18338,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "ATL",
+              "market_position": "underdog",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -17750,6 +18382,14 @@
               "pick_team_id": "MIN",
               "market_position": "favorite",
               "favorite_team_id": "MIN",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "PIT",
+              "market_position": "favorite",
+              "favorite_team_id": "PIT",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -17759,20 +18399,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 149,
-            "favorite_correct_matches": 101,
-            "favorite_efficiency": 0.677852,
-            "underdog_evaluated_matches": 60,
+            "favorite_evaluated_matches": 153,
+            "favorite_correct_matches": 103,
+            "favorite_efficiency": 0.673203,
+            "underdog_evaluated_matches": 61,
             "underdog_correct_matches": 34,
-            "underdog_efficiency": 0.566667,
+            "underdog_efficiency": 0.557377,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 209,
-              "player_correct": 135,
-              "market_correct": 126,
-              "player_efficiency": 0.645933,
-              "market_efficiency": 0.602871,
-              "player_vs_market_delta": 0.043062
+              "shared_evaluated_matches": 214,
+              "player_correct": 137,
+              "market_correct": 129,
+              "player_efficiency": 0.640187,
+              "market_efficiency": 0.602804,
+              "player_vs_market_delta": 0.037383
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -19436,6 +20076,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "ATL",
+              "market_position": "underdog",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -19448,6 +20120,14 @@
               "pick_team_id": "MIN",
               "market_position": "favorite",
               "favorite_team_id": "MIN",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "PIT",
+              "market_position": "favorite",
+              "favorite_team_id": "PIT",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -19456,20 +20136,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 149,
-            "favorite_correct_matches": 101,
-            "favorite_efficiency": 0.677852,
-            "underdog_evaluated_matches": 60,
+            "favorite_evaluated_matches": 153,
+            "favorite_correct_matches": 103,
+            "favorite_efficiency": 0.673203,
+            "underdog_evaluated_matches": 61,
             "underdog_correct_matches": 34,
-            "underdog_efficiency": 0.566667,
+            "underdog_efficiency": 0.557377,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 209,
-              "player_correct": 135,
-              "market_correct": 126,
-              "player_efficiency": 0.645933,
-              "market_efficiency": 0.602871,
-              "player_vs_market_delta": 0.043062
+              "shared_evaluated_matches": 214,
+              "player_correct": 137,
+              "market_correct": 129,
+              "player_efficiency": 0.640187,
+              "market_efficiency": 0.602804,
+              "player_vs_market_delta": 0.037383
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -21133,6 +21813,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "ATL",
+              "market_position": "underdog",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -21145,6 +21857,14 @@
               "pick_team_id": "MIN",
               "market_position": "favorite",
               "favorite_team_id": "MIN",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "PIT",
+              "market_position": "favorite",
+              "favorite_team_id": "PIT",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -21161,23 +21881,23 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 3,
-            "favorite_correct_matches": 2,
-            "favorite_efficiency": 0.666667,
-            "underdog_evaluated_matches": 3,
-            "underdog_correct_matches": 1,
-            "underdog_efficiency": 0.333333,
+            "favorite_evaluated_matches": 7,
+            "favorite_correct_matches": 5,
+            "favorite_efficiency": 0.714286,
+            "underdog_evaluated_matches": 4,
+            "underdog_correct_matches": 2,
+            "underdog_efficiency": 0.5,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 3,
-              "market_correct": 4,
-              "player_efficiency": 0.5,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": -0.166667
+              "shared_evaluated_matches": 11,
+              "player_correct": 7,
+              "market_correct": 7,
+              "player_efficiency": 0.636364,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0
             },
             "primary_insight": {
-              "insight_code": "MARKET_BEATS_PLAYER"
+              "insight_code": "NO_CLEAR_MARKET_EDGE"
             }
           },
           "matches": [
@@ -21214,6 +21934,38 @@
               "correct": false
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -21228,6 +21980,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -21235,20 +21995,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 153,
-            "favorite_correct_matches": 101,
-            "favorite_efficiency": 0.660131,
-            "underdog_evaluated_matches": 74,
-            "underdog_correct_matches": 39,
-            "underdog_efficiency": 0.527027,
+            "favorite_evaluated_matches": 157,
+            "favorite_correct_matches": 104,
+            "favorite_efficiency": 0.66242,
+            "underdog_evaluated_matches": 75,
+            "underdog_correct_matches": 40,
+            "underdog_efficiency": 0.533333,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 227,
-              "player_correct": 140,
-              "market_correct": 135,
-              "player_efficiency": 0.61674,
-              "market_efficiency": 0.594714,
-              "player_vs_market_delta": 0.022026
+              "shared_evaluated_matches": 232,
+              "player_correct": 144,
+              "market_correct": 138,
+              "player_efficiency": 0.62069,
+              "market_efficiency": 0.594828,
+              "player_vs_market_delta": 0.025862
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -23056,6 +23816,38 @@
               "correct": false
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -23070,26 +23862,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 153,
-            "favorite_correct_matches": 101,
-            "favorite_efficiency": 0.660131,
-            "underdog_evaluated_matches": 74,
-            "underdog_correct_matches": 39,
-            "underdog_efficiency": 0.527027,
+            "favorite_evaluated_matches": 157,
+            "favorite_correct_matches": 104,
+            "favorite_efficiency": 0.66242,
+            "underdog_evaluated_matches": 75,
+            "underdog_correct_matches": 40,
+            "underdog_efficiency": 0.533333,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 227,
-              "player_correct": 140,
-              "market_correct": 135,
-              "player_efficiency": 0.61674,
-              "market_efficiency": 0.594714,
-              "player_vs_market_delta": 0.022026
+              "shared_evaluated_matches": 232,
+              "player_correct": 144,
+              "market_correct": 138,
+              "player_efficiency": 0.62069,
+              "market_efficiency": 0.594828,
+              "player_vs_market_delta": 0.025862
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -24897,6 +25697,38 @@
               "correct": false
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -24911,6 +25743,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -24925,20 +25765,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 5,
-            "favorite_correct_matches": 4,
-            "favorite_efficiency": 0.8,
-            "underdog_evaluated_matches": 1,
-            "underdog_correct_matches": 1,
+            "favorite_evaluated_matches": 8,
+            "favorite_correct_matches": 7,
+            "favorite_efficiency": 0.875,
+            "underdog_evaluated_matches": 3,
+            "underdog_correct_matches": 3,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 5,
-              "market_correct": 4,
-              "player_efficiency": 0.833333,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0.166666
+              "shared_evaluated_matches": 11,
+              "player_correct": 10,
+              "market_correct": 7,
+              "player_efficiency": 0.909091,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0.272727
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -24978,6 +25818,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NYJ",
+              "market_position": "underdog",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -24992,6 +25864,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -24999,20 +25879,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 168,
-            "favorite_correct_matches": 113,
-            "favorite_efficiency": 0.672619,
-            "underdog_evaluated_matches": 40,
-            "underdog_correct_matches": 25,
-            "underdog_efficiency": 0.625,
+            "favorite_evaluated_matches": 171,
+            "favorite_correct_matches": 116,
+            "favorite_efficiency": 0.678363,
+            "underdog_evaluated_matches": 42,
+            "underdog_correct_matches": 27,
+            "underdog_efficiency": 0.642857,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 208,
-              "player_correct": 138,
-              "market_correct": 127,
-              "player_efficiency": 0.663462,
-              "market_efficiency": 0.610577,
-              "player_vs_market_delta": 0.052885
+              "shared_evaluated_matches": 213,
+              "player_correct": 143,
+              "market_correct": 130,
+              "player_efficiency": 0.671362,
+              "market_efficiency": 0.610329,
+              "player_vs_market_delta": 0.061033
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -26668,6 +27548,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NYJ",
+              "market_position": "underdog",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -26682,26 +27594,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 168,
-            "favorite_correct_matches": 113,
-            "favorite_efficiency": 0.672619,
-            "underdog_evaluated_matches": 40,
-            "underdog_correct_matches": 25,
-            "underdog_efficiency": 0.625,
+            "favorite_evaluated_matches": 171,
+            "favorite_correct_matches": 116,
+            "favorite_efficiency": 0.678363,
+            "underdog_evaluated_matches": 42,
+            "underdog_correct_matches": 27,
+            "underdog_efficiency": 0.642857,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 208,
-              "player_correct": 138,
-              "market_correct": 127,
-              "player_efficiency": 0.663462,
-              "market_efficiency": 0.610577,
-              "player_vs_market_delta": 0.052885
+              "shared_evaluated_matches": 213,
+              "player_correct": 143,
+              "market_correct": 130,
+              "player_efficiency": 0.671362,
+              "market_efficiency": 0.610329,
+              "player_vs_market_delta": 0.061033
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -28357,6 +29277,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NYJ",
+              "market_position": "underdog",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -28371,6 +29323,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -28385,20 +29345,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 5,
-            "favorite_correct_matches": 4,
-            "favorite_efficiency": 0.8,
-            "underdog_evaluated_matches": 1,
-            "underdog_correct_matches": 1,
+            "favorite_evaluated_matches": 8,
+            "favorite_correct_matches": 7,
+            "favorite_efficiency": 0.875,
+            "underdog_evaluated_matches": 3,
+            "underdog_correct_matches": 3,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 5,
-              "market_correct": 4,
-              "player_efficiency": 0.833333,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0.166666
+              "shared_evaluated_matches": 11,
+              "player_correct": 10,
+              "market_correct": 7,
+              "player_efficiency": 0.909091,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0.272727
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -28438,6 +29398,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NYJ",
+              "market_position": "underdog",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -28452,6 +29444,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -28459,20 +29459,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 176,
-            "favorite_correct_matches": 118,
-            "favorite_efficiency": 0.670455,
-            "underdog_evaluated_matches": 50,
-            "underdog_correct_matches": 32,
-            "underdog_efficiency": 0.64,
+            "favorite_evaluated_matches": 179,
+            "favorite_correct_matches": 121,
+            "favorite_efficiency": 0.675978,
+            "underdog_evaluated_matches": 52,
+            "underdog_correct_matches": 34,
+            "underdog_efficiency": 0.653846,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 226,
-              "player_correct": 150,
-              "market_correct": 134,
-              "player_efficiency": 0.663717,
-              "market_efficiency": 0.59292,
-              "player_vs_market_delta": 0.070797
+              "shared_evaluated_matches": 231,
+              "player_correct": 155,
+              "market_correct": 137,
+              "player_efficiency": 0.670996,
+              "market_efficiency": 0.593074,
+              "player_vs_market_delta": 0.077922
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -30272,6 +31272,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NYJ",
+              "market_position": "underdog",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -30286,26 +31318,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 176,
-            "favorite_correct_matches": 118,
-            "favorite_efficiency": 0.670455,
-            "underdog_evaluated_matches": 50,
-            "underdog_correct_matches": 32,
-            "underdog_efficiency": 0.64,
+            "favorite_evaluated_matches": 179,
+            "favorite_correct_matches": 121,
+            "favorite_efficiency": 0.675978,
+            "underdog_evaluated_matches": 52,
+            "underdog_correct_matches": 34,
+            "underdog_efficiency": 0.653846,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 226,
-              "player_correct": 150,
-              "market_correct": 134,
-              "player_efficiency": 0.663717,
-              "market_efficiency": 0.59292,
-              "player_vs_market_delta": 0.070797
+              "shared_evaluated_matches": 231,
+              "player_correct": 155,
+              "market_correct": 137,
+              "player_efficiency": 0.670996,
+              "market_efficiency": 0.593074,
+              "player_vs_market_delta": 0.077922
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -32105,6 +33145,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NYJ",
+              "market_position": "underdog",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -32119,6 +33191,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -32133,20 +33213,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 5,
-            "favorite_correct_matches": 3,
-            "favorite_efficiency": 0.6,
-            "underdog_evaluated_matches": 1,
-            "underdog_correct_matches": 0,
-            "underdog_efficiency": 0,
+            "favorite_evaluated_matches": 7,
+            "favorite_correct_matches": 4,
+            "favorite_efficiency": 0.571429,
+            "underdog_evaluated_matches": 4,
+            "underdog_correct_matches": 1,
+            "underdog_efficiency": 0.25,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 3,
-              "market_correct": 4,
-              "player_efficiency": 0.5,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": -0.166667
+              "shared_evaluated_matches": 11,
+              "player_correct": 5,
+              "market_correct": 7,
+              "player_efficiency": 0.454545,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": -0.181819
             },
             "primary_insight": {
               "insight_code": "MARKET_BEATS_PLAYER"
@@ -32186,6 +33266,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "MIA",
+              "market_position": "underdog",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "ATL",
+              "market_position": "underdog",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -32200,6 +33312,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -32207,20 +33327,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 166,
-            "favorite_correct_matches": 112,
-            "favorite_efficiency": 0.674699,
-            "underdog_evaluated_matches": 61,
-            "underdog_correct_matches": 37,
-            "underdog_efficiency": 0.606557,
+            "favorite_evaluated_matches": 168,
+            "favorite_correct_matches": 113,
+            "favorite_efficiency": 0.672619,
+            "underdog_evaluated_matches": 64,
+            "underdog_correct_matches": 38,
+            "underdog_efficiency": 0.59375,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 227,
-              "player_correct": 149,
-              "market_correct": 135,
-              "player_efficiency": 0.656388,
-              "market_efficiency": 0.594714,
-              "player_vs_market_delta": 0.061674
+              "shared_evaluated_matches": 232,
+              "player_correct": 151,
+              "market_correct": 138,
+              "player_efficiency": 0.650862,
+              "market_efficiency": 0.594828,
+              "player_vs_market_delta": 0.056034
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -34028,6 +35148,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "MIA",
+              "market_position": "underdog",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "ATL",
+              "market_position": "underdog",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -34042,26 +35194,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 166,
-            "favorite_correct_matches": 112,
-            "favorite_efficiency": 0.674699,
-            "underdog_evaluated_matches": 61,
-            "underdog_correct_matches": 37,
-            "underdog_efficiency": 0.606557,
+            "favorite_evaluated_matches": 168,
+            "favorite_correct_matches": 113,
+            "favorite_efficiency": 0.672619,
+            "underdog_evaluated_matches": 64,
+            "underdog_correct_matches": 38,
+            "underdog_efficiency": 0.59375,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 227,
-              "player_correct": 149,
-              "market_correct": 135,
-              "player_efficiency": 0.656388,
-              "market_efficiency": 0.594714,
-              "player_vs_market_delta": 0.061674
+              "shared_evaluated_matches": 232,
+              "player_correct": 151,
+              "market_correct": 138,
+              "player_efficiency": 0.650862,
+              "market_efficiency": 0.594828,
+              "player_vs_market_delta": 0.056034
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -35869,6 +37029,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "MIA",
+              "market_position": "underdog",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "ATL",
+              "market_position": "underdog",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -35883,6 +37075,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -35897,20 +37097,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 5,
-            "favorite_correct_matches": 4,
-            "favorite_efficiency": 0.8,
-            "underdog_evaluated_matches": 1,
-            "underdog_correct_matches": 1,
+            "favorite_evaluated_matches": 9,
+            "favorite_correct_matches": 7,
+            "favorite_efficiency": 0.777778,
+            "underdog_evaluated_matches": 2,
+            "underdog_correct_matches": 2,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 5,
-              "market_correct": 4,
-              "player_efficiency": 0.833333,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0.166666
+              "shared_evaluated_matches": 11,
+              "player_correct": 9,
+              "market_correct": 7,
+              "player_efficiency": 0.818182,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0.181818
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -35950,6 +37150,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -35964,6 +37196,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -35971,20 +37211,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 169,
-            "favorite_correct_matches": 112,
-            "favorite_efficiency": 0.662722,
-            "underdog_evaluated_matches": 58,
-            "underdog_correct_matches": 33,
-            "underdog_efficiency": 0.568966,
+            "favorite_evaluated_matches": 173,
+            "favorite_correct_matches": 115,
+            "favorite_efficiency": 0.66474,
+            "underdog_evaluated_matches": 59,
+            "underdog_correct_matches": 34,
+            "underdog_efficiency": 0.576271,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 227,
-              "player_correct": 145,
-              "market_correct": 135,
-              "player_efficiency": 0.638767,
-              "market_efficiency": 0.594714,
-              "player_vs_market_delta": 0.044053
+              "shared_evaluated_matches": 232,
+              "player_correct": 149,
+              "market_correct": 138,
+              "player_efficiency": 0.642241,
+              "market_efficiency": 0.594828,
+              "player_vs_market_delta": 0.047413
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -37792,6 +39032,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -37806,26 +39078,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 169,
-            "favorite_correct_matches": 112,
-            "favorite_efficiency": 0.662722,
-            "underdog_evaluated_matches": 58,
-            "underdog_correct_matches": 33,
-            "underdog_efficiency": 0.568966,
+            "favorite_evaluated_matches": 173,
+            "favorite_correct_matches": 115,
+            "favorite_efficiency": 0.66474,
+            "underdog_evaluated_matches": 59,
+            "underdog_correct_matches": 34,
+            "underdog_efficiency": 0.576271,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 227,
-              "player_correct": 145,
-              "market_correct": 135,
-              "player_efficiency": 0.638767,
-              "market_efficiency": 0.594714,
-              "player_vs_market_delta": 0.044053
+              "shared_evaluated_matches": 232,
+              "player_correct": 149,
+              "market_correct": 138,
+              "player_efficiency": 0.642241,
+              "market_efficiency": 0.594828,
+              "player_vs_market_delta": 0.047413
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -39633,6 +40913,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -39647,6 +40959,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -39661,20 +40981,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 5,
-            "favorite_correct_matches": 4,
-            "favorite_efficiency": 0.8,
-            "underdog_evaluated_matches": 1,
-            "underdog_correct_matches": 1,
+            "favorite_evaluated_matches": 9,
+            "favorite_correct_matches": 7,
+            "favorite_efficiency": 0.777778,
+            "underdog_evaluated_matches": 2,
+            "underdog_correct_matches": 2,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 5,
-              "market_correct": 4,
-              "player_efficiency": 0.833333,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0.166666
+              "shared_evaluated_matches": 11,
+              "player_correct": 9,
+              "market_correct": 7,
+              "player_efficiency": 0.818182,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0.181818
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -39714,6 +41034,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -39728,6 +41080,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -39735,20 +41095,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 171,
-            "favorite_correct_matches": 112,
-            "favorite_efficiency": 0.654971,
-            "underdog_evaluated_matches": 55,
-            "underdog_correct_matches": 30,
-            "underdog_efficiency": 0.545455,
+            "favorite_evaluated_matches": 175,
+            "favorite_correct_matches": 115,
+            "favorite_efficiency": 0.657143,
+            "underdog_evaluated_matches": 56,
+            "underdog_correct_matches": 31,
+            "underdog_efficiency": 0.553571,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 226,
-              "player_correct": 142,
-              "market_correct": 135,
-              "player_efficiency": 0.628319,
-              "market_efficiency": 0.597345,
-              "player_vs_market_delta": 0.030974
+              "shared_evaluated_matches": 231,
+              "player_correct": 146,
+              "market_correct": 138,
+              "player_efficiency": 0.632035,
+              "market_efficiency": 0.597403,
+              "player_vs_market_delta": 0.034632
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -41548,6 +42908,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -41562,26 +42954,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 171,
-            "favorite_correct_matches": 112,
-            "favorite_efficiency": 0.654971,
-            "underdog_evaluated_matches": 55,
-            "underdog_correct_matches": 30,
-            "underdog_efficiency": 0.545455,
+            "favorite_evaluated_matches": 175,
+            "favorite_correct_matches": 115,
+            "favorite_efficiency": 0.657143,
+            "underdog_evaluated_matches": 56,
+            "underdog_correct_matches": 31,
+            "underdog_efficiency": 0.553571,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 226,
-              "player_correct": 142,
-              "market_correct": 135,
-              "player_efficiency": 0.628319,
-              "market_efficiency": 0.597345,
-              "player_vs_market_delta": 0.030974
+              "shared_evaluated_matches": 231,
+              "player_correct": 146,
+              "market_correct": 138,
+              "player_efficiency": 0.632035,
+              "market_efficiency": 0.597403,
+              "player_vs_market_delta": 0.034632
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -43381,6 +44781,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -43395,6 +44827,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -43409,20 +44849,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 5,
-            "favorite_correct_matches": 4,
-            "favorite_efficiency": 0.8,
-            "underdog_evaluated_matches": 1,
-            "underdog_correct_matches": 1,
+            "favorite_evaluated_matches": 9,
+            "favorite_correct_matches": 7,
+            "favorite_efficiency": 0.777778,
+            "underdog_evaluated_matches": 2,
+            "underdog_correct_matches": 2,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 5,
-              "market_correct": 4,
-              "player_efficiency": 0.833333,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0.166666
+              "shared_evaluated_matches": 11,
+              "player_correct": 9,
+              "market_correct": 7,
+              "player_efficiency": 0.818182,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0.181818
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -43462,6 +44902,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -43476,6 +44948,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -43483,20 +44963,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 166,
-            "favorite_correct_matches": 114,
-            "favorite_efficiency": 0.686747,
-            "underdog_evaluated_matches": 60,
-            "underdog_correct_matches": 37,
-            "underdog_efficiency": 0.616667,
+            "favorite_evaluated_matches": 170,
+            "favorite_correct_matches": 117,
+            "favorite_efficiency": 0.688235,
+            "underdog_evaluated_matches": 61,
+            "underdog_correct_matches": 38,
+            "underdog_efficiency": 0.622951,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 226,
-              "player_correct": 151,
-              "market_correct": 135,
-              "player_efficiency": 0.668142,
-              "market_efficiency": 0.597345,
-              "player_vs_market_delta": 0.070797
+              "shared_evaluated_matches": 231,
+              "player_correct": 155,
+              "market_correct": 138,
+              "player_efficiency": 0.670996,
+              "market_efficiency": 0.597403,
+              "player_vs_market_delta": 0.073593
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -45296,6 +46776,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -45310,26 +46822,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 166,
-            "favorite_correct_matches": 114,
-            "favorite_efficiency": 0.686747,
-            "underdog_evaluated_matches": 60,
-            "underdog_correct_matches": 37,
-            "underdog_efficiency": 0.616667,
+            "favorite_evaluated_matches": 170,
+            "favorite_correct_matches": 117,
+            "favorite_efficiency": 0.688235,
+            "underdog_evaluated_matches": 61,
+            "underdog_correct_matches": 38,
+            "underdog_efficiency": 0.622951,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 226,
-              "player_correct": 151,
-              "market_correct": 135,
-              "player_efficiency": 0.668142,
-              "market_efficiency": 0.597345,
-              "player_vs_market_delta": 0.070797
+              "shared_evaluated_matches": 231,
+              "player_correct": 155,
+              "market_correct": 138,
+              "player_efficiency": 0.670996,
+              "market_efficiency": 0.597403,
+              "player_vs_market_delta": 0.073593
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -47129,6 +48649,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -47143,6 +48695,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -47157,20 +48717,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 5,
-            "favorite_correct_matches": 4,
-            "favorite_efficiency": 0.8,
-            "underdog_evaluated_matches": 1,
-            "underdog_correct_matches": 1,
+            "favorite_evaluated_matches": 9,
+            "favorite_correct_matches": 7,
+            "favorite_efficiency": 0.777778,
+            "underdog_evaluated_matches": 2,
+            "underdog_correct_matches": 2,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 5,
-              "market_correct": 4,
-              "player_efficiency": 0.833333,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0.166666
+              "shared_evaluated_matches": 11,
+              "player_correct": 9,
+              "market_correct": 7,
+              "player_efficiency": 0.818182,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0.181818
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -47210,6 +48770,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -47224,6 +48816,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -47231,20 +48831,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 174,
-            "favorite_correct_matches": 117,
-            "favorite_efficiency": 0.672414,
-            "underdog_evaluated_matches": 52,
-            "underdog_correct_matches": 34,
-            "underdog_efficiency": 0.653846,
+            "favorite_evaluated_matches": 178,
+            "favorite_correct_matches": 120,
+            "favorite_efficiency": 0.674157,
+            "underdog_evaluated_matches": 53,
+            "underdog_correct_matches": 35,
+            "underdog_efficiency": 0.660377,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 226,
-              "player_correct": 151,
-              "market_correct": 134,
-              "player_efficiency": 0.668142,
-              "market_efficiency": 0.59292,
-              "player_vs_market_delta": 0.075222
+              "shared_evaluated_matches": 231,
+              "player_correct": 155,
+              "market_correct": 137,
+              "player_efficiency": 0.670996,
+              "market_efficiency": 0.593074,
+              "player_vs_market_delta": 0.077922
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -49044,6 +50644,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -49058,26 +50690,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 174,
-            "favorite_correct_matches": 117,
-            "favorite_efficiency": 0.672414,
-            "underdog_evaluated_matches": 52,
-            "underdog_correct_matches": 34,
-            "underdog_efficiency": 0.653846,
+            "favorite_evaluated_matches": 178,
+            "favorite_correct_matches": 120,
+            "favorite_efficiency": 0.674157,
+            "underdog_evaluated_matches": 53,
+            "underdog_correct_matches": 35,
+            "underdog_efficiency": 0.660377,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 226,
-              "player_correct": 151,
-              "market_correct": 134,
-              "player_efficiency": 0.668142,
-              "market_efficiency": 0.59292,
-              "player_vs_market_delta": 0.075222
+              "shared_evaluated_matches": 231,
+              "player_correct": 155,
+              "market_correct": 137,
+              "player_efficiency": 0.670996,
+              "market_efficiency": 0.593074,
+              "player_vs_market_delta": 0.077922
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -50877,6 +52517,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -50891,6 +52563,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -50905,20 +52585,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 5,
-            "favorite_correct_matches": 4,
-            "favorite_efficiency": 0.8,
-            "underdog_evaluated_matches": 1,
-            "underdog_correct_matches": 1,
+            "favorite_evaluated_matches": 9,
+            "favorite_correct_matches": 7,
+            "favorite_efficiency": 0.777778,
+            "underdog_evaluated_matches": 2,
+            "underdog_correct_matches": 2,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 5,
-              "market_correct": 4,
-              "player_efficiency": 0.833333,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0.166666
+              "shared_evaluated_matches": 11,
+              "player_correct": 9,
+              "market_correct": 7,
+              "player_efficiency": 0.818182,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0.181818
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -50958,6 +52638,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -50972,6 +52684,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -50979,20 +52699,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 163,
-            "favorite_correct_matches": 114,
-            "favorite_efficiency": 0.699387,
-            "underdog_evaluated_matches": 64,
-            "underdog_correct_matches": 41,
-            "underdog_efficiency": 0.640625,
+            "favorite_evaluated_matches": 167,
+            "favorite_correct_matches": 117,
+            "favorite_efficiency": 0.700599,
+            "underdog_evaluated_matches": 65,
+            "underdog_correct_matches": 42,
+            "underdog_efficiency": 0.646154,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 227,
-              "player_correct": 155,
-              "market_correct": 135,
-              "player_efficiency": 0.682819,
-              "market_efficiency": 0.594714,
-              "player_vs_market_delta": 0.088105
+              "shared_evaluated_matches": 232,
+              "player_correct": 159,
+              "market_correct": 138,
+              "player_efficiency": 0.685345,
+              "market_efficiency": 0.594828,
+              "player_vs_market_delta": 0.090517
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -52800,6 +54520,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -52814,26 +54566,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 163,
-            "favorite_correct_matches": 114,
-            "favorite_efficiency": 0.699387,
-            "underdog_evaluated_matches": 64,
-            "underdog_correct_matches": 41,
-            "underdog_efficiency": 0.640625,
+            "favorite_evaluated_matches": 167,
+            "favorite_correct_matches": 117,
+            "favorite_efficiency": 0.700599,
+            "underdog_evaluated_matches": 65,
+            "underdog_correct_matches": 42,
+            "underdog_efficiency": 0.646154,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 227,
-              "player_correct": 155,
-              "market_correct": 135,
-              "player_efficiency": 0.682819,
-              "market_efficiency": 0.594714,
-              "player_vs_market_delta": 0.088105
+              "shared_evaluated_matches": 232,
+              "player_correct": 159,
+              "market_correct": 138,
+              "player_efficiency": 0.685345,
+              "market_efficiency": 0.594828,
+              "player_vs_market_delta": 0.090517
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -54641,6 +56401,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -54655,6 +56447,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
@@ -54669,23 +56469,23 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 5,
-            "favorite_correct_matches": 4,
-            "favorite_efficiency": 0.8,
-            "underdog_evaluated_matches": 1,
+            "favorite_evaluated_matches": 9,
+            "favorite_correct_matches": 6,
+            "favorite_efficiency": 0.666667,
+            "underdog_evaluated_matches": 2,
             "underdog_correct_matches": 1,
-            "underdog_efficiency": 1,
+            "underdog_efficiency": 0.5,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 5,
-              "market_correct": 4,
-              "player_efficiency": 0.833333,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0.166666
+              "shared_evaluated_matches": 11,
+              "player_correct": 7,
+              "market_correct": 7,
+              "player_efficiency": 0.636364,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0
             },
             "primary_insight": {
-              "insight_code": "PLAYER_BEATS_MARKET"
+              "insight_code": "NO_CLEAR_MARKET_EDGE"
             }
           },
           "matches": [
@@ -54722,6 +56522,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "ATL",
+              "market_position": "underdog",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -54734,6 +56566,14 @@
               "pick_team_id": "MIN",
               "market_position": "favorite",
               "favorite_team_id": "MIN",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "PIT",
+              "market_position": "favorite",
+              "favorite_team_id": "PIT",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -54743,20 +56583,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 153,
-            "favorite_correct_matches": 101,
-            "favorite_efficiency": 0.660131,
-            "underdog_evaluated_matches": 67,
+            "favorite_evaluated_matches": 157,
+            "favorite_correct_matches": 103,
+            "favorite_efficiency": 0.656051,
+            "underdog_evaluated_matches": 68,
             "underdog_correct_matches": 35,
-            "underdog_efficiency": 0.522388,
+            "underdog_efficiency": 0.514706,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 220,
-              "player_correct": 136,
-              "market_correct": 133,
-              "player_efficiency": 0.618182,
-              "market_efficiency": 0.604545,
-              "player_vs_market_delta": 0.013637
+              "shared_evaluated_matches": 225,
+              "player_correct": 138,
+              "market_correct": 136,
+              "player_efficiency": 0.613333,
+              "market_efficiency": 0.604444,
+              "player_vs_market_delta": 0.008889
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -56508,6 +58348,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "ATL",
+              "market_position": "underdog",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -56520,6 +58392,14 @@
               "pick_team_id": "MIN",
               "market_position": "favorite",
               "favorite_team_id": "MIN",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "PIT",
+              "market_position": "favorite",
+              "favorite_team_id": "PIT",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -56528,20 +58408,20 @@
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 153,
-            "favorite_correct_matches": 101,
-            "favorite_efficiency": 0.660131,
-            "underdog_evaluated_matches": 67,
+            "favorite_evaluated_matches": 157,
+            "favorite_correct_matches": 103,
+            "favorite_efficiency": 0.656051,
+            "underdog_evaluated_matches": 68,
             "underdog_correct_matches": 35,
-            "underdog_efficiency": 0.522388,
+            "underdog_efficiency": 0.514706,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 220,
-              "player_correct": 136,
-              "market_correct": 133,
-              "player_efficiency": 0.618182,
-              "market_efficiency": 0.604545,
-              "player_vs_market_delta": 0.013637
+              "shared_evaluated_matches": 225,
+              "player_correct": 138,
+              "market_correct": 136,
+              "player_efficiency": 0.613333,
+              "market_efficiency": 0.604444,
+              "player_vs_market_delta": 0.008889
             },
             "primary_insight": {
               "insight_code": "NO_CLEAR_MARKET_EDGE"
@@ -58293,6 +60173,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "ATL",
+              "market_position": "underdog",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -58305,6 +60217,14 @@
               "pick_team_id": "MIN",
               "market_position": "favorite",
               "favorite_team_id": "MIN",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "PIT",
+              "market_position": "favorite",
+              "favorite_team_id": "PIT",
               "evaluation_status": "evaluated",
               "correct": false
             }
@@ -58321,20 +60241,20 @@
           "season_type": "Regular Season",
           "week": 16,
           "result": {
-            "favorite_evaluated_matches": 5,
-            "favorite_correct_matches": 4,
-            "favorite_efficiency": 0.8,
-            "underdog_evaluated_matches": 1,
-            "underdog_correct_matches": 1,
+            "favorite_evaluated_matches": 9,
+            "favorite_correct_matches": 7,
+            "favorite_efficiency": 0.777778,
+            "underdog_evaluated_matches": 2,
+            "underdog_correct_matches": 2,
             "underdog_efficiency": 1,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 6,
-              "player_correct": 5,
-              "market_correct": 4,
-              "player_efficiency": 0.833333,
-              "market_efficiency": 0.666667,
-              "player_vs_market_delta": 0.166666
+              "shared_evaluated_matches": 11,
+              "player_correct": 9,
+              "market_correct": 7,
+              "player_efficiency": 0.818182,
+              "market_efficiency": 0.636364,
+              "player_vs_market_delta": 0.181818
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -58374,6 +60294,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -58388,6 +60340,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
@@ -58395,20 +60355,20 @@
           "perspective_id": "stage:all",
           "season_type": "Regular Season",
           "result": {
-            "favorite_evaluated_matches": 153,
-            "favorite_correct_matches": 105,
-            "favorite_efficiency": 0.686275,
-            "underdog_evaluated_matches": 74,
-            "underdog_correct_matches": 42,
-            "underdog_efficiency": 0.567568,
+            "favorite_evaluated_matches": 157,
+            "favorite_correct_matches": 108,
+            "favorite_efficiency": 0.687898,
+            "underdog_evaluated_matches": 75,
+            "underdog_correct_matches": 43,
+            "underdog_efficiency": 0.573333,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 227,
-              "player_correct": 147,
-              "market_correct": 135,
-              "player_efficiency": 0.647577,
-              "market_efficiency": 0.594714,
-              "player_vs_market_delta": 0.052863
+              "shared_evaluated_matches": 232,
+              "player_correct": 151,
+              "market_correct": 138,
+              "player_efficiency": 0.650862,
+              "market_efficiency": 0.594828,
+              "player_vs_market_delta": 0.056034
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -60216,6 +62176,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -60230,26 +62222,34 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         },
         {
           "perspective_id": "season:all",
           "result": {
-            "favorite_evaluated_matches": 153,
-            "favorite_correct_matches": 105,
-            "favorite_efficiency": 0.686275,
-            "underdog_evaluated_matches": 74,
-            "underdog_correct_matches": 42,
-            "underdog_efficiency": 0.567568,
+            "favorite_evaluated_matches": 157,
+            "favorite_correct_matches": 108,
+            "favorite_efficiency": 0.687898,
+            "underdog_evaluated_matches": 75,
+            "underdog_correct_matches": 43,
+            "underdog_efficiency": 0.573333,
             "pending_matches": 0,
             "market_comparison": {
-              "shared_evaluated_matches": 227,
-              "player_correct": 147,
-              "market_correct": 135,
-              "player_efficiency": 0.647577,
-              "market_efficiency": 0.594714,
-              "player_vs_market_delta": 0.052863
+              "shared_evaluated_matches": 232,
+              "player_correct": 151,
+              "market_correct": 138,
+              "player_efficiency": 0.650862,
+              "market_efficiency": 0.594828,
+              "player_vs_market_delta": 0.056034
             },
             "primary_insight": {
               "insight_code": "PLAYER_BEATS_MARKET"
@@ -62057,6 +64057,38 @@
               "correct": true
             },
             {
+              "match_id": "REG230",
+              "pick_team_id": "LAC",
+              "market_position": "favorite",
+              "favorite_team_id": "LAC",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG231",
+              "pick_team_id": "NO",
+              "market_position": "favorite",
+              "favorite_team_id": "NO",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
+              "match_id": "REG232",
+              "pick_team_id": "NE",
+              "market_position": "favorite",
+              "favorite_team_id": "NE",
+              "evaluation_status": "evaluated",
+              "correct": false
+            },
+            {
+              "match_id": "REG237",
+              "pick_team_id": "TB",
+              "market_position": "favorite",
+              "favorite_team_id": "TB",
+              "evaluation_status": "evaluated",
+              "correct": true
+            },
+            {
               "match_id": "REG238",
               "pick_team_id": "CIN",
               "market_position": "favorite",
@@ -62071,6 +64103,14 @@
               "favorite_team_id": "MIN",
               "evaluation_status": "evaluated",
               "correct": false
+            },
+            {
+              "match_id": "REG240",
+              "pick_team_id": "CAR",
+              "market_position": "underdog",
+              "favorite_team_id": "PIT",
+              "evaluation_status": "evaluated",
+              "correct": true
             }
           ]
         }
