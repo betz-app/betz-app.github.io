@@ -1,0 +1,1673 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Hhi6cn3lxgDaCvzmoL58CqcrNJ6aTcTg5QRI6C6Wsrs=' 'sha256-APBCrvuHlW54GhPtTf0Hdto2jB9T++NRNaB2u8KvQc4=' 'sha256-QRfqRZXMoxHUiMNkrLYwlTQxxHS52+CSk+pp3NfupkU=' 'sha256-eg3fo1/Yu/kQEJkQpm98w9E1OXE8k584G+xQU/tRE+k=' 'sha256-GGSd2oO9daD2bpB9XmCxZCE3AQ9gIkm3whf2gn9bIto=' 'sha256-1OnCwigfeqUD+L3GvrUF/9bCeUwczXraEI2Ztong754=' 'sha256-2yHMIPeg/exGmw5jMWlf+aXTUorAiKJTI2XJKV+WtUM=' 'sha256-221EuL/GoCXxhBBmTwAOiVELuolq+n4mba/FXtVZlW0=' 'sha256-/2gCpmOKujFwuJqKJOczz9rY2rr5xx+/kr9gsvbFgOQ=' 'sha256-BpVb3KS3npTvQ0sM/Hj8WaB1cckulOcQJ1ntsGq7vac=' 'sha256-3WS4NWpc0/QNQPsjsJswc0ryiUxdwyVKqeadW4eRIeQ='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src https://api.github.com/repos/betz-app/betz-app.github.io/ https://raw.githubusercontent.com/betz-app/betz-app.github.io/; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>BETZ · Game Center</title><style>
+*{box-sizing:border-box}body{margin:0;background:#070b0e;color:#edf4f6;font:14px/1.45 system-ui;--a:#0af5e1;--m:#aabac5;--l:#26343e;--g:#efce7a;color-scheme:dark;font-variant-numeric:tabular-nums}main{max-width:610px;margin:auto;background:#0a0f13;padding:0 clamp(12px,4vw,22px) 30px}header,nav,.row,.pair,.controls,summary{display:flex;align-items:center;gap:8px;justify-content:space-between}header{height:57px;border-bottom:1px solid var(--l)}small,.muted{color:var(--m);font-size:12px}b,h2,h3,strong{font-family:Georgia,serif}h2,h3{margin:0}h3{font-size:18px}strong{font-size:24px}em,.a{color:var(--a);font-style:normal}.gold{color:var(--g)}.win{color:#88edb0}.loss{color:#ffa5a2}button,select,summary{font:inherit;cursor:pointer;padding:8px 10px;min-height:42px;border:1px solid #354650;background:#131c23;color:inherit;border-radius:9px;max-width:100%}button:disabled{opacity:.35}button:hover,summary:hover,button.on{border-color:var(--a);color:var(--a)}nav button{flex:1;border:0;border-radius:0;border-bottom:2px solid var(--l);background:none}summary{list-style:none}summary:after{content:'⌄';color:var(--a)}details[open]>summary:after{content:'⌃'}section,details{margin-top:15px}.controls{flex-wrap:wrap;justify-content:center;font-size:12px}.controls>*{flex:1 1 auto}.controls select{min-width:0}.lab{max-width:610px;margin:0 auto;padding:10px 12px;background:#121920}.lab summary{border:none;color:var(--m);background:none;padding:0;min-height:32px;font-size:12px}.lab details{margin:0}.lab input{width:100%;accent-color:var(--a)}.score{display:grid;grid-template-columns:1fr 1fr 1fr;text-align:center;align-items:center;padding:23px 0 18px;background:radial-gradient(ellipse at 8% 0%,#0076b629,transparent 52%),radial-gradient(ellipse at 92% 0%,#63349e38,transparent 52%)}.score strong{display:block;font-size:clamp(37px,9vw,51px);line-height:1.2;margin:5px 0}.tag{padding:3px 11px;border-radius:5px;color:white;font:bold 16px Georgia}.home-club{background:var(--home,#006da9)}.away-club{background:var(--away,#56308b)}.box{border:1px solid var(--l);border-radius:14px;padding:14px;background:#10191f}.pick{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;align-items:center;padding:11px 14px}.pick>*:nth-child(even){text-align:right}.locked{border-color:#77653e;background:linear-gradient(105deg,#252216,#121a1f)}.pick b{font-size:19px}.stage{perspective:540px;display:grid;align-items:center;height:clamp(117px,24vw,153px);padding:0 6%}.pitch{height:95%;display:flex;transform:rotateX(20deg);box-shadow:0 4px #293a41,0 14px 16px #0006;transition:transform .45s;border-radius:4px;overflow:hidden;border:1px solid #82969a}.low .pitch{transform:rotateX(60deg)}.end{width:8.333%;writing-mode:vertical-rl;display:grid;place-items:center;font:bold 15px Georgia;letter-spacing:1px}.end:first-child{transform:rotate(180deg)}.turf{position:relative;flex:1;background:repeating-linear-gradient(90deg,#fff3 0 1px,transparent 1px 10%),repeating-linear-gradient(90deg,#163831 0 10%,#1a4039 10% 20%)}.turf:before,.turf:after{content:'';position:absolute;left:0;right:0;top:31%;height:5px;background:repeating-linear-gradient(90deg,#ffffff61 0 1px,transparent 1px 2%)}.turf:after{top:66%}.num{position:absolute;bottom:5%;transform:translateX(-50%);font:bold 12px Georgia;color:#cedcd6}.line{position:absolute;top:0;bottom:0;border-left:2px solid var(--a);transition:left .42s ease-out}#start{border-left:1px dashed white}#gain{border-color:#ffd85c}#trail{position:absolute;top:40%;height:20%;background:linear-gradient(90deg,#0af5e110,#0af5e159);transition:left .42s,width .42s}#arrow{position:absolute;top:50%;height:4px;background:var(--a);transition:left .42s,width .42s}#tip{position:absolute;top:calc(50% - 6px);width:13px;height:16px;clip-path:polygon(0 0,100% 50%,0 100%);background:#aafff5;transition:left .42s}.facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;text-align:center}.facts>*:first-child{text-align:left}.facts>*:last-child{text-align:right}.facts b{display:block;font-size:20px}.rule{border-top:1px solid var(--l);padding-top:11px;margin-top:12px}.pair{align-items:stretch}.pair>*{flex:1;min-width:0}.rival{padding:10px 3px;border-bottom:1px solid var(--l);overflow-wrap:anywhere}.rival small{display:block}.group{text-align:center;padding:8px;border-radius:7px;font:bold 15px Georgia}.bar{height:8px;border-radius:5px;background:linear-gradient(90deg,#0085c9 60%,#754ab1 60%);margin:8px 0}.form{text-align:center;padding:12px 0}.form span{display:inline-block;padding:3px 5px;margin:2px;border-radius:5px;background:#85efac19}.form .loss{background:#ff777722}.fx{animation:shine .9s ease-out}@keyframes shine{15%{box-shadow:inset 0 0 34px #0af5e13d;border-color:var(--a)}}[hidden]{display:none!important}#event{font-size:12px;letter-spacing:.06em}.me{background:#0b302e;color:var(--a)}.rank{padding:11px 6px;border-bottom:1px solid var(--l);display:grid;grid-template-columns:26px 1fr 52px 52px;text-align:right;gap:6px}.rank :nth-child(2){text-align:left}.label{font-size:12px;color:var(--m)}@media(max-width:375px){.box{padding:10px}.pick{font-size:13px}.facts small{font-size:11px}.end{font-size:12px}.form span{margin:1px;padding:3px}.row{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+button.tag{border:0;min-height:42px;padding:6px 10px}.tag:after{content:" ⌄";font:13px system-ui}.tag[aria-expanded=true]:after{content:" ⌃"}.form{padding:6px 0}.form span{font-size:12px;padding:2px 4px;margin:1px}.score{align-items:start;grid-template-columns:1fr .9fr 1fr}.score>div:nth-child(2){padding-top:28px}.score strong{font-variant-numeric:tabular-nums}.pick{margin-top:6px}.pin{width:15px;height:15px;vertical-align:-2px;color:var(--g)}.forecast{grid-column:1/-1;display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px}.forecast small{font-size:11px}.rival .forecast{gap:3px}.exact{color:#ffda77;font-weight:750}.almost{color:#d7bf87}.perfect{animation:gleam .95s ease-out}@keyframes gleam{30%{text-shadow:0 0 12px #ffd35c}}.zonehead{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.zonehead select{font-size:13px;color:var(--a);border:0;background:#102522}.group{margin-top:10px}.group small{display:block;color:white;font:12px system-ui}.rival{min-height:53px}.rival .row{flex-wrap:wrap}.row small{white-space:nowrap}#en{font-size:13px;color:#c7d5dc;overflow-wrap:anywhere}#play{min-height:80px}#play small{display:block;margin-bottom:4px}.zonehead+small{display:block;margin:5px 0}#fixedrow{border-top:1px solid #ffffff20;padding-top:8px}.teamform{font-size:11px;color:var(--m)}.pitch{overflow:hidden}.lab summary{font-weight:500}.rank{font-size:13px}
+#field{--club:#36b9ff;--deep:#006da9;--ink:#d0f1ff}
+#field.viking{--club:#bc97ff;--deep:#6739a0;--ink:#efe4ff}
+#field #trail{top:33%;height:34%;background:#0af5e125;border-block:1px solid #0af5e155}
+#arrow,#tip{display:none}#lastBand{position:absolute;top:33%;height:34%;background:linear-gradient(0deg,#0af5e14a,#0af5e17a);border-block:2px solid var(--a);z-index:2}
+#lastBand.scoring{background:linear-gradient(0deg,var(--deep),var(--club));border-color:var(--ink)}
+#snap{border-left:2px solid white;z-index:3}#badge{position:absolute;left:50%;top:0;transform:translate(-50%,-15%);padding:2px 8px;font-weight:700;font-size:12px;color:var(--ink);background:#08151cf5;border-radius:4px;white-space:nowrap;z-index:5}
+.stage{position:relative;margin:9px 0 4px}.turf{overflow:visible}.end{position:relative;z-index:1}
+.end.lit{background:var(--deep);box-shadow:inset 0 0 13px var(--club);color:white}
+#field.special #event{color:var(--ink)}#field.special #down{color:var(--ink);font-size:clamp(17px,4.5vw,22px)}
+#field.special #now{color:var(--ink)}#field.special .pitch{border-color:var(--club)}
+#snap.int{border-color:#ffcd77;border-left-width:3px}
+#field.animate #lastBand{animation:advance .46s cubic-bezier(.22,.68,.18,1) both}
+#field.animate.special #lastBand{animation-duration:.95s}
+#field.animate .lit{animation:finish .85s .86s both}
+#field.animate.special #badge{animation:appear .4s .48s both}
+#field.animate.turn #snap{animation:mark .6s ease-out}
+#field.animate.turn #lastBand{animation-delay:.4s}
+#field.animate.turn .lit{animation-delay:1.3s}
+@keyframes mark{50%{box-shadow:0 0 12px 4px #ffce71}}
+@keyframes advance{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes finish{0%{filter:brightness(.7)}42%{filter:brightness(1.75)}100%{filter:brightness(1)}}
+@keyframes appear{from{opacity:0;translate:0 4px}to{opacity:1;translate:0}}
+@keyframes confirm{from{stroke-dashoffset:35}to{stroke-dashoffset:0}}
+#entry{color:#b9cad4;font-size:12px;margin-top:12px}#entry b{color:#edf4f6;font:600 12px system-ui}
+#again{min-height:38px;padding:5px 10px;font-size:12px;margin-top:9px}#field .label{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px}
+#field .label span{white-space:nowrap}#field .num{font-size:11px}#field .line{transition:none}
+#field.special #trail{transition:none}
+@media(prefers-reduced-motion:reduce){#field *{animation:none!important;transition:none!important}}
+#goals{position:absolute;inset:0;pointer-events:none;z-index:4}
+#goals svg{display:block;width:100%;height:100%;overflow:visible}
+#goals[hidden],#passBand[hidden]{display:none!important}
+#goals path{stroke-linecap:round;stroke-linejoin:round;fill:none}
+#field.animate #goals .uprights{animation:upright .9s ease-out both}
+@keyframes upright{0%{opacity:.1}55%{stroke:#fff7ca;filter:drop-shadow(0 0 5px #ffd451)}100%{opacity:1}}
+#field.turn #trail{top:25%;height:20%;background:#a376e667;border-block:1px solid #d8bcff;transition:none}
+#passBand{position:absolute;top:25%;height:20%;background:linear-gradient(0deg,#7041af,#b594ed);border-block:1px solid #dfcaff;z-index:2}
+#field.turn #lastBand{top:52%;height:20%;border-width:1px}
+#field.turn #snap{z-index:3;top:10%;bottom:14%}
+#field.turn #ball{top:50%}
+#field.turn #start{bottom:53%}
+#field.animate.turn #trail{animation:advance .4s ease-out both}
+#field.animate.turn #passBand{animation:advance .8s .4s ease-in-out both}
+#field.animate.turn #snap{animation:swap .55s 1.12s both}
+@keyframes swap{0%{opacity:0}35%{opacity:1;box-shadow:0 0 9px #ffd27a}100%{opacity:1;box-shadow:none}}
+#field.animate.turn #lastBand{animation:advance 1.05s 1.55s cubic-bezier(.22,.6,.2,1) both}
+#field.animate.turn .lit{animation:takeover .95s 2.5s both}
+@keyframes takeover{0%{background:#56308b;box-shadow:none}40%{background:#45c0ff;box-shadow:inset 0 0 12px white}100%{background:var(--deep);box-shadow:inset 0 0 13px var(--club)}}
+#field.animate.turn #badge{animation:appear .38s 1.6s both}
+#turnInfo{display:grid;gap:6px;font-size:12px}#turnInfo>div{display:flex;align-items:center;gap:8px}#turnInfo b{border-radius:4px;padding:2px 7px;font-size:12px}
+#field.turn #event{color:#a0dfff}
+#field.fg #badge{left:50%!important}
+#field.fg .stage{margin-top:18px}
+#field.fg .end{box-shadow:none}
+#field.fg .end.lit{box-shadow:inset 0 0 10px var(--club)}
+#ab{display:flex;gap:4px;background:#080e12;padding:4px;border-radius:10px;margin:10px 0 6px}
+#ab button{flex:1;min-width:0;background:transparent;color:#afc0cc;border:1px solid transparent;font-size:13px;padding:6px 3px}
+#ab button[aria-pressed=true]{background:#113030;border-color:#247272;color:#61eee2}
+#goals svg{overflow:hidden}
+#field.fg #badge{padding:3px 10px;border:1px solid #ffffff28;color:var(--ink);font-size:12px;letter-spacing:.06em}
+#field.fg.clean.animate #badge{animation:good 1.25s cubic-bezier(.22,.65,.18,1) both}
+#field.fg.animate .lit{animation:finish 1.05s .2s both}
+@keyframes good{0%{opacity:0;transform:translate(-50%,12%) scale(.94)}48%{opacity:1;box-shadow:0 0 12px var(--club);transform:translate(-50%,-15%) scale(1.04)}100%{opacity:1;transform:translate(-50%,-15%) scale(1)}}
+#compare{display:grid;grid-template-columns:minmax(0,1fr) .9fr minmax(0,1fr);align-items:center;text-align:center;row-gap:10px;padding:12px 0 14px;border-top:1px solid var(--l);margin-bottom:10px}
+#compare b{font-size:18px;font-variant-numeric:tabular-nums}
+#compare small{font-size:12px;line-height:1.25}
+#compare .recent{grid-column:1/-1;font-size:11px}
+.triangles{display:flex;gap:clamp(3px,1vw,5px);align-items:center;justify-content:center}
+.triangles span{width:clamp(10px,2.9vw,14px);aspect-ratio:1.1;background:#42df9b;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.triangles .lost{background:#ff7566;transform:rotate(180deg)}
+.triangles .tied{background:#aabac5;clip-path:inset(41% 0)}
+#field:not(.special) #trail,#field:not(.special) #lastBand{top:40%;height:20%;border-block-width:1px}
+header{position:sticky;top:0;background:#0a0f13;z-index:20;height:64px}
+.viewer{display:flex;align-items:center;gap:9px}.viewer small{font-size:11px}.viewer select{font-size:13px;color:var(--a);background:#102221;border-color:#20504d;max-width:46vw}
+.lab{margin:0;background:none;padding:3px 0}.lab details[open]{padding-bottom:12px}
+#boxscore{border-block:1px solid var(--l);margin:0 0 15px;padding-bottom:0}
+#boxscore summary{border:0;background:none;padding:0;font-size:13px;color:var(--m);min-height:38px}
+#splits{width:100%;border-collapse:collapse;text-align:center;font-size:13px;margin-bottom:11px}
+#splits td,#splits th{padding:4px 0;width:15%}#splits th{font-weight:500;color:var(--m);font-size:11px}
+#splits th:first-child{text-align:left;width:25%}#splits tbody th{font:bold 14px Georgia;color:white;padding-left:9px;border-left:3px solid #26abef}#splits tbody tr+tr th{border-color:#ae7bea}
+#splits .now{background:#103030;color:var(--a)}#splits td:last-child{font-weight:750}
+#community,#competitive{padding:17px 0 0;border-top:1px solid var(--l)}#cons{font-size:11px;text-align:right}
+.split{width:100%;padding:0;border:0;background:none;display:grid;grid-template-columns:1fr 1fr;gap:3px 8px;margin-top:11px;text-align:left}
+.split>span{display:flex;align-items:center;gap:6px;background:#102435;padding:10px;border-radius:8px;justify-content:space-between;border-top:2px solid #1497d7}
+.split>span+span{background:#211932;border-color:#9864dd}.split b{font-size:16px}.split small{display:block;font:11px system-ui;color:#c2d1dc}
+.split i{font-style:normal;color:var(--a);font-size:16px}.split[aria-expanded=true] i{transform:rotate(180deg)}
+.split:hover{color:white;filter:brightness(1.17)}.split .bar{grid-column:1/-1;height:5px;margin:4px 0}
+#groups>span{background:#111e24;border-color:#35505e}#groups>span:first-child{border-color:#2bc6b6}
+#votes,#rivals{gap:12px}button.person{border:none;padding:0;background:none;min-height:40px;text-align:left;display:flex;align-items:center;gap:4px;font-size:13px;justify-content:space-between;width:100%}.person:after{content:'›';font-size:18px;color:#8babb8}.person.active{color:var(--a)}
+.rival{padding:0 1px 5px;min-height:45px}.rival .forecast{font-size:12px}.rival .forecast small{width:100%}
+.legend,#gap:not(:empty){display:block;margin-top:12px;font-size:11px}
+dialog{color:inherit;background:#10191f;border:1px solid #32515a;border-radius:16px;padding:18px;width:min(92vw,380px)}dialog::backdrop{background:#02070bd9}
+dialog form button{font-size:21px;min-width:42px;padding:0}dialog h2{margin:6px 0 14px}
+#viewAs{width:100%;background:var(--a);color:#08231f;font-weight:650;margin-top:20px}
+.rank{align-items:center;padding-block:4px}.rank.muted{padding-block:12px}.rank .person{justify-content:start}
+@media(max-width:390px){.viewer{gap:4px}.viewer small{max-width:60px}.split>span{padding:7px;gap:3px}.split b{font-size:14px}.zonehead h3{font-size:16px}.zonehead select{padding-inline:4px}}
+#flight{position:absolute;inset:0;z-index:6;pointer-events:none}
+#flight svg{display:block;width:100%;height:100%;overflow:visible}
+#flight path{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}
+#field.punting #trail{height:10%;top:45%;background:#b6c4cb55;border:0}
+#field.punting #ball{transition:none;border-color:#eaf4fb}
+#field.punting #target{color:#dee8ec}
+#possession{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:10px 0 0;font-size:13px;flex-wrap:wrap}
+#possession b{padding:3px 7px;border-radius:4px;color:white;margin-right:5px}
+#possession span:last-child{color:var(--m);font-size:12px}
+@media(prefers-reduced-motion:no-preference){
+.animate #flight path{stroke-dasharray:1;animation:puntFlight .85s ease-in-out both}
+.animate #flight path.runback{animation:puntFlight .48s .88s both}
+.animate #flight .landing{animation:puntMark .25s .78s both}
+.animate #flight .spot{animation:puntMark .28s 1.12s both}
+@keyframes puntFlight{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes puntMark{from{opacity:0}to{opacity:1}}
+}
+
+/* 5D: same v9.1 layout, driven by contract data. */
+body.light{background:#edf1f3;color:#152731;--m:#4a5e69;--l:#cbd7df;--a:#00796f;--g:#986a16;color-scheme:light}
+body.light main,body.light header{background:#f7fafb}body.light .box,body.light dialog,body.light button,body.light select,body.light summary{background:#fff;color:#16303b}body.light .box.locked{background:#fcf6e7}body.light #en,body.light #entry b{color:#324650}body.light .split>span,body.light #groups>span{background:#e7f1f4;color:#152731}body.light .split small{color:#475d68}body.light .me{background:#d8f3ee;color:#006e64}body.light #ab{background:#e7eef0}body.light #ab button[aria-pressed=true]{background:#d1efea;color:#006b61}body.light .win{color:#166b39}body.light .loss{color:#a12b27}body.light #splits tbody th{color:#16303b}body.light .viewer select{color:#006b61}body.light .zonehead select{color:#006b61;background:#e3f4f0}
+#game select#match{width:100%;margin-top:12px} #freshness{display:block;padding-top:7px;min-height:23px}
+header .viewer select{max-width:42vw} header button{font-size:12px;padding:5px 8px}
+#field .pitch{transform:rotateX(20deg)} .end{color:#fff}
+#field #lastBand{background:var(--club);opacity:.82} #field #passBand{background:var(--from-club)}
+#field.reverse .pitch{border:2px solid #f2bc68}#field.animate.reverse .pitch{animation:reversePulse .75s ease-in-out 2}
+#field.reverse #event{color:#ffcc7c} #field.reverse #lastBand{background:repeating-linear-gradient(45deg,#efb656 0 4px,#6b512e 4px 8px);border-color:#ffe1ab}
+@keyframes reversePulse{50%{box-shadow:0 0 15px #edb75d88}}
+#field.animate #lastBand{animation-duration:var(--travel,.46s)}
+#driveDetails summary{min-height:42px} #driveList button{width:100%;text-align:left;display:block;margin:6px 0}#driveList button[aria-selected=true]{border-color:var(--a)}
+#detailPlays{overflow-wrap:anywhere;padding-left:18px}#detailPlays li{padding:5px 0}
+#groups,#voterBtn{cursor:pointer}.pair{align-items:start}.pair>div{min-width:0}
+#rows .rank{grid-template-columns:25px minmax(0,1fr) minmax(58px,auto)}
+#rows .rank small{grid-column:2/-1;text-align:left;white-space:normal}
+#rows .rank .person{min-width:0;overflow-wrap:anywhere}
+#summary .facts b{font-size:21px}
+#player p{margin:6px 0}#player .facts{margin:12px 0}
+.score>div{min-width:0}.score small{overflow-wrap:anywhere}.score button.tag{max-width:100%}
+#event{max-width:65%;text-align:right} #field .row{align-items:start}
+#field .facts.label span{white-space:normal}
+#flight svg{overflow:visible}.goals{position:absolute;inset:0;pointer-events:none;z-index:3}
+#detailPlays li.current{color:var(--a)} #table .rank .person{font-weight:500}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+@media(max-width:360px){header .viewer small{display:none}.score>div:nth-child(2){padding-top:20px}.score strong{font-size:36px}#freshness{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#field.reverse .pitch{animation:none!important}}
+.score{position:sticky;top:64px;z-index:12;background:radial-gradient(ellipse at 8% 0%,#0076b629,transparent 52%),radial-gradient(ellipse at 92% 0%,#63349e38,transparent 52%),#0a0f13}
+body.light .score{background:#f7fafb}#header{position:sticky}#match{min-width:0}
+#splits{display:table}#boxscore{overflow-x:auto}.split .bar{display:block}
+
+/* Alternative A — competitive projection comes first. */
+#projection{border:1px solid #35545a;border-radius:18px;background:radial-gradient(ellipse at 90% 0%,#123c3d70,transparent 65%),#10191f;padding:18px;margin:8px 0 15px;box-shadow:0 8px 24px #0003}
+#projection h3{font-size:21px;letter-spacing:-.025em}#projection .proj-meta{font-size:11px;color:var(--m)}
+.proj-grid{display:grid;grid-template-columns:1fr 1fr;margin-top:18px;gap:14px}.proj-stat{min-width:0}.proj-stat+.proj-stat{border-left:1px solid var(--l);padding-left:14px}
+.proj-stat .place{display:block;font-size:clamp(38px,10vw,54px);line-height:1.05;letter-spacing:-.06em;font-family:Georgia,serif;margin:5px 0 7px;color:#effaf9}.proj-stat small{display:block}.proj-stat .movement{display:inline-block;border-radius:5px;font-size:12px;font-weight:650;margin-top:8px;padding:4px 7px;background:#ffffff09}
+.movement.up,.delta.up{color:#89e9b1}.movement.down,.delta.down{color:#ffaaa2}.movement.flat,.delta.flat{color:var(--m)}
+.impact-heading{border-top:1px solid var(--l);margin-top:18px;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:600}
+#impactCards{display:grid;gap:6px;margin-top:9px}.impact-card{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;text-align:left;border:1px solid var(--l);padding:10px 12px;border-radius:10px;gap:6px;background:#0b1419;width:100%}.impact-card.selected{border-color:#47827e;background:#102525}.impact-card small{display:block}.impact-card .matchname{display:flex;gap:5px;align-items:center;font-weight:650;font-size:13px}.team-dot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none;border:1px solid #ffffff38}.impact-card .delta{text-align:right;font-size:13px;font-weight:650}.impact-card .impact-score{color:var(--m);font-size:11px}.impact-note{display:block;font-size:11px;color:var(--m);margin-top:9px;line-height:1.4}
+#competitive,#community{border:1px solid var(--l);border-radius:15px;padding:15px;margin-top:14px;background:#0d151a}
+.zonehead{display:flex;align-items:center;justify-content:space-between;gap:8px}.zonehead h3{font-size:18px}.zonehead select{font-size:12px;min-height:36px}
+#zoneFocus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.zone-focus{background:#101e24;border:1px solid var(--l);padding:10px;border-radius:10px;min-width:0}.zone-focus small{display:block}.zone-focus b{font:600 14px system-ui}.zone-focus .distance{display:block;font:bold 23px Georgia;margin:3px 0;color:var(--a)}.zone-focus .person{min-height:32px}
+#groups{display:flex;align-items:center;justify-content:space-between;gap:6px;border:1px solid var(--l);border-radius:9px;padding:8px 10px;text-align:left;background:transparent;margin-top:12px}.group-count{font-size:12px;font-weight:600;white-space:normal}.group-count b{font:700 15px system-ui}.group-count:first-child b{color:var(--a)}#groups .group-chevron{color:var(--m);font-size:17px}
+#rivals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;margin-top:12px}#rivals>div{display:grid;gap:6px}.rival-tile{border:1px solid var(--l);background:#111d23;border-radius:9px;padding:8px;overflow-wrap:anywhere}.rival-tile .person{min-height:26px;font-size:12px}.rival-tile small{display:block;font-size:11px}.rival-tile .forecast{flex-wrap:wrap}.rival-tile .forecast small{width:100%}
+#voterBtn{display:block;background:transparent;border:0;padding:0;margin-top:12px;text-align:left}.consensus-sides{display:flex;justify-content:space-between;gap:10px}.consensus-sides>div{display:grid;gap:3px;min-width:0}.consensus-sides>div:last-child{text-align:right}.consensus-team{display:flex;align-items:center;gap:5px;font-weight:650;font-size:13px}.consensus-sides>div:last-child .consensus-team{justify-content:flex-end}.consensus-pct{font:bold 25px Georgia;letter-spacing:-.03em}.consensus-track{height:6px;border-radius:20px;overflow:hidden;margin:11px 0;display:flex;gap:2px;background:var(--l)}.consensus-track i{display:block;border-radius:20px}.consensus-foot{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--m);gap:5px}.consensus-foot b{font:600 12px system-ui;color:var(--a)}
+#votes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:13px;border-top:1px solid var(--l);padding-top:13px}.vote-col{min-width:0}.vote-col h4{color:var(--m);font-size:11px;margin:0 0 8px;font-weight:600}.vote-chips{display:flex;flex-wrap:wrap;gap:5px;align-items:start}.vote-chips .person{min-height:32px;width:auto;max-width:100%;padding:5px 8px;background:#142229;border:1px solid var(--l);border-radius:7px;font-size:11px;line-height:1.25;overflow-wrap:anywhere}.vote-chips .person:after{display:none}.vote-chips .person.direct{border-color:#577679;box-shadow:inset 2px 0 var(--a)}.vote-chips .person.own{background:#14423c;color:#b9fff1;border-color:#468d81}.vote-key{grid-column:1/-1;color:var(--m);font-size:11px}
+body.light #projection{background:radial-gradient(ellipse at 90% 0%,#b6e7df66,transparent 65%),#fff;border-color:#a6c8c6;box-shadow:0 7px 24px #173e4710}body.light .proj-stat .place{color:#123b3c}body.light #competitive,body.light #community,body.light .impact-card,body.light .zone-focus,body.light .rival-tile{background:#fff}body.light .impact-card.selected{background:#e8f7f3;border-color:#96c8bc}body.light .vote-chips .person{background:#edf3f5}body.light .vote-chips .person.own{background:#d8f3ea;color:#006a5f}body.light .movement.up,body.light .delta.up{color:#087343}body.light .movement.down,body.light .delta.down{color:#b63e34}
+@media(min-width:480px){#projection{padding:22px}.proj-grid{gap:22px}.proj-stat+.proj-stat{padding-left:22px}#impactCards{grid-template-columns:1fr 1fr}.impact-card .delta{font-size:12px}}
+@media(max-width:360px){#projection{padding:13px}.proj-grid{gap:9px}.proj-stat+.proj-stat{padding-left:9px}#community,#competitive{padding:11px}#votes{gap:8px}.vote-chips .person{padding:4px 5px}}
+
+/* Aprobación del PO — el partido abierto manda; otros juegos son contextuales. */
+#otherImpact{border-top:1px solid var(--l);margin-top:16px;padding-top:12px}
+#otherImpact>summary{min-height:44px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 7px;border:0;background:transparent;padding:6px 0;color:inherit;list-style:none;cursor:pointer}
+#otherImpact>summary::-webkit-details-marker{display:none}
+#otherImpact>summary:after{content:"⌄";grid-column:2;grid-row:1 / span 2;align-self:center;font-size:17px;color:var(--a)}
+#otherImpact[open]>summary:after{content:"⌃"}
+#otherImpactLabel{font-size:13px;font-weight:650}#otherImpactSummary{font-size:12px;grid-column:1;line-height:1.35}
+#otherImpact[open] #impactCards{margin-top:8px}#otherImpact .impact-note{margin:10px 0 0}
+.proj-stat .goal{display:block;margin-top:7px;color:var(--m);font-size:11px;line-height:1.35}
+.proj-stat .goal.in-range{color:var(--g)}
+.impact-card .matchname{flex-wrap:wrap;line-height:1.25}
+.impact-card:focus-visible,#otherImpact>summary:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+@media(max-width:360px){#otherImpactSummary{font-size:11px}.proj-stat .movement{font-size:11px;padding-inline:5px}}
+
+/* Proyección: detalle colapsado inicialmente; las dos posiciones conservan su jerarquía. */
+#projectionDetails{margin:0}
+#projectionToggle{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:7px 10px;background:transparent;border:0;padding:0;min-height:44px;color:inherit;list-style:none;width:100%}
+#projectionToggle::-webkit-details-marker{display:none}
+#projectionToggle:after{grid-column:2;grid-row:1;align-self:center;font-size:18px;color:var(--a)}
+#projectionToggle:focus-visible{outline:2px solid var(--a);outline-offset:4px}
+.projection-heading{grid-column:1;display:flex;align-items:baseline;justify-content:space-between;gap:4px 10px;flex-wrap:wrap;min-width:0}
+#projTitle{font:700 21px/1.25 Georgia,serif;letter-spacing:-.025em}
+.projection-compact{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:3px}
+.compact-position{display:flex;align-items:baseline;justify-content:space-between;gap:5px;min-width:0}
+.compact-position+.compact-position{border-left:1px solid var(--l);padding-left:12px}
+.compact-position strong{font:700 clamp(23px,6.5vw,31px)/1.15 Georgia,serif;letter-spacing:-.06em;color:#effaf9;white-space:nowrap}
+body.light .compact-position strong{color:#123b3c}
+#projectionDetails[open] .projection-compact,#projectionDetails:not([open]) #projStats{display:none}
+#projectionDetails[open] .proj-grid{margin-top:12px}
+@media(max-width:360px){#projTitle{font-size:19px}.projection-compact{gap:6px}.compact-position+.compact-position{padding-left:7px}.compact-position small{font-size:11px}}
+
+#accessGate{max-width:440px;margin:32px auto;padding:18px}#labMain[hidden]{display:none!important}</style></head>
+<body><section id="accessGate" class="box" aria-label="Acceso LAB"><h3>BETZ · Game Center LAB</h3><p id="accessMessage" role="status">Identificando tu perfil BETZ…</p></section><main id="labMain" hidden><header><strong>BET<em>Z</em></strong><label class="viewer"><small>Ver como</small><select id="user" aria-label="Ver como jugador"></select></label><button id="theme" aria-label="Cambiar tema" aria-pressed="false">☼</button></header>
+<nav aria-label="Vista"><button class="on" id="gamebtn" aria-pressed="true">Partidos</button><button id="tablebtn" aria-pressed="false">Tabla</button></nav>
+<small id="freshness" role="status">Cargando…</small>
+<div id="game">
+<select id="match" aria-label="Partido"></select>
+<div class="score"><div><button class="tag away-club" id="awayBtn" aria-controls="compare" aria-expanded="false"></button><strong id="awayScore">—</strong><small id="awayName"></small></div><div><small class="a" id="status"></small><h3 id="clock"></h3><small id="gameLabel"></small></div><div><button class="tag home-club" id="homeBtn" aria-controls="compare" aria-expanded="false"></button><strong id="homeScore">—</strong><small id="homeName"></small></div></div>
+<div id="compare" hidden><b id="awayRecord">—</b><small>Récord</small><b id="homeRecord">—</b><div class="triangles" id="awayForm"></div><small>Últimos 5</small><div class="triangles" id="homeForm"></div><b id="awayStreak">—</b><small>Racha actual</small><b id="homeStreak">—</b></div>
+<section id="projection" aria-label="Proyección competitiva"><details id="projectionDetails"><summary id="projectionToggle"><span class="projection-heading"><span id="projTitle">Tu proyección</span><small class="proj-meta" id="projStatus">Solo este partido</small></span><span class="projection-compact"><span class="compact-position"><small>Jornada</small><strong id="compactPeriod">—</strong></span><span class="compact-position"><small>Acumulado</small><strong id="compactAccumulated">—</strong></span></span></summary><div class="proj-grid" id="projStats"></div></details><details id="otherImpact" hidden><summary id="otherImpactToggle"><span id="otherImpactLabel"></span><small id="otherImpactSummary"></small></summary><div id="impactCards"></div><small class="impact-note" id="impactNote"></small></details></section><details id="boxscore" open><summary>Box score</summary><table id="splits"></table></details>
+<div id="pick" class="box pick"><small id="whose">Tu pronóstico</small><span id="lock" class="gold"></span><b id="team">—</b><span id="hit"></span><div id="fixedrow" class="forecast"></div></div>
+<section id="replay" hidden><button id="replayBtn" style="width:100%" aria-expanded="false" aria-controls="field">Ver replay por drive</button></section>
+<section class="box" id="finalLast" hidden><small>Última jugada</small><div id="finalText"></div></section>
+<section class="box" id="field"><div class="row"><small id="pos"></small><span class="a" id="event"></span></div><h2 id="down">—</h2>
+<div class="stage" id="stage"><div class="pitch"><div id="leftEZ" class="end home-club"></div><div class="turf" id="turf"><div id="flight" hidden></div><div id="goals" hidden></div><div id="trail" hidden></div><div id="start" class="line" hidden></div><div id="gain" class="line" hidden></div><div id="ball" class="line" hidden></div><div id="passBand" hidden></div><div id="lastBand" hidden></div><div class="line" id="snap" hidden></div></div><div id="rightEZ" class="end away-club"></div></div><span id="badge" hidden></span></div>
+<div class="facts label"><span id="origin"></span><span class="a" id="now"></span><span class="gold" id="target"></span></div>
+<div id="possession"></div><div id="turnInfo" class="rule" hidden></div><div class="facts rule"><div><small>Yardas</small><b id="yards">—</b></div><div><small>Jugadas</small><b id="count">—</b></div><div><small>Duración</small><b id="duration">—</b></div></div>
+<small id="driveQuality"></small><div id="entry"></div><div id="drives" class="row rule" hidden><button id="back">← Drive</button><span id="number"></span><button id="forward">Drive →</button></div>
+<div class="rule" id="play"><small id="playTitle">Última jugada</small><div id="en"></div><button id="again" hidden>↻ Repetir jugada</button></div></section>
+<details id="driveDetails"><summary>Detalle · drives y jugadas</summary><div id="driveList"></div><ol id="detailPlays"></ol></details>
+<section id="competitive"><div class="zonehead"><h3 id="zoneTitle">Tu zona competitiva</h3><select id="scope" aria-label="Competencia"><option value="ACUMULADA">Acumulado</option><option value="JORNADA">Jornada</option></select></div><small id="impact"></small><div id="zoneFocus"></div><button class="split" id="groups" aria-expanded="false" aria-controls="rivals"></button><div class="pair" id="rivals" hidden></div><small id="gap"></small></section>
+<section id="community"><div class="row"><h3>Consenso</h3><small id="cons"></small></div><button class="split" id="voterBtn" aria-expanded="false" aria-controls="votes"></button><div id="votes" class="pair" hidden></div></section>
+<small class="legend" id="legend"></small></div>
+<dialog id="profile" aria-label="Perfil de jugador"><form method="dialog" class="row"><small>Perfil de jugador</small><button aria-label="Cerrar">×</button></form><div id="player"></div><button id="viewAs">Ver como</button></dialog>
+<div id="table" hidden><nav aria-label="Competencia"><button id="week" class="on" aria-pressed="true">Jornada</button><button id="season" aria-pressed="false">Acumulado</button></nav><div id="ab" role="group" aria-label="Tipo de tabla"><button id="official" aria-pressed="false">Oficial</button><button id="projected" aria-pressed="true">Proyección</button></div><section id="summary" class="box"></section><div id="rows"></div><small id="tableNote"></small></div>
+</main>
+
+
+<script>/* BETZ Game Center 5B — display-only, config-driven projection; no settlement or I/O. */
+(function(root,factory){
+  if(typeof module==='object'&&module.exports) module.exports=factory();
+  else root.BetzGameCenterProjection=factory();
+})(typeof globalThis!=='undefined'?globalThis:this,function(){
+  'use strict';
+  //--------------------------------------------------------------
+  // 1. Scoring configuration and pure helpers
+  //--------------------------------------------------------------
+  const id=x=>typeof x==='string'&&x.length>0;
+  const pts=x=>Number.isFinite(x)&&x>=0;
+  const score=x=>Number.isSafeInteger(x)&&x>=0;
+  const validScore=(h,a)=>score(h)&&score(a);
+  const unique=a=>new Set(a).size===a.length;
+  const sorted=(a,key)=>a.slice().sort((x,y)=>y[key]-x[key]||(x.user_id<y.user_id?-1:x.user_id>y.user_id?1:0));
+  const map=(a,k)=>new Map(a.map(x=>[x[k],x]));
+  const STAGES=['Wild Card','Divisional','Conference Championship','Super Bowl'];
+  const goodStatus=new Set(['LIVE','HALFTIME','FINAL']);
+  const fail=reason=>({status:'UNAVAILABLE',reason});
+  const requireOK=(v,reason)=>{if(!v)throw new Error(reason);};
+  const components=Object.freeze(['winner_pick','lock_winner_bonus']);
+  const modifiers=Object.freeze(['random_group_modifier','perfect_week_modifier','postseason_score_precision_modifier']);
+  function rules(config,phase,precisionApproved){
+    requireOK(config&&id(config.competition_id)&&Array.isArray(config.components)&&Array.isArray(config.modifiers),'CONFIG_REQUIRED');
+    const c=map(config.components,'component_id'),m=map(config.modifiers,'modifier_id');
+    requireOK(c.size===config.components.length&&m.size===config.modifiers.length&&c.size===2&&components.every(k=>c.has(k)&&pts(c.get(k).points)&&Array.isArray(c.get(k).requires)&&c.get(k).requires.length===0)&&
+      [...m.keys()].every(k=>modifiers.includes(k)),'UNSUPPORTED_SCORING_CONFIG');
+    const group=m.get('random_group_modifier'),perfect=m.get('perfect_week_modifier'),precision=m.get('postseason_score_precision_modifier');
+    requireOK((!group||(pts(group.points)&&['include_as_zero','exclude'].includes(group.non_participant_average_policy??'exclude')))&&(!perfect||pts(perfect.points)),'UNSUPPORTED_MODIFIER_CONFIG');
+    requireOK(phase==='Regular Season'||STAGES.includes(phase),'UNSUPPORTED_PHASE');
+    if(STAGES.includes(phase)) requireOK(precision&&precisionApproved===true,'PLAYOFF_PRECISION_NOT_AUTHORIZED');
+    const exact=STAGES.includes(phase)?precision.points?.[phase]:null;
+    requireOK(!STAGES.includes(phase)||exact&&['home_score_exact','away_score_exact','exact_scoreline_bonus'].every(k=>Number.isInteger(exact[k])&&exact[k]>=0),'UNSUPPORTED_PRECISION_CONFIG');
+    return {winner:c.get('winner_pick').points,lock:c.get('lock_winner_bonus').points,group,perfect,exact};
+  }
+  const matchState=(p,h,a,f,r)=>{
+    const actual=h===a?null:h>a?f.home_team.id:f.away_team.id;
+    const correct=p.answered&&actual!==null&&p.selected_team_id===actual;
+    return {correct,aciertos:correct?r.winner:0,fijado:correct&&p.lock===true?r.lock:0,
+      home_exact:p.answered&&validScore(p.predicted_home_score,p.predicted_away_score)&&p.predicted_home_score===h,
+      away_exact:p.answered&&validScore(p.predicted_home_score,p.predicted_away_score)&&p.predicted_away_score===a,
+      total_distance:p.answered&&validScore(p.predicted_home_score,p.predicted_away_score)?Math.abs(p.predicted_home_score+p.predicted_away_score-h-a):null,
+      tied:h===a};
+  };
+  function ranking(rows,key){let prev=null,rank=0;return sorted(rows,key).map((p,i)=>{if(i===0||p[key]!==prev)rank=i+1;prev=p[key];return {...p,rank};});}
+  // Uses a validated public bundle. Coherence of publication, transport and last-good snapshot is an explicit caller responsibility.
+  //--------------------------------------------------------------
+  // 2. Scoped competitive projection
+  //--------------------------------------------------------------
+  function calculate(input){
+    try{
+      const {coherent,scope,selectedMatchId,projectionEnabled=true,config,precisionApproved,details,context,leaderboard,previousLeaderboard,firstPeriod=false,periodResults,settlement,pods,live,lastValidLive}=input||{};
+      requireOK(coherent===true,'INCOHERENT_CHECKPOINT');
+      requireOK(['GAME','TABLE'].includes(scope)&&typeof projectionEnabled==='boolean','INVALID_SCOPE');
+      const period=details?.period, cid=details?.competition_id;
+      requireOK(id(cid)&&id(period?.period_id)&&Number.isInteger(period.week)&&details.contract_type==='betz_read_period_detail'&&['1.0','1.1','1.2'].includes(details.contract_version)&&Array.isArray(period.matches)&&
+        context?.competition_id===cid&&Array.isArray(context.matches)&&leaderboard?.competition_id===cid&&Array.isArray(leaderboard.leaderboard)&&
+        (firstPeriod||previousLeaderboard?.competition_id===cid&&Array.isArray(previousLeaderboard.leaderboard))&&periodResults?.competition_id===cid&&Array.isArray(periodResults.periods)&&config?.competition_id===cid,'IDENTITY_OR_BUNDLE_MISMATCH');
+      requireOK(details.cursor===leaderboard.cursor&&details.cursor===periodResults.cursor,'CURSOR_MISMATCH');
+      const ruleset=rules(config,period.season_type,precisionApproved);
+      const fxs=context.matches.filter(f=>f.season_type===period.season_type&&f.week===period.week);
+      requireOK(fxs.length>0&&unique(fxs.map(f=>f.match_id))&&fxs.every(f=>id(f.match_id)&&id(f.home_team?.id)&&id(f.away_team?.id)&&Number.isInteger(f.sort_order)&&f.home_team.id!==f.away_team.id),'FIXTURE_INVALID');
+      const fidx=map(fxs,'match_id'),didx=map(period.matches,'match_id');
+      requireOK(didx.size===period.matches.length&&period.matches.every(m=>fidx.has(m.match_id))&&(scope!=='GAME'||fidx.has(selectedMatchId)),'MATCH_IDENTITY');
+      const current=leaderboard.leaderboard,prior=firstPeriod?[]:previousLeaderboard.leaderboard;
+      const previous=map(prior,'user_id');
+      requireOK(current.length>0&&unique(current.map(p=>p.user_id))&&current.every(p=>id(p.user_id)&&pts(p.total_points))&&unique(prior.map(p=>p.user_id))&&prior.every(p=>id(p.user_id)&&pts(p.total_points))&&(firstPeriod||prior.length===current.length&&current.every(p=>previous.has(p.user_id))),'ROSTER_MISMATCH');
+      const players=new Map(current.map(p=>[p.user_id,{user_id:p.user_id,prior:previous.get(p.user_id)?.total_points??0,official_accumulated:p.total_points,official:0,
+        official_breakdown:{aciertos:0,fijado:0,extras:0},provisional_breakdown:{aciertos:0,fijado:0,extras:0},extras:{group:0,perfect:0,precision:0},participated:false,match_states:{}}]));
+      const candidates=periodResults.periods.filter(p=>p.season_type===period.season_type&&p.week===period.week);
+      requireOK(candidates.length<=1,'DUPLICATE_PERIOD_RESULT');
+      const complete=candidates[0];
+      if(settlement)requireOK(settlement.competition_id===cid&&settlement.period_id===period.period_id,'SETTLEMENT_IDENTITY');
+      requireOK(!complete||settlement?.settlement_status==='FINAL','SETTLEMENT_NOT_FINAL');
+      requireOK(complete||settlement?.settlement_status!=='FINAL','FINAL_WITHOUT_PERIOD_RESULT');
+      // Incomplete or untrustworthy sports snapshots may not create points.
+      const validLiveBundle=b=>b&&b.schema_version==='1.0'&&b.competition_id===cid&&b.period_id===period.period_id&&Array.isArray(b.games)&&unique(b.games.map(g=>g.match_id));
+      requireOK(!live||validLiveBundle(live),'LIVE_IDENTITY_OR_DUPLICATE');
+      requireOK(!lastValidLive||validLiveBundle(lastValidLive),'CACHED_LIVE_IDENTITY_OR_DUPLICATE');
+      const lidx=map(live?.games??[],'match_id'),lastIdx=map(lastValidLive?.games??[],'match_id'),evaluated=new Set(),credited=new Set(),diagnostics=[];
+      let pendingScoring=0;
+      for(const f of fxs){
+        const m=didx.get(f.match_id);if(!m)continue; // open matches are never consumed
+        requireOK(Array.isArray(m.picks)&&m.picks.length===players.size&&unique(m.picks.map(p=>p.user_id))&&m.picks.every(p=>players.has(p.user_id)),'FROZEN_ROSTER_MISMATCH');
+        const officialScore=validScore(m.home_score,m.away_score);
+        requireOK(officialScore||(m.home_score===null&&m.away_score===null),'PARTIAL_OFFICIAL_SCORE');
+        const answered=m.picks.filter(p=>p.answered===true);
+        requireOK(m.picks.every(p=>p.answered===true||p.points_awarded===null||p.points_awarded===0),'INVALID_ABSENCE_CREDIT');
+        const isCredited=(answered.length>0&&answered.every(p=>pts(p.points_awarded)))||
+          (answered.length===0&&officialScore&&(!!complete||m.picks.some(p=>p.points_awarded===0)));
+        const none=answered.every(p=>p.points_awarded===null)&&m.picks.every(p=>p.points_awarded===null);
+        requireOK(isCredited||none,'PARTIAL_MATCH_CREDIT');
+        requireOK(!isCredited||officialScore,'CREDIT_WITHOUT_RESULT');
+        if(isCredited){credited.add(f.match_id);evaluated.add(f.match_id);}
+        const inScope=scope==='TABLE'||f.match_id===selectedMatchId;
+        const game=lidx.get(f.match_id);
+        const isValid=g=>g&&g.home_team_id===f.home_team.id&&g.away_team_id===f.away_team.id&&goodStatus.has(g.status)&&g.data_quality==='OK'&&Number.isInteger(g.revision)&&g.revision>=0&&validScore(g.score?.home,g.score?.away);
+        const old=lastIdx.get(f.match_id);
+        const validLive=isValid(game)&&(!isValid(old)||(game.revision>old.revision||game.revision===old.revision&&game.status===old.status&&game.score.home===old.score.home&&game.score.away===old.score.away));
+        const held=!validLive&&isValid(old);
+        const sport=validLive?game:held?old:null;
+        const hasProjection=!complete&&projectionEnabled&&settlement?.settlement_status!=='PENDING_DECISION'&&inScope&&!isCredited&&(officialScore||!!sport);
+        if(hasProjection)evaluated.add(f.match_id);
+        if(officialScore&&!isCredited)pendingScoring++;
+        if(!isCredited&&!officialScore&&inScope&&!validLive&&(game||held))diagnostics.push({match_id:f.match_id,status:held?'HELD_LAST_VALID':'SPORTS_UNAVAILABLE'});
+        for(const p of m.picks){
+          requireOK(typeof p.answered==='boolean'&&(p.answered?[f.home_team.id,f.away_team.id].includes(p.selected_team_id):p.selected_team_id===null)&&
+            (p.lock===null||typeof p.lock==='boolean')&&(!p.answered?p.lock!==true:true)&&
+            (p.correct===null||typeof p.correct==='boolean'),'INVALID_FROZEN_PICK');
+          // Frozen participation is positive evidence only; open/missing games are not inferred.
+          const row=players.get(p.user_id); row.participated ||= p.answered;
+          const scores=isCredited||officialScore?{home:m.home_score,away:m.away_score}:hasProjection?sport.score:null;
+          const observed=scores&&(isCredited||hasProjection)?matchState(p,scores.home,scores.away,f,ruleset):null;
+          if(isCredited){
+            // Persisted points are authoritative. Decomposition is checked, not used to replace canonical points.
+            if(p.answered||p.points_awarded!==null){
+              requireOK(p.correct===observed.correct&&p.points_awarded===observed.aciertos+observed.fijado,'OFFICIAL_COMPONENT_MISMATCH');
+              row.official+=p.points_awarded;row.official_breakdown.aciertos+=observed.aciertos;row.official_breakdown.fijado+=observed.fijado;
+            }else requireOK(p.correct===null||p.correct===false,'INVALID_ABSENCE_STATE');
+          }else if(hasProjection){
+            row.provisional_breakdown.aciertos+=observed.aciertos;row.provisional_breakdown.fijado+=observed.fijado;
+          }
+          row.match_states[f.match_id]={answered:p.answered,selected_team_id:p.selected_team_id,lock:p.lock,
+            predicted_home_score:p.predicted_home_score,predicted_away_score:p.predicted_away_score,
+            status:!p.answered?'ABSENT':isCredited?'OFFICIAL':hasProjection?(officialScore?'PENDING_SCORING':held?'HELD_LAST_VALID':'PROVISIONAL'):officialScore?'PENDING_SCORING':'UNAVAILABLE',
+            points:isCredited?p.points_awarded:hasProjection&&p.answered?observed.aciertos+observed.fijado:null,
+            correct:p.answered?(observed?.correct??null):null,home_exact:observed?.home_exact??null,away_exact:observed?.away_exact??null,
+            total_distance:observed?.total_distance??null,tied:observed?.tied??null};
+        }
+      }
+      const rows=[...players.values()];
+      let officialResolution=null;
+      let extrasStatus='NOT_PROJECTED',groupStatus='NOT_PROJECTED',perfectStatus='NOT_PROJECTED',precisionStatus='NOT_PROJECTED';
+      if(complete){
+        requireOK(id(complete.period_id)&&complete.period_cursor===fxs.slice().sort((a,b)=>a.sort_order-b.sort_order).at(-1).match_id&&complete.applicable_match_count===fxs.length&&complete.evaluated_match_count===fxs.length&&credited.size===fxs.length&&Array.isArray(complete.players)&&complete.players.length===rows.length&&unique(complete.players.map(p=>p.user_id))&&settlement.match_count===fxs.length&&settlement.resolved_match_count===fxs.length&&Array.isArray(settlement.pending_match_ids)&&!settlement.pending_match_ids.length,'INCOMPLETE_PERIOD_RESULT');
+        const pidx=map(complete.players,'user_id');
+        for(const row of rows){
+          const s=pidx.get(row.user_id)?.score;
+          requireOK(s&&pts(s.component_points)&&pts(s.modifier_points)&&pts(s.total_points)&&s.component_points===row.official&&s.component_points+s.modifier_points===s.total_points,'OFFICIAL_PERIOD_MISMATCH');
+          row.official=s.total_points;row.official_breakdown.extras=s.modifier_points;
+        }
+        const resolved=complete.resolution;
+        if(resolved){
+          requireOK(Array.isArray(resolved.winner_ids)&&unique(resolved.winner_ids)&&resolved.winner_ids.length>0&&resolved.winner_ids.every(u=>players.has(u))&&typeof resolved.prize_split==='boolean'&&resolved.prize_split===(resolved.winner_ids.length>1),'INVALID_OFFICIAL_RESOLUTION');
+          officialResolution={winner_ids:resolved.winner_ids.slice(),prize_split:resolved.prize_split};
+        }
+        extrasStatus=groupStatus=perfectStatus=precisionStatus='OFFICIAL';
+      }
+      for(const row of rows)requireOK(row.prior+row.official===row.official_accumulated,'LEADERBOARD_NOT_RECONCILED');
+      // Never project a pending decision or override official close. Participation and pre-modifier scores are evidence-scoped.
+      if(!complete&&projectionEnabled&&settlement?.settlement_status!=='PENDING_DECISION'&&evaluated.size){
+        extrasStatus='PROVISIONAL';
+        if(ruleset.group){
+          groupStatus='PENDING_EVIDENCE';
+          const podPeriod=pods?.competition_id===cid?pods.periods?.[period.period_id]:null;
+          const policy=ruleset.group.non_participant_average_policy??'exclude';
+          if(podPeriod?.assignment_status==='assigned'&&podPeriod.non_participant_average_policy===policy&&Array.isArray(podPeriod.pods)&&podPeriod.pods.length&&podPeriod.pods.every(p=>id(p.pod_id)&&Array.isArray(p.members)&&p.members.length)){
+            const all=podPeriod.pods.flatMap(p=>p.members.map(m=>m.user_id));
+            if(unique(podPeriod.pods.map(p=>p.pod_id))&&unique(all)&&all.length===rows.length&&all.every(u=>players.has(u))){
+              const averages=podPeriod.pods.map(p=>{
+                const ms=p.members.map(m=>players.get(m.user_id));
+                const eligible=ms.filter(m=>m.participated||policy==='include_as_zero');
+                const sum=eligible.reduce((a,m)=>a+(m.participated?m.official+m.provisional_breakdown.aciertos+m.provisional_breakdown.fijado:0),0);
+                return {ms,average:eligible.length?sum/eligible.length:null};
+              });
+              const available=averages.filter(a=>a.average!==null);
+              if(available.length&&rows.some(r=>r.participated)){
+                const best=Math.max(...available.map(a=>a.average));
+                for(const a of available.filter(a=>a.average===best))for(const row of a.ms)if(row.participated)row.extras.group=ruleset.group.points;
+                groupStatus='PROVISIONAL';
+              }
+            }
+          }
+        }
+        if(ruleset.perfect&&period.season_type==='Regular Season'){
+          perfectStatus=evaluated.size===fxs.length?'PROVISIONAL':'PENDING_EVIDENCE';
+          if(evaluated.size===fxs.length)for(const row of rows)if(row.participated&&fxs.every(f=>row.match_states[f.match_id]?.answered&&row.match_states[f.match_id]?.correct===true))row.extras.perfect=ruleset.perfect.points;
+        }
+        if(ruleset.exact){
+          precisionStatus='PROVISIONAL';
+          for(const row of rows)for(const mid of evaluated){
+            const m=row.match_states[mid];
+            if(m?.answered)row.extras.precision+=(m.home_exact?ruleset.exact.home_score_exact:0)+(m.away_exact?ruleset.exact.away_score_exact:0)+(m.home_exact&&m.away_exact?ruleset.exact.exact_scoreline_bonus:0);
+          }
+        }
+        for(const row of rows)row.provisional_breakdown.extras=Object.values(row.extras).reduce((a,b)=>a+b,0);
+      }
+      // PENDING_DECISION incompatible with projection: preserve official and flag.
+      if(settlement?.settlement_status==='PENDING_DECISION'&&!complete){
+        for(const row of rows)row.provisional_breakdown={aciertos:0,fijado:0,extras:0};
+      }
+      for(const row of rows){
+        row.provisional=Object.values(row.provisional_breakdown).reduce((a,b)=>a+b,0);
+        row.projected_period=row.official+row.provisional;row.projected_accumulated=row.official_accumulated+row.provisional;
+      }
+      return {status:'OK',complete:!!complete,period_id:period.period_id,scope,selected_match_id:scope==='GAME'?selectedMatchId:null,
+        extras_status:extrasStatus,group_status:groupStatus,perfect_status:perfectStatus,precision_status:precisionStatus,
+        official_resolution:officialResolution,pending_scoring_matches:pendingScoring,credited_match_ids:[...credited],evaluated_match_ids:[...evaluated],diagnostics,players:rows,
+        tables:{official_period:ranking(rows,'official').map(({user_id,official,rank})=>({user_id,points:official,rank})),
+          official_accumulated:ranking(rows,'official_accumulated').map(({user_id,official_accumulated,rank})=>({user_id,points:official_accumulated,rank})),
+          projected_period:ranking(rows,'projected_period').map(({user_id,projected_period,rank})=>({user_id,points:projected_period,rank})),
+          projected_accumulated:ranking(rows,'projected_accumulated').map(({user_id,projected_accumulated,rank})=>({user_id,points:projected_accumulated,rank}))}};
+    }catch(e){return fail(e.message||'INVALID_INPUT');}
+  }
+  //--------------------------------------------------------------
+  // 3. Decorate immutable zone
+  //--------------------------------------------------------------
+  function decorateZone({zone,projection,scope,selectedMatchId}){
+    if(zone?.status!=='OK'||projection?.status!=='OK'||projection.scope!=='GAME'||projection.selected_match_id!==selectedMatchId||zone.selected_period_id!==projection.period_id||zone.scope!==scope||!['JORNADA','ACUMULADA'].includes(scope))return fail('ZONE_OR_PROJECTION_UNAVAILABLE');
+    const rows=map(projection.players,'user_id'),me=rows.get(zone.viewer.user_id),key=scope==='JORNADA'?'projected_period':'projected_accumulated';
+    if(!me)return fail('VIEWER_UNAVAILABLE');
+    const own=me.match_states[selectedMatchId];
+    const decorate=p=>{const row=rows.get(p.user_id),pick=row?.match_states[selectedMatchId];return {...p,points_at_cut:p.points,current_points:row?.[key]??null,
+      distance:row?row[key]-me[key]:null,relationship:own?.answered&&pick?.answered?(own.selected_team_id===pick.selected_team_id?'SAME':'OPPOSITE'):pick?.answered===false?'ABSENT':'UNAVAILABLE',pick:pick??null};};
+    return {status:'OK',viewer_points:me[key],members:zone.members.map(decorate),next_lower:zone.next_lower.map(decorate)};
+  }
+  return Object.freeze({calculate,decorateZone});
+});
+</script>
+<script>/* BETZ Game Center 5B — pure competitive-reference contract v1.0, LAB. */
+(function(root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory();
+  else root.BetzGameCenterReference = factory();
+})(typeof globalThis !== 'undefined' ? globalThis : this, function() {
+  'use strict';
+  //--------------------------------------------------------------
+  // 1. Configuration and validators
+  //--------------------------------------------------------------
+  const TZ = 'America/Monterrey';
+  const id = x => typeof x === 'string' && x.trim() === x && x.length > 0;
+  const pts = x => typeof x === 'number' && Number.isFinite(x) && x >= 0;
+  const utc = x => typeof x === 'string' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{3})?Z$/.test(x) && Number.isFinite(Date.parse(x)) && new Date(x).toISOString().slice(0,19) === x.slice(0,19);
+  const cmp = (a,b) => a < b ? -1 : a > b ? 1 : 0;
+  const sortPlayers = p => p.slice().sort((a,b) => b.points-a.points || cmp(a.user_id,b.user_id));
+  const exact = (obj, keys) => obj && typeof obj === 'object' && !Array.isArray(obj) &&
+    Object.keys(obj).sort().join('|') === keys.slice().sort().join('|');
+  const unique = a => new Set(a).size === a.length;
+  const stable = x => Array.isArray(x) ? '['+x.map(stable).join(',')+']' :
+    x && typeof x === 'object' ? '{'+Object.keys(x).sort().map(k=>JSON.stringify(k)+':'+stable(x[k])).join(',')+'}' : JSON.stringify(x);
+  const copy = x => JSON.parse(JSON.stringify(x));
+  const fail = reason => ({status:'UNAVAILABLE', reason});
+  const dayFormat = new Intl.DateTimeFormat('en-CA',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit'});
+  function sportsDay(kickoff) {
+    // Official fixture snapshots also use minute-precision UTC, normalize only the kickoff.
+    if (typeof kickoff==='string'&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}Z$/.test(kickoff))kickoff=kickoff.slice(0,-1)+':00Z';
+    if (!utc(kickoff)) return null;
+    const parts = Object.fromEntries(dayFormat.formatToParts(new Date(kickoff)).map(p=>[p.type,p.value]));
+    return parts.year+'-'+parts.month+'-'+parts.day;
+  }
+  const validDay = d => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d) && sportsDay(d+'T12:00:00Z')===d;
+  function validSource(s) {
+    return exact(s,['checkpoint_hash','results_cursor','freeze_cursor','baseline_public_commit']) &&
+      (s.checkpoint_hash===null || /^[0-9a-f]{64}$/.test(s.checkpoint_hash)) &&
+      (s.results_cursor===null || id(s.results_cursor)) &&
+      (s.freeze_cursor===null || utc(s.freeze_cursor)) &&
+      (s.baseline_public_commit===null || /^[0-9a-f]{40}$/.test(s.baseline_public_commit));
+  }
+  function validCut(c, cutId) {
+    return exact(c,['cut_id','captured_at','source','credited_match_ids','players']) && c.cut_id===cutId &&
+      utc(c.captured_at) && validSource(c.source) &&
+      Array.isArray(c.credited_match_ids) && c.credited_match_ids.every(id) && unique(c.credited_match_ids) &&
+      (cutId.startsWith('JORNADA:') || c.credited_match_ids.length===0) &&
+      Array.isArray(c.players) && c.players.every(p=>exact(p,['user_id','points'])&&id(p.user_id)&&pts(p.points)) &&
+      unique(c.players.map(p=>p.user_id)) && stable(c.players)===stable(sortPlayers(c.players)) &&
+      (cutId!=='INICIO_COMPETENCIA' || c.players.every(p=>p.points===0));
+  }
+  function validate(ref, periodId, isFirstPeriod) {
+    return id(periodId) && exact(ref,['schema_version','period_id','timezone','jornada','cierre_acumulado','inicio_competencia']) &&
+      ref.schema_version==='1.0' && ref.period_id===periodId && ref.timezone===TZ &&
+      ref.jornada && typeof ref.jornada==='object' && !Array.isArray(ref.jornada) &&
+      Object.entries(ref.jornada).every(([d,c])=>validDay(d)&&validCut(c,'JORNADA:'+d)) &&
+      (ref.cierre_acumulado===null || validCut(ref.cierre_acumulado,'CIERRE_ACUMULADO')) &&
+      (ref.inicio_competencia===null || (isFirstPeriod!==false && validCut(ref.inicio_competencia,'INICIO_COMPETENCIA')));
+  }
+  const empty = periodId=>({schema_version:'1.0',period_id:periodId,timezone:TZ,jornada:{},cierre_acumulado:null,inicio_competencia:null});
+  //--------------------------------------------------------------
+  // 2. Append-only merge
+  //--------------------------------------------------------------
+  function merge({previousLeaderboard, candidateLeaderboard, periodId, isFirstPeriod, cut}) {
+    if (!candidateLeaderboard || !id(periodId) || !id(candidateLeaderboard.competition_id) ||
+        (previousLeaderboard && previousLeaderboard.competition_id!==candidateLeaderboard.competition_id))
+      return {status:'REJECTED',reason:'IDENTITY'};
+    if (typeof isFirstPeriod!=='boolean') return {status:'REJECTED',reason:'PERIOD_ORDER_REQUIRED'};
+    const prev=previousLeaderboard?.game_center_reference;
+    const own=candidateLeaderboard.game_center_reference;
+    if ((prev!==undefined&&!validate(prev,periodId,isFirstPeriod)) || (own!==undefined&&!validate(own,periodId,isFirstPeriod)))
+      return {status:'REJECTED',reason:'INVALID_EXISTING_REFERENCE'};
+    if (own!==undefined && stable(own)!==stable(prev))
+      return {status:'REJECTED',reason:'UNAUTHORIZED_MUTATION'};
+    if (!cut) return {status:'OK',leaderboard:prev===undefined?copy(candidateLeaderboard):{...copy(candidateLeaderboard),game_center_reference:copy(prev)},changed:false};
+    const cutId=cut.cut_id;
+    const daily=typeof cutId==='string'&&cutId.startsWith('JORNADA:')&&validDay(cutId.slice(8));
+    if ((!daily&&!['CIERRE_ACUMULADO','INICIO_COMPETENCIA'].includes(cutId)) ||
+        (cutId==='INICIO_COMPETENCIA'&&!isFirstPeriod) || !validCut(cut,cutId))
+      return {status:'REJECTED',reason:'INVALID_CANDIDATE_CUT'};
+    const ref=copy(prev??empty(periodId));
+    const key=daily?cutId.slice(8):cutId==='CIERRE_ACUMULADO'?'cierre_acumulado':'inicio_competencia';
+    const target=daily?ref.jornada:ref;
+    if (target[key] && stable(target[key])!==stable(cut)) return {status:'REJECTED',reason:'CUT_CONFLICT'};
+    const changed=!target[key];target[key]=copy(cut);
+    return {status:'OK',leaderboard:{...copy(candidateLeaderboard),game_center_reference:ref},changed};
+  }
+  // All booleans below are explicit upstream evidence; this module cannot attest publication or reconstruct the past.
+  //--------------------------------------------------------------
+  // 3. Daily cut
+  //--------------------------------------------------------------
+  function makeDaily({periodId,day,publication,fixtures,frozenPicks,priorDetails,source,firstPeriod=false}) {
+    if (!id(periodId)||!validDay(day)||!publication||publication.firstSuccessfulFreeze!==true||
+        publication.coherentPriorBase!==true||publication.rosterComplete!==true||!utc(publication.captured_at)||
+        !validSource(source)||!Array.isArray(fixtures)||!Array.isArray(frozenPicks)||!Array.isArray(priorDetails)) return fail('MISSING_CUT_EVIDENCE');
+    const fs=fixtures.filter(f=>f.period_id===periodId);
+    if (!fs.length||!unique(fs.map(f=>f.match_id))||fs.some(f=>!id(f.match_id)||!utc(f.kickoff)||!Number.isInteger(f.sort_order)|| (f.fixed_day!=null&&(!validDay(f.fixed_day)||!utc(f.fixed_kickoff)||sportsDay(f.fixed_kickoff)!==f.fixed_day)))) return fail('INVALID_FIXTURE');
+    const date=f=>f.fixed_day??sportsDay(f.kickoff);
+    const today=fs.filter(f=>date(f)===day&&!['STATUS_POSTPONED','STATUS_CANCELED','STATUS_DELAYED','POSTPONED','DELAYED','CANCELED'].includes(f.status));
+    if (!today.length) return fail('NO_SPORTS_DAY');
+    const kickoff=f=>f.fixed_kickoff??f.kickoff;
+    const first=today.slice().sort((a,b)=>Date.parse(kickoff(a))-Date.parse(kickoff(b))||a.sort_order-b.sort_order)[0];
+    if (first.match_id!==publication.first_match_id||Date.parse(publication.captured_at)>=Date.parse(kickoff(first))||(source.freeze_cursor===null&&!(firstPeriod&&publication.firstCompetitionFreeze===true&&source.baseline_public_commit===null))||
+        (source.freeze_cursor!==null&&Date.parse(source.freeze_cursor)>Date.parse(publication.captured_at))) return fail('LATE_OR_WRONG_FIRST_FREEZE');
+    const users=frozenPicks.map(p=>p.user_id);
+    if (!users.length||!users.every(id)||!unique(users)||frozenPicks.some(p=>typeof p.answered!=='boolean')) return fail('INVALID_ROSTER');
+    const totals=new Map(users.map(u=>[u,0])), credited=[];
+    const byId=new Map(priorDetails.map(m=>[m.match_id,m]));
+    if (byId.size!==priorDetails.length||priorDetails.some(m=>!fs.some(f=>f.match_id===m.match_id))) return fail('INVALID_PRIOR_DETAILS');
+    for (const f of fs.filter(f=>date(f)<day).sort((a,b)=>a.sort_order-b.sort_order||cmp(a.match_id,b.match_id))) {
+      const m=byId.get(f.match_id); if (!m) continue;
+      const p=m.picks;
+      if(!Array.isArray(p)||p.length!==users.length||!unique(p.map(x=>x.user_id))||p.some(x=>!totals.has(x.user_id))) return fail('ROSTER_MISMATCH');
+      if (p.some(x=>typeof x.answered!=='boolean'||(!x.answered&&x.points_awarded!==null&&x.points_awarded!==0))) return fail('INVALID_ABSENCE');
+      if (p.every(x=>x.points_awarded===null)) continue;
+      if (!p.every(x=>pts(x.points_awarded)||(!x.answered&&x.points_awarded===null))||!Number.isInteger(m.home_score)||!Number.isInteger(m.away_score)||m.home_score<0||m.away_score<0) return fail('PARTIAL_CREDIT');
+      for(const x of p) if(pts(x.points_awarded)) totals.set(x.user_id,totals.get(x.user_id)+x.points_awarded);
+      credited.push(f.match_id);
+    }
+    const common={captured_at:publication.captured_at,source:copy(source)};
+    const cut={cut_id:'JORNADA:'+day,...common,credited_match_ids:credited,players:sortPlayers([...totals].map(([user_id,points])=>({user_id,points})))};
+    const initial=firstPeriod&&publication.firstCompetitionFreeze===true?{cut_id:'INICIO_COMPETENCIA',...common,credited_match_ids:[],players:sortPlayers(users.map(user_id=>({user_id,points:0})))}:null;
+    return {status:'OK',cut,initial};
+  }
+  //--------------------------------------------------------------
+  // 4. Official closure cut
+  //--------------------------------------------------------------
+  function makeClosure({periodId,competitionId,publication,source,leaderboard,previousLeaderboard,periodResult,settlement,periodContext,firstPeriod=false}) {
+    if (!id(periodId)||!id(competitionId)||publication?.firstOfficialClosure!==true||publication?.coherent!==true||!utc(publication.captured_at)||!validSource(source)||
+        settlement?.period_id!==periodId||settlement?.competition_id!==competitionId||settlement?.settlement_status!=='FINAL'||
+        !Number.isInteger(settlement.match_count)||settlement.match_count<=0||settlement.match_count!==settlement.resolved_match_count||
+        !Array.isArray(settlement.pending_match_ids)||settlement.pending_match_ids.length||
+        periodContext?.period_id!==periodId||!id(periodResult?.period_id)||periodResult.season_type!==periodContext.season_type||periodResult.week!==periodContext.week||periodResult.period_cursor!==periodContext.closing_match_id||periodResult.applicable_match_count!==settlement.match_count||periodResult.evaluated_match_count!==settlement.match_count||
+        !Array.isArray(periodResult.players)||leaderboard?.competition_id!==competitionId||!Array.isArray(leaderboard.leaderboard)||
+        (!firstPeriod&&(previousLeaderboard?.competition_id!==competitionId||!Array.isArray(previousLeaderboard.leaderboard)))) return fail('CLOSURE_NOT_PROVEN');
+    const rows=leaderboard.leaderboard, prev=firstPeriod?[]:previousLeaderboard.leaderboard;
+    const by=new Map(prev.map(p=>[p.user_id,p.total_points])), scores=new Map(periodResult.players.map(p=>[p.user_id,p.score]));
+    if(!rows.length||!unique(rows.map(p=>p.user_id))||!unique(prev.map(p=>p.user_id))||scores.size!==periodResult.players.length||scores.size!==rows.length||(!firstPeriod&&by.size!==rows.length)||
+      prev.some(p=>!id(p.user_id)||!pts(p.total_points))||rows.some(p=>{const s=scores.get(p.user_id);return !id(p.user_id)||!pts(p.total_points)||!s||!pts(s.component_points)||!pts(s.modifier_points)||!pts(s.total_points)||s.component_points+s.modifier_points!==s.total_points||(!firstPeriod&&!by.has(p.user_id))||(by.get(p.user_id)??0)+s.total_points!==p.total_points;})) return fail('CLOSURE_NOT_RECONCILED');
+    return {status:'OK',cut:{cut_id:'CIERRE_ACUMULADO',captured_at:publication.captured_at,source:copy(source),credited_match_ids:[],players:sortPlayers(rows.map(p=>({user_id:p.user_id,points:p.total_points})))}};
+  }
+  //--------------------------------------------------------------
+  // 5. Reference selection
+  //--------------------------------------------------------------
+  function choose({scope,periodId,previousPeriodId,day,userId,leaderboard,previousLeaderboard,lastValidReference}) {
+    if (!['JORNADA','ACUMULADA'].includes(scope)||!id(periodId)||!id(userId)||!leaderboard||!id(leaderboard.competition_id)||
+        (previousPeriodId!=null&&(!id(previousPeriodId)||previousPeriodId===periodId))) return fail('INVALID_SELECTION');
+    const prior=scope==='ACUMULADA'&&previousPeriodId!=null;
+    const pid=prior?previousPeriodId:periodId, first=previousPeriodId==null;
+    if(prior&&previousLeaderboard&&previousLeaderboard.competition_id!==leaderboard.competition_id) return fail('COMPETITION_MISMATCH');
+    const ref=prior?previousLeaderboard?.game_center_reference:leaderboard.game_center_reference;
+    const get=r=>validate(r,pid,prior?undefined:first)?scope==='JORNADA'&&validDay(day)?r.jornada[day]:scope==='ACUMULADA'?(prior?r.cierre_acumulado:r.inicio_competencia):null:null;
+    let cut=get(ref); const cached=lastValidReference?.competition_id===leaderboard.competition_id?get(lastValidReference.reference):null;
+    if(cut&&cached&&stable(cut)!==stable(cached)) cut=cached;
+    if(!cut) cut=cached;
+    if(!cut) return fail('CUT_UNAVAILABLE');
+    const me=cut.players.find(p=>p.user_id===userId);if(!me) return fail('USER_NOT_IN_CUT');
+    const range=scope==='JORNADA'?2:4, others=cut.players.filter(p=>p.user_id!==userId);
+    const greater=others.filter(p=>p.points>me.points).map(p=>p.points),lower=others.filter(p=>me.points-p.points>range).map(p=>p.points);
+    const higher=greater.length?Math.min(...greater):null, inferior=lower.length?Math.max(...lower):null;
+    return {status:'OK',cut_id:cut.cut_id,period_id:pid,selected_period_id:periodId,scope,range,viewer:copy(me),members:copy(others.filter(p=>Math.abs(p.points-me.points)<=range||p.points===higher)),
+      next_lower:inferior!==null&&me.points-inferior>range?copy(others.filter(p=>p.points===inferior)):[]};
+  }
+  return Object.freeze({sportsDay,validate,merge,makeDaily,makeClosure,choose});
+});
+</script>
+<script>/* 5C LAB: a transport-independent consumer; never writes official data. */
+(function(root,factory){
+  if(typeof module==='object'&&module.exports) module.exports=factory(require('../competition/projection'),require('../competition/reference'));
+  else root.BetzGameCenterSync=factory(root.BetzGameCenterProjection,root.BetzGameCenterReference);
+})(typeof globalThis!=='undefined'?globalThis:this,function(P,R){
+  'use strict';
+  // 1. Common validation. The caller must pin all official reads to one immutable commit.
+  const need=(ok,msg)=>{if(!ok)throw Error(msg)};
+  const clone=x=>JSON.parse(JSON.stringify(x));
+  const stable=x=>Array.isArray(x)?'['+x.map(stable).join(',')+']':x&&typeof x==='object'?'{'+Object.keys(x).sort().map(k=>JSON.stringify(k)+':'+stable(x[k])).join(',')+'}':JSON.stringify(x);
+  const eq=(a,b)=>stable(a)===stable(b);
+  const utc=x=>typeof x==='string'&&/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x).toISOString().slice(0,19)===x.slice(0,19);
+  const nat=x=>Number.isSafeInteger(x)&&x>=0, ident=x=>typeof x==='string'&&x.length>0;
+  const index=(a,k)=>{need(Array.isArray(a),'ARRAY');let m=new Map(a.map(x=>[x[k],x]));need(m.size===a.length&&[...m.keys()].every(ident),'DUPLICATE_OR_INVALID_ID');return m};
+  function refCompatible(prev,next,pid,first){
+    if(next!==undefined)need(R.validate(next,pid,first),'INVALID_REFERENCE');
+    if(prev===undefined)return;
+    need(next!==undefined&&R.validate(prev,pid,first),'REFERENCE_LOST');
+    for(const [d,c] of Object.entries(prev.jornada))need(eq(c,next.jornada[d]),'REFERENCE_CHANGED');
+    for(const k of ['cierre_acumulado','inicio_competencia'])if(prev[k]!==null)need(eq(prev[k],next[k]),'REFERENCE_CHANGED');
+  }
+  // 2. Validate official bundle (one pinned snapshot, independent of sports).
+  // source: immutable commit, verified by the acquisition adapter; ordinal is the serialized observation order.
+  function official(bundle,expected,previous){
+    need(bundle&&bundle.source&&/^[a-f0-9]{40}$/.test(bundle.source.commit)&&nat(bundle.source.observation),'UNPINNED_SOURCE');
+    const {runtime,manifest,details,context,leaderboard,previousLeaderboard,periodResults,settlement,config,pods}=bundle;
+    const {competition_id:cid,period_id:pid}=expected;
+    need(runtime?.contract_type==='betz_read_runtime'&&runtime.competition_id===cid&&runtime.data_path==='data/'+cid+'/'&&manifest?.competition_id===cid,'RUNTIME_IDENTITY');
+    const cal=index(manifest.calendar,'period_id'), cps=index(manifest.checkpoints,'period_id'),entry=cal.get(pid),cp=cps.get(pid);
+    need(entry?.available===true&&cp&&entry.period_ordinal===cp.period_ordinal&&/^[a-f0-9]{64}$/.test(cp.hash),'CHECKPOINT_NOT_AVAILABLE');
+    const prevEntry=[...cal.values()].find(e=>e.period_ordinal===entry.period_ordinal-1),prior=prevEntry&&cps.get(prevEntry.period_id);
+    need((entry.period_ordinal===1&&!previousLeaderboard)||(prior&&previousLeaderboard&&previousLeaderboard.cursor===prior.closing_match_id),'PREVIOUS_CHECKPOINT_MISMATCH');
+    need(details?.period?.period_id===pid&&details?.cursor===cp.closing_match_id&&leaderboard?.cursor===cp.closing_match_id&&periodResults?.cursor===cp.closing_match_id,'CURRENT_CURSOR_MISMATCH');
+    if(manifest.current_period_id===pid){
+      need(manifest.rolling_period?.period_id===pid&&manifest.rolling_period?.week===details.period.week&&manifest.rolling_period?.season_type===details.period.season_type,'ROLLING_PERIOD_MISMATCH');
+      need(manifest.results_cursor===null||context.matches.some(m=>m.match_id===manifest.results_cursor),'UNKNOWN_RESULTS_CURSOR');
+    }
+    need(manifest.freeze_cursor===null||utc(manifest.freeze_cursor),'INVALID_FREEZE_CURSOR');
+    const pinnedInput={coherent:true,scope:'TABLE',projectionEnabled:false,config,details,context,leaderboard,previousLeaderboard,firstPeriod:entry.period_ordinal===1,periodResults,settlement,pods};
+    let input=pinnedInput,native;
+    // Explicit LAB-only read projection: native official bytes remain pinned.
+    // A newly available immutable reference is independent of the current HEAD.
+    if(bundle.labBase!==undefined||bundle.labReferences!==undefined){
+      need(expected.lab_reference_mode==='REG17_READ_ONLY'&&cid==='NFL2026'&&pid==='REG-17','UNAUTHORIZED_LAB_REFERENCE');
+      input={...pinnedInput};native={leaderboard,previousLeaderboard};
+      if(bundle.labBase!==undefined){
+        need(Array.isArray(leaderboard.leaderboard)&&leaderboard.leaderboard.length===0&&Array.isArray(bundle.labBase)&&eq(bundle.labBase,previousLeaderboard?.leaderboard)&&details.period.matches.length>0&&details.period.matches.every(m=>m.home_score===null&&m.away_score===null&&m.picks.every(p=>p.points_awarded===null))&&!periodResults.periods.some(p=>p.season_type===details.period.season_type&&p.week===details.period.week)&&settlement?.settlement_status!=='FINAL','INVALID_LAB_BASE');
+        input.leaderboard={...leaderboard,leaderboard:bundle.labBase};
+      }
+      const refs=bundle.labReferences;
+      if(refs?.current!==undefined){refCompatible(leaderboard.game_center_reference,refs.current,pid,false);input.leaderboard={...input.leaderboard,game_center_reference:refs.current};}
+      if(refs?.prior!==undefined){need(prior,'MISSING_PRIOR');refCompatible(previousLeaderboard.game_center_reference,refs.prior,prior.period_id,false);input.previousLeaderboard={...previousLeaderboard,game_center_reference:refs.prior};}
+    }
+    const official=P.calculate(input);need(official.status==='OK','OFFICIAL:'+official.reason);
+    if(expected.fixtures){
+      // Resolve the sporting identity first. Once resolved, the ID must be the
+      // canonical BETZ capture ID; never silently remap an already published pick.
+      const identity=(week,home,away)=>JSON.stringify([week,home,away]);
+      const valid=new Map();
+      for(const c of context.matches.filter(f=>f.week===details.period.week&&f.season_type===details.period.season_type)){
+        need(ident(c.home_team?.id)&&ident(c.away_team?.id)&&c.home_team.id!==c.away_team.id,'OFFICIAL_SPORTS_FIXTURE_MISMATCH');
+        const k=identity(c.week,c.home_team.id,c.away_team.id);
+        need(!valid.has(k),'OFFICIAL_SPORTS_FIXTURE_MISMATCH');valid.set(k,c);
+      }
+      need(valid.size===expected.fixtures.length,'OFFICIAL_SPORTS_FIXTURE_MISMATCH');
+      for(const f of expected.fixtures){
+        const c=valid.get(identity(details.period.week,f.home_team_id,f.away_team_id));
+        need(c&&c.match_id===f.match_id,'OFFICIAL_SPORTS_FIXTURE_MISMATCH');
+      }
+    }
+    refCompatible(previous?.input.leaderboard.game_center_reference,input.leaderboard.game_center_reference,pid,input.firstPeriod);
+    if(prior)refCompatible(previous?.input.previousLeaderboard?.game_center_reference,input.previousLeaderboard.game_center_reference,prior.period_id,prior.period_ordinal===1);
+    if(previous){
+      need(previous.input.details.competition_id===cid&&previous.input.details.period.period_id===pid,'OFFICIAL_CONTEXT_CHANGED');
+      need(bundle.source.observation>=previous.source.observation,'OLD_OFFICIAL_OBSERVATION');
+      need(bundle.source.observation!==previous.source.observation||eq(bundle.source,previous.source),'OBSERVATION_CONFLICT');
+      if(previous.source.commit===bundle.source.commit)need(eq(clone(pinnedInput),previous.native?{...previous.input,...previous.native}:previous.input)&&eq(manifest,previous.manifest),'PINNED_CONTENT_CONFLICT');
+      const old=previous.manifest;
+      if(old.current_period_id===pid&&manifest.current_period_id===pid){
+        need(!old.freeze_cursor||manifest.freeze_cursor&&Date.parse(manifest.freeze_cursor)>=Date.parse(old.freeze_cursor),'FREEZE_CURSOR_REGRESSION');
+        const order=new Map(context.matches.map(m=>[m.match_id,m.sort_order]));
+        need(!old.results_cursor||manifest.results_cursor&&order.has(old.results_cursor)&&order.get(manifest.results_cursor)>=order.get(old.results_cursor),'RESULT_CURSOR_REGRESSION');
+      }
+    }
+    return clone({source:bundle.source,manifest,input,...(native?{native}:{}),priorPeriodId:prior?.period_id??null});
+  }
+  // 3. Validate every game, not only the open game. Old or suspect responses retain the prior good summary.
+  const statuses=new Set(['PRE_GAME','LIVE','HALFTIME','FINAL','DELAYED','UNKNOWN']);
+  const qualities=new Set(['OK','STALE','INCOMPLETE','SUSPECT']);
+  const sporting=new Set(['LIVE','HALFTIME','FINAL']);
+  const essence=g=>Object.fromEntries(Object.entries(g).filter(([k])=>!['last_success_at','data_quality'].includes(k)));
+  function liveSnapshot(live,expected,previous,now){
+    need(live?.schema_version==='1.0'&&live.competition_id===expected.competition_id&&live.period_id===expected.period_id&&utc(live.generated_at)&&utc(now)&&Date.parse(live.generated_at)<=Date.parse(now)&&nat(live.poll_interval_sec)&&live.poll_interval_sec>0&&live.poll_interval_sec===expected.poll_interval_sec,'LIVE_IDENTITY_OR_TIME');
+    const fixtures=index(expected.fixtures,'match_id'),games=index(live.games,'match_id');
+    need(games.size===fixtures.size&&[...fixtures.keys()].every(id=>games.has(id)),'INCOMPLETE_FIXTURE_SET');
+    // period_id is already verified and identifies the week within this competition.
+    const pairKey=g=>JSON.stringify([live.period_id,g.home_team_id,g.away_team_id]);
+    const byPair=new Map(expected.fixtures.map(f=>[pairKey(f),f]));
+    need(byPair.size===fixtures.size,'DUPLICATE_FIXTURE_PAIR');
+    if(previous){
+      need(previous.snapshot.competition_id===live.competition_id&&previous.snapshot.period_id===live.period_id,'SPORTS_CONTEXT_CHANGED');
+      need(Date.parse(live.generated_at)>=Date.parse(previous.snapshot.generated_at),'OLDER_LIVE_SNAPSHOT');
+    }
+    const good=new Map((previous?.lastValidLive.games??[]).map(g=>[g.match_id,g]));
+    const old=new Map((previous?.snapshot.games??[]).map(g=>[g.match_id,g]));
+    const normalized=clone(live);
+    for(const g of normalized.games){
+      const f=byPair.get(pairKey(g)),p=old.get(g.match_id),v=good.get(g.match_id);
+      need(f&&g.match_id===f.match_id&&statuses.has(g.status)&&qualities.has(g.data_quality),'GAME_IDENTITY_OR_STATUS');
+      need((g.revision===null&&g.last_success_at===null)||(nat(g.revision)&&g.revision>0&&utc(g.last_success_at)&&Date.parse(g.last_success_at)<=Date.parse(live.generated_at)),'GAME_REVISION_OR_TIME');
+      need(g.score&&(g.score.home===null&&g.score.away===null||nat(g.score.home)&&nat(g.score.away))&&(!sporting.has(g.status)||nat(g.score.home)&&nat(g.score.away)),'GAME_SCORE');
+      need((g.possession_team_id===null||[g.home_team_id,g.away_team_id].includes(g.possession_team_id))&&Array.isArray(g.period_scores)&&g.period_scores.every(x=>nat(x.period)&&x.period>0&&nat(x.home)&&nat(x.away)),'GAME_GEOMETRY');
+      if(p&&p.revision!==null){need(g.revision!==null&&g.revision>=p.revision&&Date.parse(g.last_success_at)>=Date.parse(p.last_success_at),'GAME_REVISION_REGRESSION');if(g.revision===p.revision)need(eq(essence(g),essence(p)),'GAME_REVISION_CONFLICT')}
+      if(v?.status==='FINAL')need(g.status==='FINAL','GAME_FINAL_REGRESSION');
+      if(g.data_quality==='OK'&&['LIVE','HALFTIME'].includes(g.status)&&Date.parse(now)-Date.parse(g.last_success_at)>=live.poll_interval_sec*2000)g.data_quality='STALE';
+      if(g.data_quality==='OK'&&sporting.has(g.status))good.set(g.match_id,clone(g));
+      // A failed/suspect observation may not introduce unvalidated new revision data.
+      if(['INCOMPLETE','SUSPECT'].includes(g.data_quality)&&p)
+        need(g.revision===p.revision&&eq(essence(g),essence(p)),'UNVERIFIED_REVISION_CHANGE');
+    }
+    return {snapshot:normalized,lastValidLive:{...clone(live),games:[...good.values()]}};
+  }
+  // 4. Selected game history is separately matched to revision. Table may advance first.
+  function pair(sports,history,id,previousPair){
+    const g=sports.snapshot.games.find(g=>g.match_id===id);
+    need(g,'SELECTED_GAME_UNKNOWN');
+    const held=reason=>({status:previousPair&&previousPair.summary.match_id===id?'HELD':'UNAVAILABLE',reason,pair:previousPair?.summary.match_id===id?previousPair:null});
+    if(g.data_quality!=='OK'||g.revision===null)return held('SUMMARY_NOT_READY');
+    if(!history||history.schema_version!=='1.0'||history.match_id!==id||history.revision!==g.revision||!Array.isArray(history.plays)||!Array.isArray(history.drives)||!Array.isArray(history.corrections))return held('HISTORY_NOT_MATCHED');
+    let plays;try{plays=index(history.plays,'play_id')}catch(e){return held('INVALID_PLAY_IDENTITY')}
+    if(history.plays.some(p=>!p.play_id.startsWith(id+':')||!nat(p.version)||p.version===0))return held('INVALID_PLAY_IDENTITY');
+    if(g.last_play_id!==null&&!plays.has(g.last_play_id))return held('LAST_PLAY_MISSING');
+    if(sporting.has(g.status)&&(!history.plays.length||!eq(history.plays.at(-1).score_after,g.score)))return held('HISTORY_SCORE_MISMATCH');
+    try{index(history.drives,'drive_id')}catch(e){return held('DUPLICATE_DRIVE')}
+    if(history.drives.some(d=>!d.drive_id.startsWith(id+':drive:')||![g.home_team_id,g.away_team_id].includes(d.team_id)||!Array.isArray(d.play_ids)||d.play_ids.some(p=>!plays.has(p))))return held('INVALID_DRIVE');
+    if(history.corrections.some((c,i)=>!nat(c.revision)||!c.revision||c.revision>history.revision||i>0&&c.revision<history.corrections[i-1].revision||typeof c.play_id!=='string'||!c.play_id.startsWith(id+':')))return held('INVALID_CORRECTION_JOURNAL');
+    if(history.plays.some((p,i)=>!nat(p.sequence)||i>0&&p.sequence<=history.plays[i-1].sequence))return held('INVALID_PLAY_ORDER');
+    if(previousPair?.summary.match_id===id&&history.revision<previousPair.history.revision)return held('HISTORY_REGRESSION');
+    if(previousPair?.summary.match_id===id&&history.revision===previousPair.history.revision&&!eq(history,previousPair.history))return held('HISTORY_REVISION_CONFLICT');
+    return {status:'OK',pair:clone({summary:g,history})};
+  }
+  function project(officialState,sports,selection){
+    const {scope,selectedMatchId}=selection;
+    const live=scope==='GAME'&&selection.pair&&selection.pair.summary.match_id===selectedMatchId&&selection.pairStatus!=='HELD'?{...sports.snapshot,games:[selection.pair.summary]}:scope==='GAME'?undefined:sports?.snapshot;
+    const lastValidLive=scope==='TABLE'?sports?.lastValidLive:scope==='GAME'&&selection.pair&&selection.pair.summary.match_id===selectedMatchId&&selection.pairStatus==='HELD'?{...sports.snapshot,games:[selection.pair.summary]}:undefined;
+    return P.calculate({...officialState.input,scope,selectedMatchId,projectionEnabled:selection.projectionEnabled!==false,live,lastValidLive});
+  }
+  return Object.freeze({official,liveSnapshot,pair,project});
+});
+</script>
+<script>/* 5C — request orchestration, independent of UI or transport. */
+(function(root,factory){
+  if(typeof module==='object'&&module.exports)module.exports=factory(require('./sync'));
+  else root.BetzGameCenterCoordinator=factory(root.BetzGameCenterSync);
+})(typeof globalThis!=='undefined'?globalThis:this,function(S){
+  'use strict';
+  const copy=o=>JSON.parse(JSON.stringify(o));
+  const should=(at,now,ms)=>at===null||now-at>=ms;
+  // 1. Build a bundle from a single immutable public commit; path selection is from the manifest.
+  // reader(commit,path,signal) must read that exact commit, not a mutable Pages URL.
+  async function loadOfficial({resolveCommit,readAtCommit,config,expected,observation,signal}){
+    const commit=await resolveCommit(signal);
+    if(!/^[a-f0-9]{40}$/.test(commit))throw Error('UNPINNED_COMMIT');
+    const get=path=>readAtCommit(commit,path,signal);
+    const runtime=await get('betz-read-runtime.json');
+    if(runtime.competition_id!==expected.competition_id||runtime.data_path!=='data/'+expected.competition_id+'/')throw Error('RUNTIME_IDENTITY');
+    const prefix=runtime.data_path, manifest=await get(prefix+'checkpoints.json');
+    const pid=expected.period_id;
+    const checkpoints=manifest.checkpoints;
+    const cp=checkpoints.find(x=>x.period_id===pid);
+    if(!cp||!manifest.calendar.some(x=>x.period_id===pid&&x.available))throw Error('CHECKPOINT_NOT_AVAILABLE');
+    const prev=checkpoints.find(x=>x.period_ordinal===cp.period_ordinal-1);
+    const pathFor=p=>{if(!/^(REG-(?:[1-9]|1[0-8])|WC|DIV|CC|SB)$/.test(p))throw Error('INVALID_PERIOD_ID');return prefix+'checkpoints/'+p+'/'};
+    const base=pathFor(pid);
+    const [details,context,leaderboard,periodResults,previousLeaderboard,settlements,pods]=await Promise.all([
+      get(base+'periods/'+pid+'/details.json'),get(base+'competition_context.json'),get(base+'leaderboard.json'),get(base+'period_results.json'),
+      prev?get(pathFor(prev.period_id)+'leaderboard.json'):Promise.resolve(null),
+      get(prefix+'period-settlements.json'),get(prefix+'pods.json')
+    ]);
+    if(settlements.competition_id!==expected.competition_id)throw Error('SETTLEMENT_IDENTITY');
+    const settlement=settlements.periods[pid];
+    return {source:{commit,observation},runtime,manifest,details,context,leaderboard,periodResults,previousLeaderboard,settlement,config,pods};
+  }
+  // 2. One active refresh, serialized. UI owns visibility/interval calls and navigation.
+  // No internal intervals, no hidden background network or persistent data.
+  function create({expected,readOfficial,readLive,readHistory,historical=false}){
+    let official=null,sports=null,pairs=new Map(),projections=new Map(),selection=null,pending=null,controller=null,epoch=0,obs=0,lastOfficial=null,lastLive=null;
+    let issue={official:null,sports:null,history:null},forceOfficial=true,forceLive=true;
+    const safeErr=e=>String(e?.message||'UNAVAILABLE').slice(0,120);
+    function select({scope,matchId=null,visible=true}){
+      if(!['GAME','TABLE'].includes(scope)||scope==='GAME'&&!expected.fixtures.some(f=>f.match_id===matchId))throw Error('INVALID_SELECTION');
+      if(selection&&(selection.scope!==scope||selection.matchId!==matchId||selection.visible!==visible)){
+        epoch++;controller?.abort();forceLive=true;forceOfficial=true;issue.history=null;
+      }
+      selection={scope,matchId,visible};return view();
+    }
+    function view(){
+      const sel=selection;
+      let pair=null,pairStatus=null,projection=null;
+      if(sel?.scope==='GAME'){
+        const prev=pairs.get(sel.matchId);
+        if(sports){const found=sports.snapshot.games.find(g=>g.match_id===sel.matchId);const ready=found?.data_quality==='OK'&&prev&&prev.history.revision===found.revision&&!issue.sports&&!issue.history;
+          pair=prev??null;pairStatus=ready?'OK':pair?'HELD':'UNAVAILABLE';}
+      }
+      let projectionStatus='UNAVAILABLE';
+      if(official&&sel){
+        const key=sel.scope+':'+(sel.matchId??'');
+        if(issue.official){projection=projections.get(key)??null;projectionStatus=projection?'HELD':'UNAVAILABLE';}
+        else{
+          const fresh=S.project(official,sports,{scope:sel.scope,selectedMatchId:sel.matchId,pair,pairStatus});
+          if(fresh.status==='OK'){projection=fresh;projections.set(key,fresh);projectionStatus=pairStatus==='HELD'||issue.sports?'HELD':'OK';}
+          else{projection=projections.get(key)??null;projectionStatus=projection?'HELD':'UNAVAILABLE';}
+        }
+      }
+      return copy({selection:sel,official:official?.source??null,summary:sports?.snapshot??null,pair,pairStatus,projection,projectionStatus,issue});
+    }
+    async function refresh(now,force=false){
+      if(!selection?.visible)return view();
+      if(pending)return pending;
+      if(!Number.isFinite(Date.parse(now)))throw Error('TIME_REQUIRED');
+      const ms=Date.parse(now),mine=epoch,sel=selection;
+      controller=new AbortController();const signal=controller.signal;
+      const isCurrent=()=>mine===epoch&&!signal.aborted;
+      const run=async()=>{
+        if(force||forceOfficial||(!historical&&should(lastOfficial,ms,60000))){
+          forceOfficial=false;lastOfficial=ms;
+          try{const bundle=await readOfficial(++obs,signal);if(isCurrent()){official=S.official(bundle,expected,official);issue.official=null;}}
+          catch(e){if(isCurrent())issue.official=safeErr(e);}
+        }
+        if(!isCurrent())return view();
+        if(force||forceLive||(!historical&&should(lastLive,ms,15000))){
+          forceLive=false;lastLive=ms;
+          try{const live=await readLive(signal);if(isCurrent()){
+            const next=S.liveSnapshot(live,expected,sports,now);
+            if(next.snapshot.games.some(g=>g.status==='FINAL'&&sports?.snapshot.games.find(p=>p.match_id===g.match_id)?.status!=='FINAL'))forceOfficial=true;
+            sports=next;issue.sports=null;}}
+          catch(e){if(isCurrent()){
+            issue.sports=safeErr(e);
+            if(sports){try{sports=S.liveSnapshot(sports.snapshot,expected,sports,now)}catch(_){}}
+          }}
+        }
+        if(!isCurrent())return view();
+        if(sel.scope==='GAME'&&sports){
+          const g=sports.snapshot.games.find(g=>g.match_id===sel.matchId),prev=pairs.get(sel.matchId);
+          if(g?.revision!==null&&g?.data_quality==='OK'&&(!prev||prev.history.revision!==g.revision)){
+            try{
+              // One attempt each refresh. Retrying waits for a later refresh; no request loop.
+              const history=await readHistory(sel.matchId,g.revision,signal);
+              if(isCurrent()){const result=S.pair(sports,history,sel.matchId,prev);if(result.status==='OK'){pairs.set(sel.matchId,result.pair);issue.history=null;}else issue.history=result.reason;}
+            }catch(e){if(isCurrent())issue.history=safeErr(e);}
+          }else if(prev&&g?.revision===prev.history.revision&&g.data_quality==='OK'){
+            const r=S.pair(sports,prev.history,sel.matchId,prev);if(r.status==='OK'){pairs.set(sel.matchId,r.pair);issue.history=null;}
+          }
+        }
+        return view();
+      };
+      pending=run().finally(()=>{pending=null;controller=null});
+      return pending;
+    }
+    function resume(){forceOfficial=true;forceLive=true;}
+    function stop(){epoch++;controller?.abort();selection=null;pairs.clear();projections.clear();official=null;sports=null;forceOfficial=true;forceLive=true;issue={official:null,sports:null,history:null};}
+    return Object.freeze({select,refresh,view,resume,stop});
+  }
+  return Object.freeze({loadOfficial,create});
+});
+</script>
+<script>/* 5D: pure presentation queue; no I/O and no scoring rules. */
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.BetzMotion=factory();})(typeof globalThis!=='undefined'?globalThis:this,function(){
+ 'use strict';
+ const durations=Object.freeze({INCOMPLETE:800,RUN:1200,COMPLETE:1200,PENALTY:1200,KICK:1500,SACK:1800,LONG:2000,FG:2500,TURNOVER:3500,TD:4000,DEF_TD:5000,SCORE:1200,UNKNOWN:1200,ADMIN:0});
+ const admin=p=>!p||p.animation==='ADMIN'||['COIN_TOSS','TIMEOUT','TWO_MINUTE_WARNING','END_PERIOD','END_HALF','END_REGULATION','END_GAME'].includes(p.kind);
+ const last=h=>h?.plays.filter(p=>!admin(p)).at(-1)??null;
+ const copy=x=>JSON.parse(JSON.stringify(x));
+ const swing=p=>p?.scoring?.type==='TOUCHDOWN'||!!p?.turnover||['RUSH_TD','PASS_TD','INTERCEPTION_TD','FUMBLE_TD'].includes(p?.kind);
+ function reversal(c){
+   if((!c.before||admin(c.before))&&(!c.after||admin(c.after)))return false;
+   if(c.type==='REVERSAL'||c.type==='REMOVED')return true;
+   const x=c.before,y=c.after;
+   return c.type==='CORRECTION'&&x&&y&&(x.ruling!==y.ruling&&['NO_PLAY','REVERSED'].includes(y.ruling)||
+     JSON.stringify(x.scoring)!==JSON.stringify(y.scoring)&&!!x.scoring||
+     JSON.stringify(x.turnover)!==JSON.stringify(y.turnover)&&!!x.turnover);
+ }
+ function delay(item){return item.type==='CORRECTION'?(swing(item.correction.before)?3500:2500):durations[item.play.animation]??1200;}
+ function create({onFrame,onIdle,schedule=(fn,ms)=>setTimeout(fn,ms),cancel=id=>clearTimeout(id),reduced=()=>false}){
+   let pair=null,pending=[],timer=null,active=null,frontier=-1,known=new Set(),lastRevision=0,epoch=0;
+   function halt(){epoch++;if(timer!==null)cancel(timer);timer=null;active=null;pending=[]}
+   function reset(next){halt();pair=next?copy(next):null;known=new Set(pair?.history.plays.map(p=>p.play_id)||[]);frontier=Math.max(-1,...(pair?.history.plays.map(p=>p.sequence)||[]));lastRevision=pair?.history.revision||0;onIdle(pair,last(pair?.history));}
+   function idle(){active=null;timer=null;onIdle(pair,last(pair?.history));}
+   function run(){
+     if(active||!pair)return;
+     if(!pending.length){idle();return;}
+     const item=pending.shift();active=item;const h=pair.history;
+     if(item.type==='PLAY')frontier=Math.max(frontier,item.play.sequence);
+     else frontier=Math.max(frontier,item.correction.after?.sequence??item.correction.before?.sequence??-1);
+     const current=h.plays.filter(p=>p.sequence<=frontier);
+     const score=current.at(-1)?.score_after??null;
+     // First capture of an annulled event cannot celebrate the superseded event.
+     const frame={...item,pair,frontier,score,lastSport:current.filter(p=>!admin(p)).at(-1)??null,duration:delay(item)};
+     onFrame(frame);
+     const e=epoch;
+     timer=schedule(()=>{if(e!==epoch)return;active=null;timer=null;run();},reduced()?0:frame.duration);
+   }
+   function accept(next){
+     if(!next)return;
+     if(!pair||pair.history.match_id!==next.history.match_id){reset(next);return;}
+     if(next.history.revision<lastRevision)return;
+     if(next.history.revision===lastRevision){pair=copy(next);if(!active&&!pending.length)idle();return;}
+     const nextHistory=next.history,by=new Map(nextHistory.plays.map(p=>[p.play_id,p])),changes=nextHistory.corrections.filter(c=>c.revision>lastRevision&&c.revision<=nextHistory.revision);
+     const maxKnown=Math.max(-1,...pair.history.plays.map(p=>p.sequence));
+     const changedBy=new Map();
+     for(const c of changes)if(reversal(c))changedBy.set(c.play_id,c);
+     // Revise a not-yet-displayed event in place. Do not play its old celebration.
+     const queued=new Set();
+     pending=pending.flatMap(item=>{
+       const id=item.type==='PLAY'?item.play.play_id:item.correction.play_id;queued.add(id);
+       const c=changedBy.get(id),p=by.get(id);
+       if(c)return [{type:'CORRECTION',correction:c,play:p??null}];
+       if(item.type==='CORRECTION')return [{...item,play:p??null}];
+       return p&&!admin(p)?[{type:'PLAY',play:p}]:[];
+     });
+     // An already-displayed/active material reversal is a distinct event, once.
+     for(const c of changedBy.values())if(known.has(c.play_id)&&!queued.has(c.play_id)){
+       const seq=c.after?.sequence??c.before?.sequence;
+       if(seq<=frontier||active?.play?.play_id===c.play_id)pending.push({type:'CORRECTION',correction:c,play:by.get(c.play_id)??null});
+     }
+     // New events append in chronological order. Late historical inserts update history, not fresh animation.
+     for(const p of nextHistory.plays){
+       if(!known.has(p.play_id)&&p.sequence>maxKnown&&!admin(p)){
+         const c=changedBy.get(p.play_id);
+         pending.push(c?{type:'CORRECTION',correction:c,play:p}:{type:'PLAY',play:p});
+       }
+       known.add(p.play_id);
+     }
+     pair=copy(next);lastRevision=nextHistory.revision;run();
+   }
+   return Object.freeze({reset,accept,stop:halt,busy:()=>!!active||pending.length>0,revision:()=>lastRevision});
+ }
+ return Object.freeze({durations,admin,last,reversal,delay,create});
+});
+</script>
+<script>/* 5D evidence-only view helpers. Game clock and positions are never fabricated. */
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.BetzPresent=factory();})(typeof globalThis!=='undefined'?globalThis:this,function(){
+ 'use strict';
+ const valid=n=>Number.isFinite(n),yard=p=>p&&valid(p.yard_line)&&p.yard_line>=0&&p.yard_line<=100?p.yard_line:null;
+ const fmt=n=>valid(n)?String(n):'—',clock=n=>valid(n)&&n>=0?Math.floor(n/60)+':'+String(n%60).padStart(2,'0'):'—';
+ const label=(x,f)=>!valid(x)?'—':x===50?'50':x<50?f.home_team_id+' '+x:f.away_team_id+' '+(100-x);
+ const direction=(t,f)=>t===f.home_team_id?1:t===f.away_team_id?-1:null;
+ const colorMap={ARI:'#97233f',ATL:'#a71930',BAL:'#57308b',BUF:'#0052a5',CAR:'#0085ca',CHI:'#a94721',CIN:'#bb4310',CLE:'#994321',DAL:'#286091',DEN:'#b84c12',DET:'#006da9',GB:'#27583d',HOU:'#236078',IND:'#164c9b',JAX:'#007985',KC:'#b72038',LAC:'#0080c6',LAR:'#3156af',LV:'#52616a',MIA:'#008c91',MIN:'#56308b',NE:'#24466f',NO:'#8a713b',NYG:'#2853a2',NYJ:'#23684b',PHI:'#006b71',PIT:'#897016',SEA:'#315374',SF:'#a92236',TB:'#b52e35',TEN:'#325f8c',WSH:'#80353e'};
+ const color=t=>colorMap[t]||'#526575';
+ const kinds={RUSH:'Carrera',PASS_COMPLETE:'Pase completo',PASS_INCOMPLETE:'Pase incompleto',SACK:'Sack',PUNT:'Punt',KICKOFF:'Kickoff',FIELD_GOAL_GOOD:'Field goal · GOOD',FIELD_GOAL_MISSED:'Field goal · MISSED',FIELD_GOAL_BLOCKED:'Field goal · BLOCKED',RUSH_TD:'Rushing touchdown',PASS_TD:'Passing touchdown',INTERCEPTION:'Intercepción',INTERCEPTION_TD:'Pick six',FUMBLE_TD:'Fumble · touchdown',FUMBLE_OWN:'Fumble · recupera ataque',FUMBLE_LOST:'Fumble · pérdida',PENALTY:'Castigo',SAFETY:'Safety',EXTRA_POINT:'Punto extra',TWO_POINT:'Conversión de dos',UNKNOWN:'Jugada'};
+ function frame(play,drive,f,corr=null){
+   const p=play||{},start=yard(p.start),end=yard(p.end),snap=yard(p.next_snap),landing=yard(p.kick?.landing),inter=yard(p.turnover?.spot);
+   const offense=p.offense_team_id??drive?.team_id??null,poss=p.next_possession_team_id??null,team=p.scoring?.team_id??p.turnover?.to_team_id??offense;
+   const dir=direction(offense,f),target=snap!==null&&direction(poss,f)!==null&&valid(p.next_snap.distance)?Math.max(0,Math.min(100,snap+direction(poss,f)*p.next_snap.distance)):null;
+   const td=p.scoring?.type==='TOUCHDOWN'&&['VALID','REVERSED'].includes(p.ruling)&&valid(p.scoring.points)&&p.scoring.points>0;
+   const fg=p.kind?.startsWith('FIELD_GOAL_');
+   const special=td||fg||!!p.turnover;
+   const corrected=!!corr||p.ruling==='NO_PLAY'||p.ruling==='REVERSED'&&!td;
+   const kick=['PUNT','KICKOFF'].includes(p.kind);
+   const movement=!corrected&&start!==null&&end!==null&&!kick&&!fg;
+   return {title:corr?(corr.type==='REMOVED'?'Jugada anulada':'Revisión · jugada corregida'):kinds[p.kind]||'Jugada',offense,poss,team,dir,start,end,snap,landing,inter,target,
+     driveStart:yard(drive?.start),td,fg,special,corrected,kick,movement,kind:p.kind??'',yards:p.yards||{},score:p.scoring??null,turnover:p.turnover??null,kickInfo:p.kick??null,penalty:p.penalty??null,down:p.next_snap?.down??null,distance:p.next_snap?.distance??null,
+     body:p.text_en??'Descripción no disponible',origin:label(yard(drive?.start),f),ball:label(snap,f),targetLabel:label(target,f),startLabel:label(start,f),landingLabel:label(landing,f),interLabel:label(inter,f)};
+ }
+ function partialDrive(d,history,frontier){
+   if(!d)return null;const by=new Map(history.plays.map(p=>[p.play_id,p])),members=d.play_ids.map(id=>by.get(id)).filter(Boolean),visible=members.filter(p=>p.sequence<=frontier);
+   if(visible.length===members.length)return d;
+   // Do not leak future drive data into the playback; partial statistical boundaries are not certified.
+   return {...d,play_ids:visible.map(p=>p.play_id),net_yards:null,duration_sec:null,play_count:visible.some(p=>p.counts_as_play===null)?null:visible.filter(p=>p.counts_as_play===true).length,quality:'INCOMPLETE',end:null,result:'IN_PROGRESS'};
+ }
+ function boxScores(history,frontier){
+   const ps=history.plays.filter(p=>p.sequence<=frontier&&p.score_after&&valid(p.score_after.home)&&valid(p.score_after.away));let h=0,a=0;
+   const periods=[...new Set(ps.map(p=>p.period))].sort((a,b)=>a-b);
+   return periods.map(period=>{const s=ps.filter(p=>p.period===period).at(-1).score_after,r={period,home:s.home-h,away:s.away-a};h=s.home;a=s.away;return r});
+ }
+ function teamForm(matches,team,kickoff){
+   if(!kickoff||!Number.isFinite(Date.parse(kickoff)))return null;
+   const prior=matches.filter(m=>[m.home_team?.id,m.away_team?.id].includes(team)&&Date.parse(m.kickoff_at??m.kickoff)<Date.parse(kickoff)&&Number.isInteger(m.home_score)&&Number.isInteger(m.away_score))
+      .sort((a,b)=>Date.parse(a.kickoff_at??a.kickoff)-Date.parse(b.kickoff_at??b.kickoff));
+   if(!prior.length)return null;
+   const outcomes=prior.map(m=>m.home_score===m.away_score?'E':(m.home_score>m.away_score)===(m.home_team.id===team)?'G':'P');
+   const counts=['G','P','E'].map(k=>outcomes.filter(x=>x===k).length),last=outcomes.at(-1);let streak=0;for(let i=outcomes.length-1;i>=0&&outcomes[i]===last;i--)streak++;
+   return {record:counts[0]+'–'+counts[1]+(counts[2]?'–'+counts[2]:''),lastFive:outcomes.slice(-5),streak:streak+last};
+ }
+ return Object.freeze({fmt,clock,yard,label,direction,color,frame,partialDrive,boxScores,teamForm});
+});
+</script>
+<script>/* 5D LAB viewer. Source is injected, never fetches provider or writes official data. */
+(function(root){
+ 'use strict';
+ const M=root.BetzMotion,V=root.BetzPresent,P=root.BetzGameCenterProjection,R=root.BetzGameCenterReference,S=root.BetzGameCenterSync,C=root.BetzGameCenterCoordinator;
+ const $=id=>document.getElementById(id),txt=(id,v)=>{const e=$(id),s=String(v??'—');if(e.textContent!==s)e.textContent=s;},show=(id,on)=>{$(id).hidden=!on},pressed=(id,v)=>{$(id).setAttribute('aria-pressed',String(!!v));$(id).classList.toggle('on',!!v)},el=(tag,t,cls)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=String(t);if(cls)e.className=cls;return e;};
+ const svg=(tag,attrs={})=>{const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));return e;};
+ const time=()=>new Date().toISOString();
+ function mount({expected,source,viewerId=null,metadata={},modeLabel='',now=time,initialMatchId=null,sportsEnabled=true}){
+  if(!expected?.fixtures?.length||!source?.readOfficial||!source?.readLive||!source?.readHistory)throw Error('SOURCE_REQUIRED');
+  const byId=new Map(expected.fixtures.map(f=>[f.match_id,f])), sig=new Map(),candidates=new Map();
+  let previous=null;
+  let match=byId.has(initialMatchId)?initialMatchId:expected.fixtures[0].match_id,user=viewerId,tab='GAME',scope='ACUMULADA',tableScope='period',projected=sportsEnabled,official=null,bundle=null,view=null,frame=null,gamePair=null,gameProjection=null,queueReady=false,replay=false,replayId=null,detailId=null,profileId=null,stopped=false,refreshing=false,refreshAgain=false,visible=!document.hidden,fieldKey=null,tableOrderKey=null;
+  const reduced=()=>root.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const names=new Map(),name=id=>names.get(id)||id||'—';
+  const f=()=>byId.get(match),context=()=>official?.input.context.matches.find(x=>x.match_id===match),matchDetail=()=>official?.input.details.period.matches.find(x=>x.match_id===match);
+  function region(id,key,build){
+    const e=$(id),s=JSON.stringify(key);if(sig.get(id)===s)return;
+    // Preserve focus by semantic data key and leave enclosing details/dialogs intact.
+    const focus=e.contains(document.activeElement)?document.activeElement.dataset.focusKey:null;
+    e.replaceChildren(...build());sig.set(id,s);
+    if(focus){const k=[...e.querySelectorAll('[data-focus-key]')].find(n=>n.dataset.focusKey===focus);k?.focus({preventScroll:true});}
+  }
+  function options(id,rows,selected){region(id,rows,()=>rows.map(([value,label])=>{let o=el('option',label);o.value=value;return o}));if($(id).value!==String(selected??''))$(id).value=selected??'';}
+  function selectedSummary(){return frame?.summary??gamePair?.summary??view?.summary?.games.find(g=>g.match_id===match)??null;}
+  function teamName(id){return metadata.teams?.[id]?.name??id;}
+  function fixtureOptions(){return expected.fixtures.map(f=>{const g=view?.summary?.games.find(g=>g.match_id===f.match_id),s=g?.score;return [f.match_id,f.away_team_id+' @ '+f.home_team_id+(s?.home!==null&&s?.home!==undefined?' · '+s.away+'–'+s.home:'')];});}
+  function commitOfficial(v){
+    if(v.official&&v.official.observation!==official?.source.observation){
+      const b=candidates.get(v.official.observation);
+      if(b&&b.source.commit===v.official.commit){official=S.official(b,expected,official);bundle=b;
+        for(const r of official.input.leaderboard.leaderboard)names.set(r.user_id,metadata.players?.[r.user_id]?.display_name??r.display_name??r.user_id);
+        if(user&&!names.has(user))user=null;
+      }
+    }
+    for(const k of candidates.keys())if(k<(v.official?.observation??0))candidates.delete(k);
+  }
+  const coord=C.create({expected,readOfficial:async(obs,signal)=>{try{const b=await source.readOfficial(obs,signal);if(!signal.aborted){previous=null;candidates.set(obs,b);}return b;}
+    catch(e){if(!official&&!signal.aborted&&e.message==='CHECKPOINT_NOT_AVAILABLE'&&source.readPrevious){
+      try{const prior=await source.readPrevious(signal);if(!signal.aborted){const first=!previous;previous=prior;if(first){tableScope='accumulated';for(const r of prior.rows)names.set(r.user_id,r.display_name||r.user_id);}}}catch(_){}
+    }throw e;}},readLive:source.readLive,readHistory:source.readHistory});
+  function gameCalc(){
+    if(!official||!view)return null;
+    if(view.issue.official&&gameProjection)return gameProjection;
+    const g=frame?.summary??gamePair?.summary??null;
+    const result=P.calculate({...official.input,scope:'GAME',selectedMatchId:match,projectionEnabled:true,live:g?{...view.summary,games:[g]}:undefined,lastValidLive:!frame&&gamePair?{...view.summary,games:[gamePair.summary]}:undefined});
+    return result.status==='OK'?result:null;
+  }
+  function officialScore(g){
+    const d=matchDetail();
+    return Number.isInteger(d?.home_score)&&Number.isInteger(d?.away_score)?{home:d.home_score,away:d.away_score}:g?.score??{home:null,away:null};
+  }
+  function setFrame(item){
+    const p=item.play??item.lastSport,summary={...item.pair.summary,score:item.score??item.pair.summary.score,period:p?.period??item.pair.summary.period,clock_sec:p?.clock_sec??item.pair.summary.clock_sec,period_scores:V.boxScores(item.pair.history,item.frontier),status:'LIVE',possession_team_id:p?.next_possession_team_id??null};
+    frame={summary,play:p,frontier:item.frontier,correction:item.type==='CORRECTION'?item.correction:null,duration:item.duration,animate:true};gamePair=item.pair;renderGame(true);
+  }
+  function finish(pair,last){
+    gamePair=pair;frame=pair?{summary:pair.summary,play:last,frontier:Infinity,correction:null,animate:false}:null;renderGame(false);
+  }
+  const motion=M.create({onFrame:setFrame,onIdle:finish,reduced});
+  for(let n=10;n<=90;n+=10){let e=el('span',Math.min(n,100-n),'num');e.style.left=n+'%';$('turf').append(e);}
+  function freshness(){
+    const g=view?.summary?.games.find(g=>g.match_id===match),issues=view?.issue||{},quality=tab==='GAME'&&g?.data_quality!=='OK'?g?.data_quality:null;
+    let message=modeLabel?modeLabel+' · ':'';
+    if(!official&&previous)message+='Base oficial · cierre '+previous.period_id+' · esperando primer freeze';
+    else if(issues.official||!official)message+='Base competitiva no disponible';
+    else if(issues.sports||issues.history||quality)message+='Datos deportivos retenidos / no disponibles';
+    else message+='Jornada '+expected.period_id.replace('REG-','');
+    if(g?.last_success_at&&tab==='GAME')message+=' · actualización '+new Intl.DateTimeFormat('es-MX',{hour:'2-digit',minute:'2-digit',second:'2-digit',timeZone:'America/Monterrey',hour12:false}).format(new Date(g.last_success_at));
+    txt('freshness',message);
+  }
+  function common(){
+    options('match',fixtureOptions(),match);options('user',[['','Selecciona jugador'],...Array.from(names.keys(),id=>[id,name(id)+(id===viewerId?' · tú':'')])],user);
+    freshness();show('game',tab==='GAME');show('table',tab==='TABLE');pressed('gamebtn',tab==='GAME');pressed('tablebtn',tab==='TABLE');
+  }
+  function renderScore(g){
+    const fix=f(),s=officialScore(g),d=matchDetail();document.body.style.setProperty('--home',V.color(fix.home_team_id));document.body.style.setProperty('--away',V.color(fix.away_team_id));
+    for(const [side,id] of [['away',fix.away_team_id],['home',fix.home_team_id]]){txt(side+'Btn',id);txt(side+'Name',teamName(id));txt(side+'Score',V.fmt(s[side]));}
+    const officialEnd=Number.isInteger(d?.home_score)&&Number.isInteger(d?.away_score);
+    const status=officialEnd?'Final oficial':g?.status==='LIVE'?'En vivo':g?.status==='HALFTIME'?'Medio tiempo':g?.status==='FINAL'?'Final deportivo':g?.status==='DELAYED'?'Retrasado':g?.status==='PRE_GAME'?(d?'Picks cerrados':'Previo'):!g&&d?'Picks cerrados':'No disponible';
+    txt('status',status);txt('clock',officialEnd||g?.status==='FINAL'?(Number.isInteger(s.home)&&Number.isInteger(s.away)?s.home===s.away?'Empate':'Ganó '+(s.home>s.away?fix.home_team_id:fix.away_team_id):'Final'):g?.period?' '+(g.period>4?'OT '+(g.period-4):'Q'+g.period)+' · '+V.clock(g.clock_sec):'Jornada '+expected.period_id.replace('REG-',''));txt('gameLabel',fix.away_team_id+' @ '+fix.home_team_id);
+    const rawSplits=officialEnd&&Array.isArray(d.period_scores)?d.period_scores.map(q=>({period:q.period,home:q.home_score,away:q.away_score})):g?.period_scores||[];
+    const qs=Array.from({length:Math.max(4,...rawSplits.map(p=>p.period||0))},(_,i)=>i+1);
+    show('boxscore',!!(rawSplits.length||officialEnd||g?.status==='LIVE'||g?.status==='FINAL'));
+    region('splits',[qs,rawSplits,s,fix.match_id,g?.period],()=>{
+      const head=el('thead'),tr=el('tr');for(const t of ['Equipo',...qs.map(q=>q>4?'OT'+(q-4):'Q'+q),'Total'])tr.append(el('th',t));head.append(tr);const body=el('tbody');
+      for(const [side,id] of [['away',fix.away_team_id],['home',fix.home_team_id]]){const row=el('tr');row.append(el('th',id));for(const q of qs)row.append(el('td',V.fmt(rawSplits.find(p=>p.period===q)?.[side]),g?.period===q?'now':''));row.append(el('td',V.fmt(s[side])));body.append(row);}return [head,body];
+    });
+    for(const [side,id] of [['away',fix.away_team_id],['home',fix.home_team_id]]){
+      const state=V.teamForm(official?.input.context.matches||[],id,context()?.kickoff??context()?.kickoff_at);
+      txt(side+'Record',state?.record??'—');txt(side+'Streak',state?.streak??'—');
+      region(side+'Form',state?.lastFive??null,()=>state?state.lastFive.map(k=>{let n=el('span',undefined,k==='P'?'lost':k==='E'?'tied':'');n.title=k==='G'?'Victoria':k==='P'?'Derrota':'Empate';n.setAttribute('aria-label',n.title);return n}):[el('small','No disponible')]);
+    }
+  }
+  function pickText(p){if(!p)return 'No publicado';if(!p.answered)return 'Sin pick';if(p.tied)return 'Empate';if(p.correct===null)return 'Confirmado';if(p.status==='OFFICIAL')return p.correct?'Acierto':'Fallo';return p.correct?'Acertando':'Fallando';}
+  function forecast(p){const d=el('div',undefined,'forecast');if(!p?.lock||!Number.isInteger(p.predicted_away_score)||!Number.isInteger(p.predicted_home_score))return d;d.append(el('span',p.predicted_away_score,p.away_exact?'exact':''),el('span','–'),el('span',p.predicted_home_score,p.home_exact?'exact':''),el('small',p.total_distance===null?'Distancia —':'Distancia '+p.total_distance+' pts'));return d;}
+  function person(id){const b=el('button',name(id)+(id===viewerId?' · tú':''),'person');b.type='button';b.dataset.focusKey='person:'+id;b.onclick=()=>openProfile(id);return b;}
+  function projectionForGame(){const p=gameCalc();if(p)gameProjection=p;return gameProjection;}
+  function renderPick(p){
+    const pick=p?.players.find(x=>x.user_id===user)?.match_states[match]??null;
+    txt('whose',!user?'Pronóstico':user===viewerId?'Tu pronóstico':'Pronóstico de '+name(user));txt('lock',pick?.lock?'⌖ FIJADO':'');$('pick').classList.toggle('locked',!!pick?.lock);txt('team',pick?.answered?pick.selected_team_id:pick?.answered===false?'Sin pick':'—');txt('hit',pickText(pick)+(pick?.points!==null&&pick?.points!==undefined?' · '+pick.points+' pts':''));$('hit').className=pick?.correct===true?'win':pick?.correct===false&&!pick.tied?'loss':'';
+    region('fixedrow',pick,()=>[forecast(pick)]);show('fixedrow',!!pick?.lock);txt('legend','Fijados en orden '+f().away_team_id+' – '+f().home_team_id+' · Distancia al total de puntos');
+  }
+  function bar(id,a,b,first,second){
+    const buildSide=(x,c)=>{const s=el('span');s.style.borderColor=c;const inner=el('span');inner.append(el('b',x[0]),el('small',x[1]));s.append(inner,el('i','⌄'));return s;};
+    const left=buildSide(a,first),right=buildSide(b,second);
+    return [left,right];
+  }
+  function voteData(p){
+    const d=matchDetail(),c=bundle?.consensus;
+    if(!d||!c||c.competition_id!==expected.competition_id)return null;
+    const period=c.periods?.[expected.period_id],rec=period?.matches?.find(m=>m.match_id===match);
+    if(!rec||period.cursor!==official.input.details.cursor||!Array.isArray(rec.distribution)||rec.distribution.length!==2)return null;
+    const ids=[f().away_team_id,f().home_team_id],lists=ids.map(t=>d.picks.filter(x=>x.answered===true&&x.selected_team_id===t));
+    const count=lists.reduce((s,l)=>s+l.length,0);
+    if(rec.valid_predictions!==count||!ids.every((t,i)=>rec.distribution.some(x=>x.team_id===t&&x.prediction_count===lists[i].length&&(!count||Math.abs(x.prediction_rate-lists[i].length/count)<.00001))))return null;
+    return {ids,lists,count,rec};
+  }
+  // The visible headline is GAME-only. The other-games panel is a separate, contextual TABLE comparison.
+  const activeStatus=g=>['LIVE','HALFTIME'].includes(g?.status);
+  const hasOfficialResult=id=>{const d=official?.input.details.period.matches.find(x=>x.match_id===id);return Number.isInteger(d?.home_score)&&Number.isInteger(d?.away_score);};
+  function activeGames(){return (view?.summary?.games??[]).filter(g=>activeStatus(g)&&!hasOfficialResult(g.match_id));}
+  function allProjection(){
+    if(!official||!view?.summary||view.issue.official)return null;
+    // The selected game's animation frontier is used also in this comparison, so both cards share the same baseline.
+    const paired=frame?.summary??gamePair?.summary??null;
+    const games=view.summary.games.flatMap(x=>x.match_id===match?(paired?[paired]:[]):[x]);
+    const live={...view.summary,games};
+    const calc=(without=null)=>P.calculate({...official.input,scope:'TABLE',projectionEnabled:true,live:{...live,games:games.filter(x=>x.match_id!==without)}});
+    const p=calc();return p.status==='OK'?{p,calc,games}:null;
+  }
+  const rank=(p,k,mode='projected')=>p?.tables?.[mode+'_'+k]?.find(r=>r.user_id===user);
+  function movement(n){return n>0?'up':n<0?'down':'flat'}
+  function movementLabel(n){return !Number.isFinite(n)?'—':n>0?'↑ '+n:n<0?'↓ '+Math.abs(n):'Sin cambio'}
+  function dot(t){const d=el('span',undefined,'team-dot');d.style.background=V.color(t);return d;}
+  function headlineAvailable(p){
+    if(!p||!user)return false;
+    if(hasOfficialResult(match))return true;
+    const g=selectedSummary();
+    if(g?.status==='PRE_GAME')return true;
+    return !!(gamePair?.history&&p.evaluated_match_ids.includes(match));
+  }
+  function renderProjection(p){
+    const available=headlineAvailable(p);
+    txt('projTitle',user===viewerId?'Tu proyección':user?'Proyección de '+name(user):'Proyección');
+    const held=!!(view?.issue?.official||view?.issue?.sports||view?.issue?.history||selectedSummary()?.data_quality&&selectedSummary().data_quality!=='OK');
+    txt('projStatus',p?.complete?'Cierre oficial':!available?'Pendiente de datos':held?'Este partido · retenida':'Solo este partido');
+    // Both views come from the same selected-game projection; no duplicated calculation.
+    const baseline=!official&&previous?previous.rows.find(r=>r.user_id===user):null;
+    if(baseline)txt('projStatus','Base oficial · cierre '+previous.period_id+' · sin proyección');
+    const compactRank=k=>{const r=available?rank(p,k):null;return r?'#'+r.rank:k==='accumulated'&&baseline?'#'+baseline.rank:'—';};
+    txt('compactPeriod',compactRank('period'));txt('compactAccumulated',compactRank('accumulated'));
+    region('projStats',[user,available,p?.tables,p?.complete,metadata.podiumCount,baseline],()=>['period','accumulated'].map((k,i)=>{
+      const n=available?rank(p,k):null,o=rank(p,k,'official'),d=el('div',undefined,'proj-stat'),rs=p?.tables?.['projected_'+k]??[];
+      d.append(el('small',i?'Acumulado':'Jornada'),el('strong',n?'#'+n.rank:i&&baseline?'#'+baseline.rank:'—','place'),el('small',n?n.points+(p?.complete?' pts oficiales':' pts proyectados'):i&&baseline?baseline.total_points+' pts oficiales · '+previous.period_id:'No disponible'));
+      if(n&&o){const delta=o.rank-n.rank;d.append(el('span',movementLabel(delta)+(Math.abs(delta)===1?' lugar':delta?' lugares':'')+' · oficial #'+o.rank,'movement '+movement(delta)));}
+      else if(o)d.append(el('small','Oficial #'+o.rank));
+      if(n&&i===0&&rs.length){const dist=rs[0].points-n.points;d.append(el('small',dist>0?'A '+dist+' '+(dist===1?'punto':'puntos')+' del líder':'En nivel del líder','goal'+(dist===0?' in-range':'')));}
+      if(n&&i===1&&Number.isSafeInteger(metadata.podiumCount)&&metadata.podiumCount>0&&rs.length>=metadata.podiumCount){
+        const cut=rs[metadata.podiumCount-1].points,dist=cut-n.points;
+        d.append(el('small',dist>0?'A '+dist+' '+(dist===1?'punto':'puntos')+' del podio':'En rango de podio por puntos','goal'+(dist<=0?' in-range':'')));
+      }
+      return d;
+    }));
+  }
+  function renderOtherImpact(p){
+    const active=activeGames(),others=active.filter(g=>g.match_id!==match),section=$('otherImpact');
+    if(active.length<2||!others.length||p?.complete){
+      show('otherImpact',false);if(section.open)section.open=false;
+      region('impactCards',[],()=>[]);txt('otherImpactLabel','');txt('otherImpactSummary','');txt('impactNote','');return;
+    }
+    show('otherImpact',true);
+    txt('otherImpactLabel',others.length===1?'Otro juego en curso':others.length+' otros juegos en curso');
+    const global=headlineAvailable(p)?allProjection():null;
+    const comparable=global&&user&&['period','accumulated'].every(k=>rank(p,k)&&rank(global.p,k));
+    const partial=!!(view?.issue?.sports||view?.issue?.history||active.some(g=>g.data_quality!=='OK'||!global?.p?.evaluated_match_ids.includes(g.match_id)));
+    // Compare all eligible current evidence with the selected-only GAME headline, never sum rank movements.
+    if(comparable){
+      const label=(k,short)=>{const a=rank(global.p,k),delta=rank(p,k).rank-a.rank;return short+' #'+a.rank+(delta?' '+movementLabel(delta):'');};
+      txt('otherImpactSummary',(partial?'Parcial · ':'')+'Con todos: '+label('period','J')+' · '+label('accumulated','A'));
+    }else txt('otherImpactSummary','Ver impacto · datos no disponibles');
+    // Keep the list closed by default; defer all marginal calculations until requested.
+    if(!section.open){region('impactCards',[],()=>[]);txt('impactNote','');return;}
+    const data=others.map(g=>{
+      const id=g.match_id,fixture=byId.get(id),own=global?.p?.players.find(x=>x.user_id===user)?.match_states[id];
+      const evaluated=!!(comparable&&g.data_quality==='OK'&&global.p.evaluated_match_ids.includes(id)&&!global.p.credited_match_ids.includes(id));
+      const without=evaluated?global.calc(id):null;
+      const delta=k=>{const a=rank(global?.p,k),b=rank(without,k);return without?.status==='OK'&&a&&b?b.rank-a.rank:null};
+      return {id,fixture,score:g.score,period:delta('period'),accumulated:delta('accumulated'),points:evaluated?own?.points??null:null,available:!!(without?.status==='OK')};
+    });
+    data.sort((a,b)=>Number(b.available)-Number(a.available)||Math.abs(b.accumulated??0)+Math.abs(b.period??0)-Math.abs(a.accumulated??0)-Math.abs(a.period??0)||a.id.localeCompare(b.id));
+    region('impactCards',[data,user],()=>data.map(x=>{
+      const btn=el('button',undefined,'impact-card'),left=el('div'),right=el('div',undefined,'delta'),label=el('div',undefined,'matchname');
+      btn.type='button';btn.dataset.focusKey='impact:'+x.id;
+      label.append(dot(x.fixture.away_team_id),el('span',x.fixture.away_team_id+' '+V.fmt(x.score?.away)+'–'+V.fmt(x.score?.home)+' '+x.fixture.home_team_id),dot(x.fixture.home_team_id));
+      const sub=x.available?(x.points===null?'Sin pick publicado':x.points===0?'0 pts provisionales':x.points+' '+(x.points===1?'pt provisional':'pts provisionales')):'Impacto no disponible';
+      left.append(label,el('small',sub+' · Ver partido'));
+      right.append(el('div','J '+movementLabel(x.period),'delta '+movement(x.period)),el('div','A '+movementLabel(x.accumulated),'delta '+movement(x.accumulated)));
+      btn.append(left,right);btn.onclick=()=>selectTab('GAME',x.id);return btn;
+    }));
+    txt('impactNote','J = Jornada · A = Acumulado. Cada posición compara la proyección conjunta con y sin ese juego; no se suman. Los puntos oficiales siempre se conservan.');
+  }
+  function renderConsensus(p,g,z){
+    const x=voteData(p);
+    if(!x){txt('cons','No disponible');region('voterBtn',['unavailable'],()=>[el('small','Sin consenso publicado')]);$('voterBtn').disabled=true;show('votes',false);return;}
+    const {ids,lists,count,rec}=x,s=officialScore(g),lead=Number.isInteger(s.home)&&Number.isInteger(s.away)?s.home===s.away?null:s.home>s.away?ids[1]:ids[0]:null;
+    const final=Number.isInteger(matchDetail()?.home_score)||g?.status==='FINAL';
+    const note=rec.has_majority?lead?lead===rec.consensus_team_id?'Consenso '+(final?'acertó':'acertando'):'Minoría '+(final?'ganó':'en ventaja'):'Favorito '+rec.consensus_team_id:'Sin mayoría';
+    txt('cons',note);$('voterBtn').disabled=false;
+    const selected=lists.findIndex(l=>l.some(i=>i.user_id===user)),direct=new Set(z?.members?.map(m=>m.user_id)??[]);
+    region('voterBtn',[ids,lists.map(l=>l.length),count,selected],()=>{
+      const sides=el('div',undefined,'consensus-sides'),track=el('div',undefined,'consensus-track'),foot=el('div',undefined,'consensus-foot');
+      ids.forEach((t,i)=>{const side=el('div'),lbl=el('div',undefined,'consensus-team'),rate=count?lists[i].length/count*100:0,segment=el('i');
+        lbl.append(dot(t),el('span',t+(i===selected?(user===viewerId?' · Tu pick':' · Pick de '+name(user)):'')));side.append(lbl,el('strong',count?new Intl.NumberFormat('es-MX',{maximumFractionDigits:1}).format(rate)+'%':'—','consensus-pct'),el('small',lists[i].length+' picks'));sides.append(side);
+        segment.style.flex=String(rate);segment.style.background=V.color(t);track.append(segment);});
+      foot.append(el('span',selected>=0&&count?(user===viewerId?'Coincides con ':'Coincide con ')+new Intl.NumberFormat('es-MX',{maximumFractionDigits:1}).format(lists[selected].length/count*100)+'%':'Detalle de pronósticos'),el('b','Picks ⌄'));return [sides,track,foot];
+    });
+    region('votes',[lists.map(l=>l.map(x=>x.user_id)),user,[...direct]],()=>{
+      const cols=lists.map((l,i)=>{const box=el('div',undefined,'vote-col'),chips=el('div',undefined,'vote-chips');box.append(el('h4',ids[i]+' · '+l.length+' jugadores'));
+        for(const x of l){const b=person(x.user_id);if(direct.has(x.user_id))b.classList.add('direct');if(x.user_id===user)b.classList.add('own');chips.append(b);}box.append(chips);return box;});
+      return direct.size?[...cols,el('span','Acento turquesa: rival de la zona competitiva.','vote-key')]:cols;
+    });show('votes',$('voterBtn').getAttribute('aria-expanded')==='true');
+  }
+  function renderZone(p){
+    const b=official?.input,ctx=context();let z=null;
+    if(p&&b&&user){const ref=R.choose({scope,periodId:expected.period_id,previousPeriodId:official.priorPeriodId,day:R.sportsDay(ctx?.kickoff??ctx?.kickoff_at),userId:user,leaderboard:b.leaderboard,previousLeaderboard:b.previousLeaderboard});z=P.decorateZone({zone:ref,projection:p,scope,selectedMatchId:match});}
+    txt('zoneTitle',user===viewerId?'Tu zona competitiva':user?'Zona de '+name(user):'Zona competitiva');
+    if(z?.status!=='OK'){txt('impact','Referencia oficial no disponible');region('zoneFocus',[],()=>[]);region('groups',['unavailable'],()=>[el('small','Sin picks disponibles')]);$('groups').disabled=true;show('rivals',false);txt('gap','');return null;}
+    // Membership is fixed at the approved reference; distances and picks are selected-game only.
+    const groups=['SAME','OPPOSITE'].map(k=>z.members.filter(x=>x.relationship===k)),other=z.members.filter(x=>!['SAME','OPPOSITE'].includes(x.relationship));
+    txt('impact',z.viewer_points+' pts · '+(scope==='JORNADA'?'±2 · corte del día':'±4 · cierre anterior')+(headlineAvailable(p)?' · este partido':' · proyección pendiente'));
+    const sorted=z.members.filter(x=>Number.isFinite(x.distance)).sort((a,b)=>Math.abs(a.distance)-Math.abs(b.distance));
+    const above=sorted.find(x=>x.distance>0),below=sorted.find(x=>x.distance<0),tied=sorted.filter(x=>x.distance===0);
+    const focus=[above??tied[0]??null,below??tied.find(x=>x.user_id!==(above??tied[0])?.user_id)??null];
+    region('zoneFocus',[focus,scope],()=>focus.map((r,i)=>{const box=el('div',undefined,'zone-focus');box.append(el('small',i===0?'Rival a alcanzar':'Rival cercano'));
+      if(!r){box.append(el('span','—','distance'),el('small','Sin rival en este rango'));return box;}
+      box.append(el('span',r.distance===0?'Empate':Math.abs(r.distance)+' pts','distance'),person(r.user_id),el('small',r.distance>0?'Arriba':r.distance<0?'Abajo':'A la par'));return box;}));
+    $('groups').disabled=false;
+    region('groups',[groups.map(g=>g.length),other.length],()=>{const a=el('span',undefined,'group-count'),b=el('span',undefined,'group-count');a.append(el('b',groups[0].length),' iguales');b.append(el('b',groups[1].length),' contrarios');return [a,b,...(other.length?[el('small',other.length+' sin dato')]:[]),el('span','⌄','group-chevron')];});
+    region('rivals',[groups,other],()=>groups.map((g,i)=>{const box=el('div');box.append(el('small',i?'Picks contrarios / sin dato':'Picks iguales'));for(const r of i===1?[...g,...other]:g){const row=el('div',undefined,'rival-tile');row.append(person(r.user_id),el('small',(r.distance===0?'A la par':Number.isFinite(r.distance)?Math.abs(r.distance)+' pts '+(r.distance>0?'arriba':'abajo'):'Distancia —')),el('small',r.pick?.answered?r.pick.selected_team_id+(r.pick.lock?' · Fijado':''):r.relationship==='ABSENT'?'Sin pick':'No publicado'),forecast(r.pick));box.append(row);}return box;}));
+    show('rivals',$('groups').getAttribute('aria-expanded')==='true');txt('gap',z.next_lower.length?'Siguiente nivel inferior: '+z.next_lower.map(r=>name(r.user_id)+' ('+V.fmt(r.distance)+' pts)').join(' · '):'');return z;
+  }
+  function line(id,x){const e=$(id);e.hidden=x===null||!Number.isFinite(x);if(!e.hidden)e.style.left=x+'%';}
+  function band(id,a,b){const e=$(id);e.hidden=!Number.isFinite(a)||!Number.isFinite(b)||a===b;if(!e.hidden){e.style.left=Math.min(a,b)+'%';e.style.width=Math.abs(a-b)+'%';e.style.transformOrigin=a>b?'right':'left';}}
+  function renderField(play,drive,summary,correction,animate,duration){
+    const fix=f(),m=V.frame(play,drive,fix,correction),field=$('field'),club=m.team||m.offense||summary?.possession_team_id,actual=m.poss||summary?.possession_team_id;
+    field.style.setProperty('--club',V.color(club));field.style.setProperty('--deep',V.color(club));field.style.setProperty('--ink','#f4fbff');field.style.setProperty('--from-club',V.color(m.offense));field.style.setProperty('--travel',Math.min(1000,duration??460)+'ms');
+    field.classList.remove('animate');field.classList.toggle('special',m.special);field.classList.toggle('turn',!!m.turnover);field.classList.toggle('fg',m.fg);field.classList.toggle('punting',m.kick);field.classList.toggle('reverse',m.corrected);
+    txt('leftEZ',fix.home_team_id);txt('rightEZ',fix.away_team_id);
+    $('leftEZ').classList.toggle('lit',!m.corrected&&(m.td||m.kind==='FIELD_GOAL_GOOD')&&club===fix.away_team_id);$('rightEZ').classList.toggle('lit',!m.corrected&&(m.td||m.kind==='FIELD_GOAL_GOOD')&&club===fix.home_team_id);
+    txt('pos',m.offense?'Serie de '+m.offense+(m.dir===1?' →':m.dir===-1?' ←':''):'Posesión no confirmada');txt('event',correction?'ANULACIÓN / CORRECCIÓN':m.td?'TOUCHDOWN':m.fg?m.kind.replace('FIELD_GOAL_','FG · '):m.turnover?'CAMBIO DE POSESIÓN':m.penalty?'CASTIGO · '+m.penalty.resolution:m.down===1&&m.distance===10?'PRIMERO Y DIEZ':'');
+    const y=m.yards.offensive;txt('down',!play&&!correction?'Posición no disponible':m.corrected?m.title:m.kind==='PUNT'||m.kind==='KICKOFF'?m.title+(Number.isFinite(m.kickInfo?.distance)?' · '+m.kickInfo.distance+' yd':''):m.fg?m.title+(Number.isFinite(m.kickInfo?.distance)?' · '+m.kickInfo.distance+' yd':''):m.title+(Number.isFinite(y)?' · '+(y>0?'+':'')+y+' yd':''));
+    line('start',m.driveStart);line('snap',m.start);line('ball',m.snap);line('gain',m.target);
+    band('trail',m.driveStart,m.start);band('passBand',m.turnover?.type==='INTERCEPTION'?m.start:null,m.inter);
+    band('lastBand',m.corrected?m.start:m.turnover?.type==='INTERCEPTION'?m.inter:m.movement?m.start:null,m.corrected?m.end:m.movement?m.end:null);
+    if(!m.corrected&&m.kind==='PASS_INCOMPLETE')band('lastBand',null,null);show('badge',!!(m.corrected||m.td||m.fg||m.turnover||Number.isFinite(y)&&y!==0));txt('badge',m.corrected?'NO PLAY / REVISIÓN':m.td?'TD':m.fg?m.kind.replace('FIELD_GOAL_','FG '):m.turnover?'TURNOVER':(y>0?'+':'')+V.fmt(y)+' YD');
+    // Only draw a kick arc when both endpoints are evidenced. Return uses distinct possession color.
+    const flight=$('flight');flight.replaceChildren();show('flight',!m.corrected&&m.kick&&m.start!==null&&m.landing!==null);
+    if(!flight.hidden){const art=svg('svg',{viewBox:'0 0 100 100',preserveAspectRatio:'none','aria-hidden':'true'}),path=svg('path',{d:'M '+m.start+' 65 Q '+((m.start+m.landing)/2)+' 0 '+m.landing+' 65',stroke:V.color(m.kickInfo.kicking_team_id),'stroke-width':2.3,pathLength:1});art.append(path);
+      if(m.kickInfo.outcome==='RETURN'&&m.snap!==null&&!m.turnover&&!m.penalty&&m.poss===m.kickInfo.receiving_team_id&&Number.isFinite(m.kickInfo.return_yards)&&Math.abs(m.snap-m.landing)===m.kickInfo.return_yards&&m.snap!==m.landing)art.append(svg('path',{d:'M '+m.landing+' 65 L '+m.snap+' 65',stroke:V.color(m.kickInfo.receiving_team_id),'stroke-width':3,pathLength:1,class:'runback'}));flight.append(art);}
+    const goal=$('goals');goal.replaceChildren();show('goals',m.fg&&!m.corrected&&V.direction(m.offense,fix)!==null);
+    if(!goal.hidden){const at=V.direction(m.offense,fix)===1?96:4,art=svg('svg',{viewBox:'0 0 100 100',preserveAspectRatio:'none','aria-hidden':'true'});art.append(svg('path',{d:'M '+at+' 75 V 40 M '+(at-3)+' 25 V 40 H '+(at+3)+' V 25',stroke:m.kind==='FIELD_GOAL_GOOD'?'#f8db74':'#c1c8cc','stroke-width':1.4,fill:'none',class:'uprights'}));goal.append(art);}
+    txt('origin','Inicio '+m.origin);txt('now',m.snap!==null?'Balón '+m.ball:m.landing!==null?'Recepción '+m.landingLabel:m.end!==null?'Fin '+V.label(m.end,fix):'Balón —');txt('target',m.target!==null?(m.down!==null?m.down+'º y '+V.fmt(m.distance):'Objetivo')+' · '+m.targetLabel:m.down!==null?m.down+' & '+V.fmt(m.distance):'');
+    txt('possession',actual?'Posesión: '+actual:'Siguiente posesión no confirmada');show('turnInfo',!!(m.turnover||m.kickInfo||m.penalty||correction));
+    txt('turnInfo',correction?'La jugada fue corregida; marcador y posición muestran la evidencia vigente.':m.turnover?[m.turnover.type,m.turnover.from_team_id&&m.turnover.to_team_id?m.turnover.from_team_id+' → '+m.turnover.to_team_id:null,m.inter!==null?'en '+m.interLabel:null,Number.isFinite(m.turnover.return_yards)?'Retorno '+m.turnover.return_yards+' yd':null].filter(Boolean).join(' · '):m.kickInfo?[m.kickInfo.outcome,Number.isFinite(m.kickInfo.distance)?'Patada '+m.kickInfo.distance+' yd':null,Number.isFinite(m.kickInfo.return_yards)?'Retorno '+m.kickInfo.return_yards+' yd':null].filter(Boolean).join(' · '):m.penalty?.resolution??'');
+    txt('yards',V.fmt(drive?.net_yards));txt('count',V.fmt(drive?.play_count));txt('duration',V.clock(drive?.duration_sec));txt('driveQuality',drive?.quality==='INFERRED'?'Drive inferido':drive?.quality==='INCOMPLETE'?'Drive parcial / datos incompletos':'');txt('entry','');
+    txt('playTitle',correction?(correction.type==='REMOVED'?'Última jugada vigente · jugada anulada':'Jugada corregida'):replay?'Jugada de cierre':'Última jugada');txt('en',m.body);txt('again',m.fg?'↻ Repetir gol de campo':replay?'↻ Repetir cierre':'↻ Repetir jugada');show('again',!!play&&!motion.busy());if(animate&&!reduced()){void field.offsetWidth;field.classList.add('animate');}
+  }
+  function renderDetails(h){
+    const ds=h?.drives??[];if(detailId&&!ds.some(d=>d.drive_id===detailId))detailId=null;
+    if(!detailId&&ds.length)detailId=ds.at(-1).drive_id;
+    region('driveList',[ds,detailId],()=>ds.map((d,i)=>{const b=el('button',d.team_id+' · Drive '+(i+1)+' · '+V.fmt(d.net_yards)+' yd · '+V.clock(d.duration_sec));b.dataset.focusKey='drive:'+d.drive_id;b.setAttribute('aria-selected',String(d.drive_id===detailId));b.onclick=()=>{detailId=d.drive_id;renderDetails(h)};return b}));
+    const d=ds.find(x=>x.drive_id===detailId),ps=h?.plays.filter(p=>d?.play_ids.includes(p.play_id))??[];
+    region('detailPlays',[ps,frame?.play?.play_id],()=>ps.map(p=>{const n=el('li','Q'+p.period+' '+V.clock(p.clock_sec)+' · '+p.text_en,p.play_id===frame?.play?.play_id?'current':'');return n}));if(!ds.length)region('detailPlays','unavailable',()=>[el('li','No hay historial disponible')]);
+  }
+  function renderGame(animate=false){
+    if(tab!=='GAME'||stopped)return;common();const p=projectionForGame(),g=selectedSummary(),h=gamePair?.history;
+    renderScore(g);renderPick(p);renderProjection(p);renderOtherImpact(p);const z=renderZone(p);renderConsensus(p,g,z);renderDetails(h);
+    const final=g?.status==='FINAL'||Number.isInteger(matchDetail()?.home_score);
+    show('replay',!!final&&!!h?.drives.length);show('finalLast',!!final&&!replay&&!!frame?.play);txt('finalText',frame?.play?.text_en??'');$('replayBtn').setAttribute('aria-expanded',String(replay));txt('replayBtn',replay?'Cerrar replay':'Ver replay por drive');
+    show('field',!!g&&(['LIVE','HALFTIME'].includes(g.status)||final&&replay||g.status==='UNKNOWN'&&!!h));
+    if(final&&!replay){show('field',false);return;}
+    let play=frame?.play??null,d=h?.drives.find(x=>x.play_ids.includes(play?.play_id))??null;
+    if(replay&&h){if(!h.drives.some(x=>x.drive_id===replayId))replayId=h.drives[0]?.drive_id;d=h.drives.find(x=>x.drive_id===replayId);const members=h.plays.filter(x=>d?.play_ids.includes(x.play_id)&&!M.admin(x));play=members.at(-1)??null;const i=h.drives.indexOf(d);txt('number',(i+1)+' / '+h.drives.length);$('back').disabled=i<=0;$('forward').disabled=i>=h.drives.length-1;}
+    else if(d&&h&&Number.isFinite(frame?.frontier))d=V.partialDrive(d,h,frame.frontier);
+    show('drives',replay);const nextKey=JSON.stringify([match,play,d,g?.possession_team_id,replay,frame?.correction]);if(animate||nextKey!==fieldKey){fieldKey=nextKey;renderField(play,d,g,replay?null:frame?.correction??null,animate,frame?.duration)}else show('again',!!play&&!motion.busy());if($('profile').open)renderProfile(profileId);
+  }
+  function renderTable(){
+    if(tab!=='TABLE'||stopped)return;common();pressed('week',tableScope==='period');pressed('season',tableScope==='accumulated');pressed('official',!projected);pressed('projected',projected);
+    const fallback=!official&&previous;
+    $('projected').disabled=!sportsEnabled||!!fallback;
+    const p=view?.projection,rows=fallback?(tableScope==='accumulated'?previous.rows.map(r=>({user_id:r.user_id,rank:r.rank,points:r.total_points})):[]):p?.tables?.[(projected?'projected_':'official_')+tableScope]??[],me=rows.find(x=>x.user_id===user),leader=rows[0],next=me?rows.filter(x=>x.points>me.points).at(-1):null,pod=Number.isInteger(metadata.podiumCount)?rows.find(x=>x.rank===metadata.podiumCount):null;
+    region('summary',[me,leader,next,pod,projected],()=>{const box=el('div',undefined,'facts');for(const [label,v] of [['Posición',me?'#'+me.rank:'—'],['Puntos',V.fmt(me?.points)],['Al líder',me&&leader?V.fmt(leader.points-me.points):'—']]){const d=el('div');d.append(el('small',label),el('b',v));box.append(d)}return [box,el('small',me?(next?'Siguiente rival · '+name(next.user_id)+' +'+(next.points-me.points)+' pts':'En el primer nivel')+(pod?' · Podio '+Math.max(0,pod.points-me.points)+' pts':''):'Base oficial / jugador no disponible')];});
+    const orderKey=tableScope+':'+projected,oldPositions=new Map();
+    if(tableOrderKey===orderKey&&!reduced())for(const row of $('rows').children)if(row.dataset.rowId&&row.getBoundingClientRect)oldPositions.set(row.dataset.rowId,row.getBoundingClientRect().top);
+    region('rows',[rows,p?.players,user,projected,tableScope],()=>rows.map(r=>{const a=p?.players.find(x=>x.user_id===r.user_id),d=el('div',undefined,'rank'+(r.user_id===user?' me':''));d.dataset.rowId=r.user_id;d.append(el('span',r.rank),person(r.user_id),el('b',r.points+' pts'));if(!a)return d;const ob=a.official_breakdown,pb=a.provisional_breakdown;d.append(el('small',(tableScope==='accumulated'?'Jornada · ':'')+'Aciertos '+(ob.aciertos+(projected?pb.aciertos:0))+' · Fijado '+(ob.fijado+(projected?pb.fijado:0))+' · Extras '+(ob.extras+(projected?pb.extras:0))+(projected&&a.provisional?' · +'+a.provisional+' provisional':'')));return d}));
+    if(tableOrderKey===orderKey&&!reduced())for(const row of $('rows').children)if(row.animate&&oldPositions.has(row.dataset.rowId)){const delta=oldPositions.get(row.dataset.rowId)-row.getBoundingClientRect().top;if(delta)row.animate([{transform:'translateY('+delta+'px)'},{transform:'translateY(0)'}],{duration:360,easing:'ease-out'});}
+    tableOrderKey=orderKey;
+    const resolution=p?.official_resolution;txt('tableNote',fallback?(tableScope==='accumulated'?'Acumulado oficial · cierre '+previous.period_id:'Jornada actual pendiente del primer freeze.'):!p?'Base de competencia no disponible.':p.complete?'Jornada cerrada oficialmente. '+(resolution?.winner_ids?.length?'Ganador(es) '+resolution.winner_ids.map(name).join(', ')+(resolution.prize_split?' · Premio compartido':''):'Consultar resultado oficial.'):projected?'Proyección por puntos, sin desempate oficial. '+(p.group_status==='PROVISIONAL'?'Punto de grupo provisional. Se confirma al cierre de la jornada.':''):'Puntos acreditados oficialmente.');if($('profile').open)renderProfile(profileId);
+  }
+  function renderProfile(id){
+    const p=tab==='GAME'?gameProjection:view?.projection,r=p?.players.find(x=>x.user_id===id);region('player',[id,r,tab],()=>{const h=el('h2',name(id)),a=el('p',r?'Jornada '+r.official+' oficial · Acumulado '+r.official_accumulated+' oficial':'Información no disponible');const b=el('p',r?'Proyección '+r.projected_period+' · '+r.projected_accumulated:'');const pk=r?.match_states[match];return [h,a,b,el('p',pk?pickText(pk)+' · '+(pk.selected_team_id??'—'):'Pronóstico no publicado'),forecast(pk)]});$('viewAs').disabled=!names.has(id);
+  }
+  function openProfile(id){profileId=id;renderProfile(id);if(!$('profile').open)$('profile').showModal();}
+  const toggle=(button,panel)=>{const on=$(button).getAttribute('aria-expanded')!=='true';$(button).setAttribute('aria-expanded',String(on));show(panel,on);};
+  $('awayBtn').onclick=$('homeBtn').onclick=()=>{toggle('awayBtn','compare');$('homeBtn').setAttribute('aria-expanded',$('awayBtn').getAttribute('aria-expanded'))};
+  $('otherImpact').ontoggle=()=>{if(tab==='GAME'&&!stopped)renderOtherImpact(projectionForGame());};
+  $('voterBtn').onclick=()=>toggle('voterBtn','votes');$('groups').onclick=()=>toggle('groups','rivals');
+  $('theme').onclick=()=>{const light=document.body.classList.toggle('light');$('theme').setAttribute('aria-pressed',String(light));txt('theme',light?'☾':'☼')};
+  $('scope').onchange=()=>{scope=$('scope').value;renderGame()};$('user').onchange=()=>{user=$('user').value||null;tab==='GAME'?renderGame():renderTable()};
+  $('viewAs').onclick=()=>{user=profileId;$('profile').close();tab==='GAME'?renderGame():renderTable()};
+  function selectTab(t,id=match){
+    if(t===tab&&id===match)return;$('projectionDetails').open=false;$('otherImpact').open=false;motion.stop();frame=null;gamePair=null;gameProjection=null;queueReady=false;replay=false;replayId=null;detailId=null;match=id;tab=t;coord.select({scope:tab,matchId:tab==='GAME'?match:null,visible});view=coord.view();common();tab==='GAME'?renderGame():renderTable();refresh(true);
+  }
+  $('gamebtn').onclick=()=>selectTab('GAME');$('tablebtn').onclick=()=>selectTab('TABLE');$('match').onchange=()=>selectTab('GAME',$('match').value);
+  $('week').onclick=()=>{tableScope='period';renderTable()};$('season').onclick=()=>{tableScope='accumulated';renderTable()};$('official').onclick=()=>{projected=false;renderTable()};$('projected').onclick=()=>{if(sportsEnabled&&!(!official&&previous)){projected=true;renderTable()}};
+  $('replayBtn').onclick=()=>{replay=!replay;renderGame()};function moveDrive(delta){const ds=gamePair?.history.drives||[],i=ds.findIndex(x=>x.drive_id===replayId);if(ds[i+delta]){replayId=ds[i+delta].drive_id;renderGame(true)}}$('back').onclick=()=>moveDrive(-1);$('forward').onclick=()=>moveDrive(1);$('again').onclick=()=>{if(!motion.busy())renderGame(true)};
+  function apply(v){
+    view=v;commitOfficial(v);
+    if(tab==='TABLE'){renderTable();return;}
+    if(v.pairStatus==='OK'&&v.pair){
+      if(!queueReady){queueReady=true;motion.reset(v.pair);}
+      else motion.accept(v.pair);
+    }else if(!queueReady){gamePair=v.pair??null;renderGame();}
+    else renderGame(false);
+  }
+  async function refresh(force=false){
+    if(stopped||!visible)return;
+    if(refreshing){refreshAgain ||= force;return;}refreshing=true;
+    try{const v=await coord.refresh(now(),force);if(v.selection?.scope===tab&&(tab!=='GAME'||v.selection.matchId===match))apply(v);}
+    catch(_){txt('freshness',modeLabel+' · LAB no disponible');}
+    finally{refreshing=false;if(refreshAgain){refreshAgain=false;refresh(true);}}
+  }
+  function visibility(){visible=!document.hidden;coord.select({scope:tab,matchId:tab==='GAME'?match:null,visible});motion.stop();queueReady=false;if(visible){coord.resume();refresh(true);}}
+  document.addEventListener('visibilitychange',visibility);root.addEventListener('focus',()=>{if(visible){coord.resume();refresh(true)}});
+  coord.select({scope:'GAME',matchId:match,visible});common();refresh(true);const interval=setInterval(()=>refresh(),15000);
+  return Object.freeze({refresh,stop(){stopped=true;clearInterval(interval);motion.stop();coord.stop();document.removeEventListener('visibilitychange',visibility)},view:()=>view});
+ }
+ root.BetzGameCenterUI=Object.freeze({mount});
+})(window);
+</script>
+<script>window.BetzGC17BootConfig={"expected":{"competition_id":"NFL2026","period_id":"REG-17","poll_interval_sec":120,"lab_reference_mode":"REG17_READ_ONLY","fixtures":[{"match_id":"REG241","home_team_id":"CIN","away_team_id":"BAL"},{"match_id":"REG242","home_team_id":"ATL","away_team_id":"NO"},{"match_id":"REG243","home_team_id":"CAR","away_team_id":"SEA"},{"match_id":"REG244","home_team_id":"CLE","away_team_id":"IND"},{"match_id":"REG245","home_team_id":"DAL","away_team_id":"NYG"},{"match_id":"REG246","home_team_id":"MIA","away_team_id":"BUF"},{"match_id":"REG247","home_team_id":"NYJ","away_team_id":"MIN"},{"match_id":"REG248","home_team_id":"TEN","away_team_id":"PIT"},{"match_id":"REG249","home_team_id":"ARI","away_team_id":"LV"},{"match_id":"REG250","home_team_id":"CHI","away_team_id":"DET"},{"match_id":"REG251","home_team_id":"SF","away_team_id":"PHI"},{"match_id":"REG252","home_team_id":"GB","away_team_id":"HOU"},{"match_id":"REG253","home_team_id":"JAX","away_team_id":"WSH"},{"match_id":"REG254","home_team_id":"LAC","away_team_id":"KC"},{"match_id":"REG255","home_team_id":"NE","away_team_id":"DEN"},{"match_id":"REG256","home_team_id":"TB","away_team_id":"LAR"}]},"config":{"competition_id":"NFL2026","components":[{"component_id":"winner_pick","sequence":1,"points":1,"requires":[]},{"component_id":"lock_winner_bonus","sequence":2,"points":1,"requires":[]}],"modifiers":[{"modifier_id":"random_group_modifier","sequence":3,"points":1,"non_participant_average_policy":"include_as_zero"},{"modifier_id":"perfect_week_modifier","sequence":4,"points":1}]},"metadata":{"podiumCount":4,"teams":{"ARI":{"name":"Arizona Cardinals"},"ATL":{"name":"Atlanta Falcons"},"BAL":{"name":"Baltimore Ravens"},"BUF":{"name":"Buffalo Bills"},"CAR":{"name":"Carolina Panthers"},"CHI":{"name":"Chicago Bears"},"CIN":{"name":"Cincinnati Bengals"},"CLE":{"name":"Cleveland Browns"},"DAL":{"name":"Dallas Cowboys"},"DEN":{"name":"Denver Broncos"},"DET":{"name":"Detroit Lions"},"GB":{"name":"Green Bay Packers"},"HOU":{"name":"Houston Texans"},"IND":{"name":"Indianapolis Colts"},"JAX":{"name":"Jacksonville Jaguars"},"KC":{"name":"Kansas City Chiefs"},"LAC":{"name":"Los Angeles Chargers"},"LAR":{"name":"Los Angeles Rams"},"LV":{"name":"Las Vegas Raiders"},"MIA":{"name":"Miami Dolphins"},"MIN":{"name":"Minnesota Vikings"},"NE":{"name":"New England Patriots"},"NO":{"name":"New Orleans Saints"},"NYG":{"name":"New York Giants"},"NYJ":{"name":"New York Jets"},"PHI":{"name":"Philadelphia Eagles"},"PIT":{"name":"Pittsburgh Steelers"},"SEA":{"name":"Seattle Seahawks"},"SF":{"name":"San Francisco 49ers"},"TB":{"name":"Tampa Bay Buccaneers"},"TEN":{"name":"Tennessee Titans"},"WSH":{"name":"Washington Commanders"}}},"referenceConfig":{"closure":{"period_id":"REG-16","commit":"9efd6451add45c3e5060dc7edfedcc2b62632350","previous_commit":"13b0a0c0cb6250b6d72a167924a7ab575799414d","published_at":"2026-12-29T17:10:32Z"}}};</script><script>/* REG-17 LAB read-only recovery of approved 5B cuts from immutable BETZ publications.
+   No scoring engine, provider request, writer, timer, or additional data distribution path. */
+(function(root,factory){
+ if(typeof module==='object'&&module.exports)module.exports=factory(require('../../competition/reference'));
+ else root.BetzGC17References=factory(root.BetzGameCenterReference);
+})(typeof globalThis!=='undefined'?globalThis:this,function(R){
+ 'use strict';
+ const CID='NFL2026',PID='REG-17',PREV='REG-16',BASE='data/'+CID+'/',DETAIL=BASE+'checkpoints/'+PID+'/periods/'+PID+'/details.json',SHA=/^[a-f0-9]{40}$/,HASH=/^[a-f0-9]{64}$/;
+ const copy=x=>JSON.parse(JSON.stringify(x)),need=(v,code)=>{if(!v)throw Error(code)},id=x=>typeof x==='string'&&x.length>0;
+ const time=x=>{need(typeof x==='string'&&/^\d{4}-\d\d-\d\dT\d\d:\d\d(?::\d\d(?:\.\d{3})?)?Z$/.test(x)&&Number.isFinite(Date.parse(x)),'REFERENCE_TIME');return new Date(x).toISOString()};
+ const sort=(a,b)=>Date.parse(a.kickoff)-Date.parse(b.kickoff)||a.sort_order-b.sort_order;
+ const stable=x=>Array.isArray(x)?'['+x.map(stable).join(',')+']':x&&typeof x==='object'?'{'+Object.keys(x).sort().map(k=>JSON.stringify(k)+':'+stable(x[k])).join(',')+'}':JSON.stringify(x);
+ const users=rows=>{need(Array.isArray(rows)&&rows.length>0&&rows.every(r=>id(r.user_id))&&new Set(rows.map(r=>r.user_id)).size===rows.length,'REFERENCE_ROSTER');return rows.map(r=>r.user_id).sort()};
+ const sameUsers=(a,b)=>stable(users(a))===stable(users(b));
+ const path=(pid,name)=>BASE+'checkpoints/'+pid+'/'+name+'.json';
+ const aborted=signal=>{if(signal?.aborted)throw Error('ABORTED')};
+ const checkPoint=(m,pid)=>{
+  need(m?.competition_id===CID&&Array.isArray(m.calendar)&&Array.isArray(m.checkpoints),'REFERENCE_MANIFEST');
+  need(new Set(m.calendar.map(x=>x.period_id)).size===m.calendar.length&&new Set(m.checkpoints.map(x=>x.period_id)).size===m.checkpoints.length,'REFERENCE_MANIFEST');
+  const row=m.calendar.find(x=>x.period_id===pid),cp=m.checkpoints.find(x=>x.period_id===pid);
+  if(!row?.available){need(!cp,'REFERENCE_MANIFEST');return null}
+  need(cp&&cp.period_ordinal===row.period_ordinal&&HASH.test(cp.hash)&&id(cp.closing_match_id),'REFERENCE_CHECKPOINT');return cp;
+ };
+ const checkDetails=(d,cp)=>{
+  need(d?.competition_id===CID&&d.contract_type==='betz_read_period_detail'&&d.period?.period_id===PID&&d.period.week===17&&d.period.season_type==='Regular Season'&&Array.isArray(d.period.matches)&&d.period.matches.every(x=>id(x.match_id))&&new Set(d.period.matches.map(x=>x.match_id)).size===d.period.matches.length&&(!cp||d.cursor===cp.closing_match_id),'REFERENCE_DETAILS');
+  return d.period.matches;
+ };
+ const fixtures=(context,expected)=>{
+  need(context?.competition_id===CID&&Array.isArray(context.matches),'REFERENCE_CONTEXT');
+  const rows=context.matches.filter(x=>x.week===17&&x.season_type==='Regular Season');
+  need(rows.length===expected.fixtures.length,'REFERENCE_FIXTURES');
+  const pairs=new Map(rows.map(x=>[JSON.stringify([17,x.home_team?.id,x.away_team?.id]),x]));
+  need(pairs.size===rows.length,'REFERENCE_FIXTURES');
+  return expected.fixtures.map(f=>{const x=pairs.get(JSON.stringify([17,f.home_team_id,f.away_team_id]));need(x&&x.match_id===f.match_id&&Number.isInteger(x.sort_order),'REFERENCE_FIXTURES');return {period_id:PID,match_id:f.match_id,sort_order:x.sort_order,kickoff:time(x.kickoff),status:x.status}});
+ };
+ const eligible=f=>!['STATUS_POSTPONED','STATUS_CANCELED','STATUS_DELAYED','POSTPONED','DELAYED','CANCELED'].includes(f.status);
+ function getDays(fs){
+  const days=new Map();
+  for(const f of fs.filter(eligible).sort(sort)){const d=R.sportsDay(f.kickoff);if(!days.has(d))days.set(d,f);}
+  return days;
+ }
+ function addCut(lb,pid,ref,cut){
+  const previous=ref===undefined?undefined:{...lb,game_center_reference:ref};
+  const candidate={...lb};delete candidate.game_center_reference;
+  const result=R.merge({previousLeaderboard:previous,candidateLeaderboard:candidate,periodId:pid,isFirstPeriod:false,cut});
+  need(result.status==='OK','REFERENCE_'+(result.reason||'MERGE'));
+  return result.leaderboard.game_center_reference;
+ }
+ function validatePrior(lb,cp){
+  need(lb?.competition_id===CID&&lb.cursor===cp?.closing_match_id&&Array.isArray(lb.leaderboard)&&lb.leaderboard.every(r=>id(r.user_id)&&Number.isFinite(r.total_points)&&r.total_points>=0),'REFERENCE_LEADERBOARD');
+  return lb.leaderboard;
+ }
+ function pointEvidence(ms){return ms.map(m=>({match_id:m.match_id,home_score:m.home_score,away_score:m.away_score,picks:m.picks.map(p=>({user_id:p.user_id,answered:p.answered,points_awarded:p.points_awarded})).sort((a,b)=>a.user_id.localeCompare(b.user_id))})).sort((a,b)=>a.match_id.localeCompare(b.match_id));}
+ // An empty current checkpoint at first freeze is a valid *absence* of credited
+ // points, not zeroing the existing season. Reuse the official prior leaderboard.
+ function carriedBase(bundle){
+  if(bundle.leaderboard?.leaderboard?.length!==0)return null;
+  const cp=checkPoint(bundle.manifest,PID),pr=checkPoint(bundle.manifest,PREV);
+  const rows=validatePrior(bundle.previousLeaderboard,pr),ms=checkDetails(bundle.details,cp);
+  need(ms.length>0&&bundle.leaderboard.competition_id===CID&&bundle.leaderboard.cursor===cp.closing_match_id&&bundle.periodResults?.competition_id===CID&&bundle.periodResults.cursor===cp.closing_match_id&&Array.isArray(bundle.periodResults.periods)&&!bundle.periodResults.periods.some(p=>p.season_type==='Regular Season'&&p.week===17)&&bundle.settlement?.settlement_status!=='FINAL','REFERENCE_EMPTY_BASE');
+  need(ms.every(m=>m.home_score===null&&m.away_score===null&&sameUsers(m.picks,rows)&&m.picks.every(p=>typeof p.answered==='boolean'&&p.points_awarded===null)),'REFERENCE_EMPTY_BASE');
+  return copy(rows);
+ }
+ function create({expected,readAtCommit,history,closure}){
+  need(expected?.competition_id===CID&&expected.period_id===PID&&typeof readAtCommit==='function'&&typeof history==='function'&&closure?.period_id===PREV&&SHA.test(closure.commit)&&SHA.test(closure.previous_commit),'REFERENCE_CONFIG');
+  const fetch=(sha,p,signal)=>{aborted(signal);return readAtCommit(sha,p,signal)};
+  let closed=null,closedRejected=false;
+  const cuts=new Map(),rejected=new Set(),seen=new Map(),firstSeen=new Map();
+  let historyHead=null,historyRows=null;
+  // Pinned first official REG16 close was verified independently before LAB;
+  // only immutable public data, no precomputed copy of the players in config.
+  async function getClosure(signal){
+   if(closed||closedRejected)return closed;
+   const h=closure.commit;
+   const [m,lb,prev,pr,s,oldS]=await Promise.all([fetch(h,BASE+'checkpoints.json',signal),fetch(h,path(PREV,'leaderboard'),signal),fetch(h,path('REG-15','leaderboard'),signal),fetch(h,path(PREV,'period_results'),signal),fetch(h,BASE+'period-settlements.json',signal),fetch(closure.previous_commit,BASE+'period-settlements.json',signal)]);
+   const cp=checkPoint(m,PREV),prior=checkPoint(m,'REG-15');validatePrior(lb,cp);validatePrior(prev,prior);
+   need(pr?.competition_id===CID&&pr.cursor===cp.closing_match_id&&s?.competition_id===CID&&oldS?.competition_id===CID&&Array.isArray(pr.periods),'REFERENCE_CLOSE_BUNDLE');
+   const rows=pr.periods.filter(p=>p.season_type==='Regular Season'&&p.week===16);need(rows.length===1&&oldS.periods?.[PREV]?.settlement_status!=='FINAL','REFERENCE_NOT_FIRST_CLOSE');
+   const z=R.makeClosure({periodId:PREV,competitionId:CID,publication:{firstOfficialClosure:true,coherent:true,captured_at:time(closure.published_at)},source:{checkpoint_hash:cp.hash,results_cursor:m.results_cursor??null,freeze_cursor:m.freeze_cursor===null?null:time(m.freeze_cursor),baseline_public_commit:h},leaderboard:lb,previousLeaderboard:prev,periodResult:rows[0],settlement:s.periods?.[PREV],periodContext:{period_id:PREV,season_type:'Regular Season',week:16,closing_match_id:cp.closing_match_id}});
+   if(z.status!=='OK'){closedRejected=true;return null}
+   closed=z.cut;return closed;
+  }
+  async function scan(bundle,targets,signal){
+   const sha=bundle.source.commit;
+   if(historyHead!==sha){
+    const list=await history(sha,signal);
+    need(Array.isArray(list)&&list.length>0&&list.length<100,'REFERENCE_HISTORY_INCOMPLETE');
+    const rows=list.map(x=>{need(SHA.test(x.sha)&&Array.isArray(x.parents)&&x.parents.length===1&&SHA.test(x.parents[0].sha),'REFERENCE_HISTORY_SHAPE');return {sha:x.sha,parent:x.parents[0].sha,published_at:time(x.commit?.committer?.date)};}).reverse();
+    need(new Set(rows.map(x=>x.sha)).size===rows.length&&rows.every((x,i)=>i===0||Date.parse(x.published_at)>=Date.parse(rows[i-1].published_at)),'REFERENCE_HISTORY_ORDER');
+    // No rewound/rewritten path history can replace already discovered cuts.
+    if(historyRows)need(historyRows.every((x,i)=>rows[i]&&stable(rows[i])===stable(x)),'REFERENCE_HISTORY_REWRITTEN');
+    historyRows=rows;historyHead=sha;
+   }
+   for(const row of historyRows){
+    aborted(signal);
+    if(targets.every(id=>firstSeen.has(id)))break;
+    if(seen.has(row.sha))continue;
+    const d=row.sha===sha?bundle.details:await fetch(row.sha,DETAIL,signal);
+    const ms=checkDetails(d);
+    need(ms.every(m=>expected.fixtures.some(f=>f.match_id===m.match_id)),'REFERENCE_DETAILS_MATCH');
+    const newIds=ms.filter(m=>!firstSeen.has(m.match_id)&&Array.isArray(m.picks)&&m.picks.length&&m.picks.every(p=>typeof p.answered==='boolean'));
+    for(const m of newIds)firstSeen.set(m.match_id,row);
+    seen.set(row.sha,true);
+   }
+  }
+  async function getDaily(bundle,day,first,signal){
+   const row=firstSeen.get(first.match_id);if(!row)return null;
+   // Publication time, not browser access time, is the cutoff. A late freeze
+   // can never be rescued by a later snapshot or an old weekly total.
+   const [cm,context,details,pm]=await Promise.all([fetch(row.sha,BASE+'checkpoints.json',signal),fetch(row.sha,path(PID,'competition_context'),signal),row.sha===bundle.source.commit?Promise.resolve(bundle.details):fetch(row.sha,DETAIL,signal),fetch(row.parent,BASE+'checkpoints.json',signal)]);
+   const childCp=checkPoint(cm,PID),parentCp=checkPoint(pm,PID),previousCp=checkPoint(pm,PREV);
+   need(childCp&&previousCp,'REFERENCE_FIRST_FREEZE_CHECKPOINT');
+   const fs=fixtures(context,expected),actual=getDays(fs).get(day);
+   need(actual?.match_id===first.match_id,'REFERENCE_HISTORICAL_DAY_MISMATCH');
+   if(Date.parse(row.published_at)>=Date.parse(actual.kickoff)){rejected.add(day);return null}
+   need(cm.rolling_period?.period_id===PID&&cm.freeze_cursor&&Date.parse(time(cm.freeze_cursor))<=Date.parse(row.published_at)&&(!pm.freeze_cursor||Date.parse(time(pm.freeze_cursor))<Date.parse(cm.freeze_cursor)),'REFERENCE_FIRST_FREEZE');
+   const ms=checkDetails(details,childCp),target=ms.find(m=>m.match_id===first.match_id);
+   need(target&&target.home_score===null&&target.away_score===null&&target.picks.every(p=>typeof p.answered==='boolean'&&p.points_awarded===null),'REFERENCE_FIRST_FREEZE');
+   const [pd,baseLB,priorLB,parentContext]=await Promise.all([parentCp?fetch(row.parent,DETAIL,signal):Promise.resolve(null),parentCp?fetch(row.parent,path(PID,'leaderboard'),signal):Promise.resolve(null),fetch(row.parent,path(PREV,'leaderboard'),signal),parentCp?fetch(row.parent,path(PID,'competition_context'),signal):Promise.resolve(null)]);
+   // A matching BETZ slot alone cannot establish the identity of prior credited games.
+   if(parentCp)fixtures(parentContext,expected);
+   const before=parentCp?checkDetails(pd,parentCp):[],prior=validatePrior(priorLB,previousCp),base=parentCp?validatePrior(baseLB,parentCp):[];
+   need(!before.some(m=>m.match_id===first.match_id)&&sameUsers(target.picks,prior)&&ms.every(m=>sameUsers(m.picks,target.picks)),'REFERENCE_FIRST_ROSTER');
+   need(stable(pointEvidence(before))===stable(pointEvidence(ms.filter(m=>before.some(x=>x.match_id===m.match_id)))),'REFERENCE_FREEZE_MUTATED_PRIOR');
+   const result=R.makeDaily({periodId:PID,day,publication:{firstSuccessfulFreeze:true,coherentPriorBase:true,rosterComplete:true,captured_at:row.published_at,first_match_id:first.match_id},fixtures:fs,frozenPicks:target.picks,priorDetails:before,source:{checkpoint_hash:parentCp?.hash??null,results_cursor:pm.results_cursor??null,freeze_cursor:time(cm.freeze_cursor),baseline_public_commit:row.parent}});
+   if(result.status!=='OK'){rejected.add(day);return null}
+   const prev=new Map(prior.map(p=>[p.user_id,p.total_points])),acc=new Map(base.map(p=>[p.user_id,p.total_points]));
+   need(base.length===0?result.cut.credited_match_ids.length===0&&result.cut.players.every(p=>p.points===0):sameUsers(base,prior)&&result.cut.players.every(p=>acc.get(p.user_id)-prev.get(p.user_id)===p.points),'REFERENCE_DAILY_NOT_RECONCILED');
+   cuts.set(day,result.cut);return result.cut;
+  }
+  function materialize(bundle){
+   let current=bundle.leaderboard.game_center_reference,prior=bundle.previousLeaderboard?.game_center_reference;
+   // Officially published cuts always win if compatible; conflicting evidence is rejected,
+   // never silently swapped on one of the two clients.
+   if(closed){if(prior?.cierre_acumulado)need(stable(prior.cierre_acumulado)===stable(closed),'REFERENCE_CLOSE_CONFLICT');else prior=addCut(bundle.previousLeaderboard,PREV,prior,closed);}
+   for(const [d,cut] of cuts){if(current?.jornada?.[d])need(stable(current.jornada[d])===stable(cut),'REFERENCE_DAY_CONFLICT');else current=addCut(bundle.leaderboard,PID,current,cut);}
+   return {current,prior};
+  }
+  async function recover(bundle,signal){
+   aborted(signal);
+   const fs=fixtures(bundle.context,expected),ms=checkDetails(bundle.details,checkPoint(bundle.manifest,PID)),frozen=new Set(ms.map(m=>m.match_id));
+   const targets=[...getDays(fs)].filter(([day,first])=>frozen.has(first.match_id)&&!bundle.leaderboard.game_center_reference?.jornada?.[day]&&!cuts.has(day)&&!rejected.has(day));
+   const tasks=[];
+   if(!bundle.previousLeaderboard?.game_center_reference?.cierre_acumulado&&!closed&&!closedRejected)tasks.push(getClosure(signal));
+   if(targets.length)tasks.push((async()=>{await scan(bundle,targets.map(([,f])=>f.match_id),signal);for(const [day,first] of targets){aborted(signal);try{await getDaily(bundle,day,first,signal);}catch(e){aborted(signal);/* Invalid/unavailable evidence for one day must not suppress other independent days. */}}})());
+   // Errors on optional reference reads must not prevent the existing official
+   // scoreboard or sports document from updating. Retrying is driven by 5C's
+   // existing 60-second read, never by a new background poll.
+   await Promise.allSettled(tasks);aborted(signal);return materialize(bundle);
+  }
+  return Object.freeze({recover,materialize});
+ }
+ return Object.freeze({create,carriedBase});
+});
+</script><script>/* REG-17 5E integration candidate, browser-only; no provider calls or writes. */
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory(require('../../sync/coordinator'),require('../../sync/sync'),require('./references'));else root.BetzGC17Integration=factory(root.BetzGameCenterCoordinator,root.BetzGameCenterSync,root.BetzGC17References);})(typeof globalThis!=='undefined'?globalThis:this,function(C,S,F){
+ 'use strict';
+ const REF='https://api.github.com/repos/betz-app/betz-app.github.io/git/ref/heads/main';
+ const HISTORY='https://api.github.com/repos/betz-app/betz-app.github.io/commits';
+ const RAW='https://raw.githubusercontent.com/betz-app/betz-app.github.io/';
+ const PROBE_PATH='data/NFL2026/manifest.json';
+ const SHA=/^[a-f0-9]{40}$/;
+ const allowed=/^(?:betz-read-runtime\.json|data\/NFL2026\/(?:manifest\.json|checkpoints\.json|period-settlements\.json|pods\.json|consensus\.json|checkpoints\/REG-(?:1[0-8]|[1-9])\/(?:leaderboard\.json|competition_context\.json|period_results\.json|periods\/REG-(?:1[0-8]|[1-9])\/details\.json)))$/;
+ const clone=x=>JSON.parse(JSON.stringify(x)),fail=code=>{throw Error(code);};
+ const abort=signal=>{if(signal?.aborted)fail('ABORTED');};
+ // 2. Read only the public repository. Resolve a branch at most once per 60 s; reuse validated immutable content.
+ function officialReader({expected,config,referenceConfig,fetchImpl,clock=()=>Date.now(),deadlineMs=12000,referenceDeadlineMs=10000}){
+  if(typeof fetchImpl!=='function'||config?.competition_id!==expected.competition_id)fail('CONFIG_REQUIRED');
+  let lastResolved=null,lastAt=-Infinity,retryAt=0,cached=null,unavailableCommit=null,consensusRetryAt=Infinity,lastMarker=null,lastFullPin=-Infinity;
+  const lab=expected.lab_reference_mode==='REG17_READ_ONLY';
+  const marker=m=>m?.contract_type==='betz_read_prod_publication_manifest'&&m.environment==='PROD'&&m.competition_id===expected.competition_id&&/^[a-f0-9]{64}$/.test(m.tree_sha256)&&SHA.test(m.source_commit)?JSON.stringify(m):null;
+  async function json(url,signal,completeList=false){
+   abort(signal);const c=new AbortController(),cancel=()=>c.abort();signal?.addEventListener('abort',cancel,{once:true});
+   const timer=setTimeout(cancel,deadlineMs);
+   try{
+    const res=await fetchImpl(url,{method:'GET',credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',cache:'no-store',signal:c.signal,headers:{Accept:'application/json'}});
+    if(res.status===403||res.status===429){
+     const raw=res.headers?.get('x-ratelimit-reset'),reset=raw?Number(raw)*1000:0;
+     const retry=Number(res.headers?.get('retry-after')||0)*1000;
+     retryAt=Math.max(retryAt,clock()+60000,Number.isFinite(reset)?reset:0,clock()+(Number.isFinite(retry)?retry:0));fail('OFFICIAL_RATE_LIMIT');
+    }
+    if(!res.ok)fail('OFFICIAL_HTTP_'+res.status);
+    if(completeList&&/rel="next"/.test(res.headers?.get('link')||''))fail('REFERENCE_HISTORY_INCOMPLETE');
+    const payload=await res.text();if(payload.length>5*1024*1024)fail('OFFICIAL_TOO_LARGE');
+    return JSON.parse(payload);
+   }finally{clearTimeout(timer);signal?.removeEventListener('abort',cancel);}
+  }
+  async function resolveCommit(signal){
+   abort(signal);const t=clock();
+   if(t<retryAt)fail('OFFICIAL_BACKOFF');
+   if(lastResolved&&t-lastAt<60000)return lastResolved;
+   if(!lastResolved&&t-lastAt<60000)fail('OFFICIAL_RETRY_LATER');
+   lastAt=t;
+   try{
+    // LAB only: the already-published manifest is a lightweight change detector,
+    // never a source of facts. The full bundle always comes from one pinned SHA.
+    // A periodic reconciliation bounds stale CDN or same-marker observations.
+    if(lab&&lastResolved&&lastMarker&&t-lastFullPin<300000){
+     try{const probe=marker(await json(RAW+'main/'+PROBE_PATH+'?betz_min='+Math.floor(t/60000),signal));if(probe===lastMarker)return lastResolved;}
+     catch(e){abort(signal);if(e.message==='OFFICIAL_RATE_LIMIT'||e.message==='OFFICIAL_BACKOFF')throw e;}
+    }
+    const v=await json(REF,signal);
+    if(v?.ref!=='refs/heads/main'||v?.object?.type!=='commit'||!SHA.test(v.object.sha))fail('UNPINNED_COMMIT');
+    const old=lastResolved;lastResolved=v.object.sha;lastFullPin=t;
+    if(lab&&(old!==lastResolved||!lastMarker)){
+     try{lastMarker=marker(await readAtCommit(lastResolved,PROBE_PATH,signal));}
+     catch(e){abort(signal);lastMarker=null;if(e.message==='OFFICIAL_RATE_LIMIT'||e.message==='OFFICIAL_BACKOFF')throw e;}
+    }
+    return lastResolved;
+   }catch(e){lastResolved=null;lastMarker=null;throw e;}
+  }
+  function readAtCommit(sha,path,signal){
+   if(!SHA.test(sha)||!allowed.test(path))return Promise.reject(Error('INVALID_OFFICIAL_PATH'));
+   return json(RAW+sha+'/'+path,signal);
+  }
+  function history(sha,signal){
+   if(!SHA.test(sha))return Promise.reject(Error('REFERENCE_HISTORY_ANCHOR'));
+   return json(HISTORY+'?sha='+sha+'&path='+encodeURIComponent('data/NFL2026/checkpoints/REG-17/periods/REG-17/details.json')+'&per_page=100',signal,true);
+  }
+  const recovery=expected.lab_reference_mode==='REG17_READ_ONLY'?F.create({expected,readAtCommit,history,closure:referenceConfig?.closure}):null;
+  let lastReferenceHead=null,lastReferenceAt=-Infinity,previousCache=null;
+  // Fallback is an official CLOSED historical snapshot, never a current bundle.
+  // Read the latest published prior checkpoint at the same immutable branch SHA.
+  async function readPrevious(signal){
+   abort(signal);const sha=await resolveCommit(signal);
+   if(unavailableCommit!==sha)fail('PREVIOUS_NOT_NEEDED');
+   if(previousCache?.commit===sha)return clone(previousCache);
+   const prefix='data/'+expected.competition_id+'/',pid='REG-16';
+   const [m,settlements,lb]=await Promise.all([
+    readAtCommit(sha,prefix+'checkpoints.json',signal),
+    readAtCommit(sha,prefix+'period-settlements.json',signal),
+    readAtCommit(sha,prefix+'checkpoints/'+pid+'/leaderboard.json',signal)
+   ]);
+   abort(signal);
+   const prior=m.calendar?.find(x=>x.period_id===pid),current=m.calendar?.find(x=>x.period_id===expected.period_id),cp=m.checkpoints?.find(x=>x.period_id===pid);
+   if(m.competition_id!==expected.competition_id||m.current_period_id!==pid||!prior?.available||current?.available!==false||
+      !cp||cp.period_ordinal!==prior.period_ordinal||current.period_ordinal!==prior.period_ordinal+1||
+      !/^[a-f0-9]{64}$/.test(cp.hash)||m.checkpoints.some(x=>x.period_id===expected.period_id)||
+      settlements.competition_id!==expected.competition_id||settlements.periods?.[pid]?.settlement_status!=='FINAL'||
+      lb.competition_id!==expected.competition_id||lb.cursor!==cp.closing_match_id||
+      !Array.isArray(lb.leaderboard)||!lb.leaderboard.length)fail('INVALID_PREVIOUS_SNAPSHOT');
+   const rows=lb.leaderboard;
+   if(new Set(rows.map(r=>r.user_id)).size!==rows.length||rows.some(r=>typeof r.user_id!=='string'||!r.user_id||!Number.isFinite(r.total_points)||r.total_points<0||!Number.isSafeInteger(r.rank)||r.rank<1||r.rank>rows.length))fail('INVALID_PREVIOUS_ROWS');
+   // Ranks and points copied literally, not recalculated, including ties.
+   previousCache={commit:sha,period_id:pid,cursor:lb.cursor,rows:clone(rows)};return clone(previousCache);
+  }
+  async function withReferences(b,observation,signal){
+   const candidate=clone({...b,source:{commit:b.source.commit,observation}});
+   if(!recovery)return candidate;
+   const rows=F.carriedBase(candidate);if(rows)candidate.labBase=rows;
+   // Verify the unaugmented official facts before resolving any optional cut.
+   if(cached?.source.commit!==b.source.commit)S.official(candidate,expected);
+   const now=clock();
+   if(lastReferenceHead===b.source.commit&&now-lastReferenceAt<60000){candidate.labReferences=recovery.materialize(candidate);S.official(candidate,expected);return clone(candidate);}
+   lastReferenceHead=b.source.commit;lastReferenceAt=now;
+   const c=new AbortController(),cancel=()=>c.abort();signal?.addEventListener('abort',cancel,{once:true});
+   const timer=setTimeout(cancel,referenceDeadlineMs);
+   try{candidate.labReferences=await recovery.recover(candidate,c.signal);}
+   catch(e){abort(signal);candidate.labReferences=recovery.materialize(candidate);}
+   finally{clearTimeout(timer);signal?.removeEventListener('abort',cancel);}
+   abort(signal);S.official(candidate,expected);return clone(candidate);
+  }
+  async function readConsensus(b,sha,signal){
+   try{
+    const x=await readAtCommit(sha,'data/NFL2026/consensus.json',signal);
+    if(x?.competition_id===expected.competition_id)b.consensus=x;
+    consensusRetryAt=Infinity;
+   }catch(e){
+    abort(signal);
+    if(e.message==='OFFICIAL_RATE_LIMIT'||e.message==='OFFICIAL_BACKOFF')throw e;
+    // A missing path on an immutable commit stays missing; transient errors
+    // may recover on a later official refresh without refetching the bundle.
+    consensusRetryAt=e.message==='OFFICIAL_HTTP_404'?Infinity:clock()+60000;
+   }
+  }
+  async function readOfficial(observation,signal){
+   if(!Number.isSafeInteger(observation)||observation<0)fail('OBSERVATION');
+   const sha=await resolveCommit(signal);
+   if(unavailableCommit===sha)fail('CHECKPOINT_NOT_AVAILABLE');
+   if(cached?.source.commit===sha){
+    abort(signal);
+    if(!cached.consensus&&clock()>=consensusRetryAt)await readConsensus(cached,sha,signal);
+    return withReferences(cached,observation,signal);
+   }
+   let b;
+   try{b=await C.loadOfficial({resolveCommit:async()=>sha,readAtCommit,config,expected,observation,signal});}
+   catch(e){if(e.message==='CHECKPOINT_NOT_AVAILABLE')unavailableCommit=sha;throw e;}
+   // Consensus is optional and stays from the SAME pinned commit. UI checks cursor and distribution.
+   await readConsensus(b,sha,signal);
+   abort(signal);const result=await withReferences(b,observation,signal);if(!recovery)S.official(result,expected);cached=clone(b);return result;
+  }
+  return Object.freeze({readOfficial,readPrevious});
+ }
+ return Object.freeze({officialReader});
+});
+</script><script>/* Public BETZ viewer identity. This is presentation, not authentication. */
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.BetzGCPagesIdentity=factory();})(typeof globalThis!=='undefined'?globalThis:this,function(){
+ 'use strict';
+ const KEY='betz_viewer:PROD:NFL2026', owners=new Set(['BTO_Z','HZE']);
+ function resolve({href,storage,replaceState,expected}){
+  const url=new URL(href),requested=url.searchParams.get('u');
+  // Do not read or forward the prediction key. The normal Predict page owns it.
+  for(const k of ['u','n','k','name'])url.searchParams.delete(k);
+  if(url.hash.startsWith('#k='))url.hash='';
+  try{replaceState(url.pathname+url.search+url.hash);}catch(_){return {status:'UNAVAILABLE'};}
+  let remembered=null;try{remembered=storage.getItem(KEY);}catch(_){}
+  const id=remembered||requested;
+  if(!owners.has(id)||requested&&requested!==id)return {status:'NEEDS_BETZ_PROFILE'};
+  const q=['jornada','home','away'].map(k=>url.searchParams.get(k));
+  let match=expected.fixtures[0];
+  if(q.some(x=>x!==null)){
+   if(q[0]!==expected.period_id.replace('REG-','')||!q[1]||!q[2])return {status:'INVALID_MATCH'};
+   const matches=expected.fixtures.filter(f=>f.home_team_id===q[1]&&f.away_team_id===q[2]);
+   if(matches.length!==1)return {status:'INVALID_MATCH'};
+   match=matches[0];
+  }
+  // Same public storage convention used by current BETZ index; never touch betz_token.
+  if(!remembered){try{storage.setItem(KEY,id);}catch(_){}}
+  return {status:'READY',viewerId:id,matchId:match.match_id};
+ }
+ return Object.freeze({resolve});
+});
+
+/* Same-origin static Pages pilot; no new login, token, provider calls or production writes. */
+(function(){
+ 'use strict';
+ const gate=document.getElementById('accessGate'),msg=document.getElementById('accessMessage'),main=document.getElementById('labMain');
+ const {expected,config,metadata,referenceConfig}=window.BetzGC17BootConfig;
+ let storage;try{storage=window.localStorage;}catch(_){}
+ const id=window.BetzGCPagesIdentity.resolve({href:location.href,storage,replaceState:url=>history.replaceState(null,'',url),expected});
+ if(id.status!=='READY'){msg.textContent=id.status==='INVALID_MATCH'?'Partido no disponible.':'Abre tu perfil personal de BETZ y vuelve a este enlace del piloto.';return;}
+ try{
+  const official=window.BetzGC17Integration.officialReader({expected,config,referenceConfig,fetchImpl:window.fetch.bind(window)});
+  // Activation gate: no real sports distribution until separately authorized.
+  const disabled=async()=>{throw Error('SPORTS_NOT_AUTHORIZED');};
+  const source=Object.freeze({readOfficial:official.readOfficial,readPrevious:official.readPrevious,readLive:disabled,readHistory:disabled});
+  window.BetzGameCenterUI.mount({expected,source,viewerId:id.viewerId,initialMatchId:id.matchId,metadata,modeLabel:'Piloto BETZ · datos deportivos aún no habilitados',sportsEnabled:false});
+  main.hidden=false;gate.hidden=true;
+ }catch(_){msg.textContent='Game Center no disponible. Intenta más tarde.';}
+})();
+</script></body></html>
